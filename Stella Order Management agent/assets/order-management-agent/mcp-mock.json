@@ -1,0 +1,427 @@
+{
+  "servers": {
+    "sap-s4-salesorder-0001-mcp-server": {
+      "mcp_server_name": "sap.s4:apiResource:CE_SALESORDER_0001:v1",
+      "description": "SAP S/4HANA Sales Order MCP server for creating, reading, and managing sales orders.",
+      "tools": {
+        "get_metadata_sap_self": {
+          "description": "Retrieve OData metadata for the Sales Order API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"$metadata": "Sales Order OData metadata retrieved successfully."}
+        },
+        "batch_for_sap_self": {
+          "description": "Execute batch OData requests for the Sales Order API.",
+          "input_schema": {"type": "object", "properties": {"requests": {"type": "array"}}, "required": []},
+          "mock_response": {"responses": []}
+        },
+        "list_salesorder_for_sap_self": {
+          "description": "Retrieve a list of sales orders.",
+          "input_schema": {"type": "object", "properties": {"$top": {"type": "string"}, "$filter": {"type": "string"}, "$select": {"type": "string"}, "$orderby": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "SalesOrderType": "OR", "SoldToParty": "CUST-1001", "SalesOrganization": "1000", "DistributionChannel": "10", "Division": "00", "TotalNetAmount": "125000.00", "TransactionCurrency": "USD", "RequestedDeliveryDate": "/Date(1764547200000)/", "OverallDeliveryStatus": "A", "OverallBillingStatus": "A", "OverallSDProcessStatus": "B", "CreationDate": "/Date(1764374400000)/"}, {"SalesOrder": "1000012346", "SalesOrderType": "OR", "SoldToParty": "CUST-1002", "SalesOrganization": "1000", "DistributionChannel": "10", "Division": "00", "TotalNetAmount": "87500.00", "TransactionCurrency": "EUR", "RequestedDeliveryDate": "/Date(1764633600000)/", "OverallDeliveryStatus": "A", "OverallBillingStatus": "A", "OverallSDProcessStatus": "B", "CreationDate": "/Date(1764374400000)/"}]}
+        },
+        "create_salesorder_for_sap_self": {
+          "description": "Create a new sales order in SAP S/4HANA.",
+          "input_schema": {"type": "object", "properties": {"SalesOrderType": {"type": "string"}, "SoldToParty": {"type": "string"}, "SalesOrganization": {"type": "string"}, "DistributionChannel": {"type": "string"}, "Division": {"type": "string"}, "RequestedDeliveryDate": {"type": "string"}}, "required": ["SalesOrderType", "SoldToParty", "SalesOrganization"]},
+          "mock_response": {"SalesOrder": "1000012347", "SalesOrderType": "OR", "SoldToParty": "CUST-1001", "SalesOrganization": "1000", "DistributionChannel": "10", "Division": "00", "TotalNetAmount": "0.00", "TransactionCurrency": "USD", "OverallSDProcessStatus": "A", "CreationDate": "/Date(1764374400000)/"}
+        },
+        "update_salesorder_for_sap_self": {
+          "description": "Update an existing sales order header.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "RequestedDeliveryDate": {"type": "string"}, "CustomerPurchaseOrderNumber": {"type": "string"}}, "required": ["SalesOrder"]},
+          "mock_response": {}
+        },
+        "get_salesorder_for_sap_self": {
+          "description": "Retrieve a specific sales order by document number.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "$select": {"type": "string"}, "$expand": {"type": "string"}}, "required": ["SalesOrder"]},
+          "mock_response": {"SalesOrder": "1000012345", "SalesOrderType": "OR", "SoldToParty": "CUST-1001", "ShipToParty": "CUST-1001", "BillToParty": "CUST-1001", "SalesOrganization": "1000", "DistributionChannel": "10", "Division": "00", "TotalNetAmount": "125000.00", "TransactionCurrency": "USD", "RequestedDeliveryDate": "/Date(1764547200000)/", "PaymentTerms": "NT30", "IncotermsClassification": "CIF", "OverallDeliveryStatus": "A", "OverallBillingStatus": "A", "OverallSDProcessStatus": "B", "CreditStatus": "A", "CreationDate": "/Date(1764374400000)/"}
+        },
+        "count_salesorder_for_sap_self": {
+          "description": "Count sales orders matching the filter.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 42
+        },
+        "list_salesorderitem_for_sap_self": {
+          "description": "Retrieve items for a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}, "$top": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "SalesOrderItem": "000010", "Material": "MAT-IND-001", "Plant": "1010", "RequestedQuantity": "5", "RequestedQuantityUnit": "EA", "NetAmount": "75000.00", "TransactionCurrency": "USD", "StorageLocation": "0001", "ItemDeliveryStatus": "A", "SDProcessStatus": "B"}, {"SalesOrder": "1000012345", "SalesOrderItem": "000020", "Material": "SPARE-001", "Plant": "1010", "RequestedQuantity": "10", "RequestedQuantityUnit": "EA", "NetAmount": "50000.00", "TransactionCurrency": "USD", "StorageLocation": "0001", "ItemDeliveryStatus": "A", "SDProcessStatus": "B"}]}
+        },
+        "update_salesorderitem_for_sap_self": {
+          "description": "Update a sales order item.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "SalesOrderItem": {"type": "string"}, "RequestedQuantity": {"type": "string"}}, "required": ["SalesOrder", "SalesOrderItem"]},
+          "mock_response": {}
+        },
+        "get_salesorderitem_for_sap_self": {
+          "description": "Retrieve a specific sales order item.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "SalesOrderItem": {"type": "string"}}, "required": ["SalesOrder", "SalesOrderItem"]},
+          "mock_response": {"SalesOrder": "1000012345", "SalesOrderItem": "000010", "Material": "MAT-IND-001", "MaterialName": "Industrial Equipment Model X500", "Plant": "1010", "RequestedQuantity": "5", "RequestedQuantityUnit": "EA", "NetAmount": "75000.00", "TransactionCurrency": "USD", "ItemDeliveryStatus": "A", "SDProcessStatus": "B"}
+        },
+        "count_salesorderitem_for_sap_self": {
+          "description": "Count items in a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        },
+        "list_salesorderitempricingelement_for_sap_self": {
+          "description": "Retrieve pricing elements for sales order items.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "SalesOrderItem": "000010", "PricingProcedureStep": "010", "PricingProcedureCounter": "01", "ConditionType": "PR00", "ConditionAmount": "15000.00", "TransactionCurrency": "USD"}]}
+        },
+        "get_salesorderitempricingelement_for_sap_self": {
+          "description": "Retrieve a specific pricing element for a sales order item.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "SalesOrderItem": {"type": "string"}, "PricingProcedureStep": {"type": "string"}, "PricingProcedureCounter": {"type": "string"}}, "required": ["SalesOrder", "SalesOrderItem"]},
+          "mock_response": {"SalesOrder": "1000012345", "SalesOrderItem": "000010", "ConditionType": "PR00", "ConditionAmount": "15000.00", "TransactionCurrency": "USD"}
+        },
+        "list_salesorderpartner_for_sap_self": {
+          "description": "Retrieve partners for a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "PartnerFunction": "AG", "Customer": "CUST-1001"}, {"SalesOrder": "1000012345", "PartnerFunction": "WE", "Customer": "CUST-1001"}]}
+        },
+        "update_salesorderpartner_for_sap_self": {
+          "description": "Update a sales order partner.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "PartnerFunction": {"type": "string"}}, "required": ["SalesOrder", "PartnerFunction"]},
+          "mock_response": {}
+        },
+        "get_salesorderpartner_for_sap_self": {
+          "description": "Retrieve a specific partner for a sales order.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "PartnerFunction": {"type": "string"}}, "required": ["SalesOrder", "PartnerFunction"]},
+          "mock_response": {"SalesOrder": "1000012345", "PartnerFunction": "AG", "Customer": "CUST-1001", "CustomerName": "Stella Customer Corp"}
+        },
+        "count_salesorderpartner_for_sap_self": {
+          "description": "Count partners for a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 3
+        },
+        "list_salesorderpricingelement_for_sap_self": {
+          "description": "Retrieve header pricing elements for a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "ConditionType": "PR00", "ConditionAmount": "125000.00", "TransactionCurrency": "USD"}]}
+        },
+        "get_salesorderpricingelement_for_sap_self": {
+          "description": "Retrieve a specific header pricing element.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "PricingProcedureStep": {"type": "string"}}, "required": ["SalesOrder"]},
+          "mock_response": {"SalesOrder": "1000012345", "ConditionType": "PR00", "ConditionAmount": "125000.00", "TransactionCurrency": "USD"}
+        },
+        "list_salesorderscheduleline_for_sap_self": {
+          "description": "Retrieve schedule lines for sales order items.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "SalesOrderItem": "000010", "ScheduleLine": "0001", "ConfirmedDeliveryDate": "/Date(1764547200000)/", "OrderQuantity": "5", "ConfdOrderQtyByMatlAvailChk": "5", "DeliveredQtyInOrderQtyUnit": "0"}]}
+        },
+        "get_salesorderscheduleline_for_sap_self": {
+          "description": "Retrieve a specific schedule line.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "SalesOrderItem": {"type": "string"}, "ScheduleLine": {"type": "string"}}, "required": ["SalesOrder", "SalesOrderItem", "ScheduleLine"]},
+          "mock_response": {"SalesOrder": "1000012345", "SalesOrderItem": "000010", "ScheduleLine": "0001", "ConfirmedDeliveryDate": "/Date(1764547200000)/", "OrderQuantity": "5", "ConfdOrderQtyByMatlAvailChk": "5"}
+        },
+        "count_salesorderscheduleline_for_sap_self": {
+          "description": "Count schedule lines for a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        },
+        "list_salesordertext_for_sap_self": {
+          "description": "Retrieve header texts for a sales order.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesOrder": "1000012345", "Language": "EN", "LongTextID": "0001", "SalesOrderLongText": "Standard industrial equipment order. Handle with care."}]}
+        },
+        "get_salesordertext_for_sap_self": {
+          "description": "Retrieve a specific sales order text.",
+          "input_schema": {"type": "object", "properties": {"SalesOrder": {"type": "string"}, "Language": {"type": "string"}, "LongTextID": {"type": "string"}}, "required": ["SalesOrder"]},
+          "mock_response": {"SalesOrder": "1000012345", "Language": "EN", "LongTextID": "0001", "SalesOrderLongText": "Standard industrial equipment order. Handle with care."}
+        }
+      }
+    },
+    "sap-s4-sales-quotation-srv-mcp-server": {
+      "mcp_server_name": "sap.s4:apiResource:API_SALES_QUOTATION_SRV:v1",
+      "description": "SAP S/4HANA Sales Quotation MCP server for retrieving sales quotations.",
+      "tools": {
+        "get_metadata_api_sales_quotation_srv": {
+          "description": "Retrieve OData metadata for the Sales Quotation API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"$metadata": "Sales Quotation OData metadata retrieved successfully."}
+        },
+        "batch_for_api_sales_quotation_srv": {
+          "description": "Execute batch OData requests for the Sales Quotation API.",
+          "input_schema": {"type": "object", "properties": {"requests": {"type": "array"}}, "required": []},
+          "mock_response": {"responses": []}
+        },
+        "list_a_salesquotation_for_api_sales_quotation_srv": {
+          "description": "Retrieve a list of sales quotations.",
+          "input_schema": {"type": "object", "properties": {"$top": {"type": "string"}, "$filter": {"type": "string"}, "$select": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesQuotation": "2000005678", "SalesQuotationType": "QT", "SoldToParty": "CUST-1001", "SalesOrganization": "1000", "QuotationValidityStartDate": "/Date(1764374400000)/", "QuotationValidityEndDate": "/Date(1767052800000)/", "TotalNetAmount": "125000.00", "TransactionCurrency": "USD", "SDDocumentReason": "01", "SDProcessStatus": "B"}, {"SalesQuotation": "2000005679", "SalesQuotationType": "QT", "SoldToParty": "CUST-1002", "SalesOrganization": "1000", "QuotationValidityStartDate": "/Date(1764374400000)/", "QuotationValidityEndDate": "/Date(1767052800000)/", "TotalNetAmount": "43750.00", "TransactionCurrency": "EUR", "SDProcessStatus": "A"}]}
+        },
+        "get_a_salesquotation_for_api_sales_quotation_srv": {
+          "description": "Retrieve a specific sales quotation.",
+          "input_schema": {"type": "object", "properties": {"SalesQuotation": {"type": "string"}}, "required": ["SalesQuotation"]},
+          "mock_response": {"SalesQuotation": "2000005678", "SalesQuotationType": "QT", "SoldToParty": "CUST-1001", "ShipToParty": "CUST-1001", "SalesOrganization": "1000", "DistributionChannel": "10", "Division": "00", "QuotationValidityStartDate": "/Date(1764374400000)/", "QuotationValidityEndDate": "/Date(1767052800000)/", "TotalNetAmount": "125000.00", "TransactionCurrency": "USD", "PaymentTerms": "NT30", "SDProcessStatus": "B", "ReferenceSDDocument": ""}
+        },
+        "count_a_salesquotation_for_api_sales_quotation_srv": {
+          "description": "Count sales quotations matching filter.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 15
+        },
+        "list_a_salesquotationitem_for_api_sales_quotation_srv": {
+          "description": "Retrieve items for a sales quotation.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}, "$top": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesQuotation": "2000005678", "SalesQuotationItem": "000010", "Material": "MAT-IND-001", "Plant": "1010", "RequestedQuantity": "5", "RequestedQuantityUnit": "EA", "NetAmount": "75000.00", "TransactionCurrency": "USD"}, {"SalesQuotation": "2000005678", "SalesQuotationItem": "000020", "Material": "SPARE-001", "Plant": "1010", "RequestedQuantity": "10", "RequestedQuantityUnit": "EA", "NetAmount": "50000.00", "TransactionCurrency": "USD"}]}
+        },
+        "get_a_salesquotationitem_for_api_sales_quotation_srv": {
+          "description": "Retrieve a specific sales quotation item.",
+          "input_schema": {"type": "object", "properties": {"SalesQuotation": {"type": "string"}, "SalesQuotationItem": {"type": "string"}}, "required": ["SalesQuotation", "SalesQuotationItem"]},
+          "mock_response": {"SalesQuotation": "2000005678", "SalesQuotationItem": "000010", "Material": "MAT-IND-001", "MaterialName": "Industrial Equipment X500", "Plant": "1010", "RequestedQuantity": "5", "RequestedQuantityUnit": "EA", "NetAmount": "75000.00", "TransactionCurrency": "USD"}
+        },
+        "count_a_salesquotationitem_for_api_sales_quotation_srv": {
+          "description": "Count items in a sales quotation.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        },
+        "list_a_salesquotationpartner_for_api_sales_quotation_srv": {
+          "description": "Retrieve partners for a sales quotation.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"SalesQuotation": "2000005678", "PartnerFunction": "AG", "Customer": "CUST-1001"}]}
+        },
+        "get_a_salesquotationpartner_for_api_sales_quotation_srv": {
+          "description": "Retrieve a specific partner for a sales quotation.",
+          "input_schema": {"type": "object", "properties": {"SalesQuotation": {"type": "string"}, "PartnerFunction": {"type": "string"}}, "required": ["SalesQuotation", "PartnerFunction"]},
+          "mock_response": {"SalesQuotation": "2000005678", "PartnerFunction": "AG", "Customer": "CUST-1001", "CustomerName": "Stellar Industrial Corp"}
+        },
+        "count_a_salesquotationpartner_for_api_sales_quotation_srv": {
+          "description": "Count partners for a sales quotation.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        }
+      }
+    },
+    "sap-s4-billingdocument-0001-mcp-server": {
+      "mcp_server_name": "sap.s4:apiResource:CE_BILLINGDOCUMENT_0001:v1",
+      "description": "SAP S/4HANA Billing Document MCP server for creating billing documents and posting to accounting.",
+      "tools": {
+        "get_metadata_sap_self": {
+          "description": "Retrieve OData metadata for the Billing Document API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"$metadata": "Billing Document OData metadata retrieved successfully."}
+        },
+        "batch_for_sap_self": {
+          "description": "Execute batch OData requests for the Billing Document API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"responses": []}
+        },
+        "list_billingdocument_for_sap_self": {
+          "description": "Retrieve a list of billing documents.",
+          "input_schema": {"type": "object", "properties": {"$top": {"type": "string"}, "$filter": {"type": "string"}, "$select": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"BillingDocument": "9000012345", "BillingDocumentType": "F2", "SoldToParty": "CUST-1001", "BillingDocumentDate": "/Date(1764547200000)/", "TotalGrossAmount": "125000.00", "TransactionCurrency": "USD", "AccountingDocExternalReference": "FI-001234", "BillingDocumentIsCancelled": false, "OverallBillingStatus": "C"}, {"BillingDocument": "9000012346", "BillingDocumentType": "F2", "SoldToParty": "CUST-1002", "BillingDocumentDate": "/Date(1764633600000)/", "TotalGrossAmount": "87500.00", "TransactionCurrency": "EUR", "BillingDocumentIsCancelled": false}]}
+        },
+        "get_billingdocument_for_sap_self": {
+          "description": "Retrieve a specific billing document.",
+          "input_schema": {"type": "object", "properties": {"BillingDocument": {"type": "string"}}, "required": ["BillingDocument"]},
+          "mock_response": {"BillingDocument": "9000012345", "BillingDocumentType": "F2", "SoldToParty": "CUST-1001", "BillingDocumentDate": "/Date(1764547200000)/", "TotalGrossAmount": "125000.00", "TransactionCurrency": "USD", "AccountingDocExternalReference": "FI-001234", "BillingDocumentIsCancelled": false, "OverallBillingStatus": "C", "ReferenceSDDocument": "1000012345"}
+        },
+        "count_billingdocument_for_sap_self": {
+          "description": "Count billing documents.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 28
+        },
+        "list_billingdocumentitem_for_sap_self": {
+          "description": "Retrieve items for a billing document.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"BillingDocument": "9000012345", "BillingDocumentItem": "000010", "Material": "MAT-IND-001", "BillingQuantity": "5", "BillingQuantityUnit": "EA", "NetAmount": "75000.00", "TransactionCurrency": "USD"}]}
+        },
+        "get_billingdocumentitem_for_sap_self": {
+          "description": "Retrieve a specific billing document item.",
+          "input_schema": {"type": "object", "properties": {"BillingDocument": {"type": "string"}, "BillingDocumentItem": {"type": "string"}}, "required": ["BillingDocument", "BillingDocumentItem"]},
+          "mock_response": {"BillingDocument": "9000012345", "BillingDocumentItem": "000010", "Material": "MAT-IND-001", "BillingQuantity": "5", "BillingQuantityUnit": "EA", "NetAmount": "75000.00"}
+        },
+        "count_billingdocumentitem_for_sap_self": {
+          "description": "Count billing document items.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        },
+        "list_billingdocumentpartner_for_sap_self": {
+          "description": "Retrieve partners for a billing document.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"BillingDocument": "9000012345", "PartnerFunction": "AG", "Customer": "CUST-1001"}]}
+        },
+        "get_billingdocumentpartner_for_sap_self": {
+          "description": "Retrieve a specific partner for a billing document.",
+          "input_schema": {"type": "object", "properties": {"BillingDocument": {"type": "string"}, "PartnerFunction": {"type": "string"}}, "required": ["BillingDocument", "PartnerFunction"]},
+          "mock_response": {"BillingDocument": "9000012345", "PartnerFunction": "AG", "Customer": "CUST-1001", "CustomerName": "Stellar Industrial Corp"}
+        },
+        "action_createfromsddocument_on_sap_self_billingdocument_type": {
+          "description": "Create billing document from an SD document (sales order or delivery).",
+          "input_schema": {"type": "object", "properties": {"ReferenceSDDocument": {"type": "string"}, "ReferenceSDDocumentCategory": {"type": "string"}}, "required": ["ReferenceSDDocument"]},
+          "mock_response": {"BillingDocument": "9000012347", "BillingDocumentType": "F2", "SoldToParty": "CUST-1001", "BillingDocumentDate": "/Date(1764547200000)/", "TotalGrossAmount": "125000.00", "TransactionCurrency": "USD", "ReferenceSDDocument": "1000012345"}
+        },
+        "action_posttoaccounting_on_sap_self_billingdocument_type": {
+          "description": "Post billing document to accounting (creates accounting document).",
+          "input_schema": {"type": "object", "properties": {"BillingDocument": {"type": "string"}}, "required": ["BillingDocument"]},
+          "mock_response": {"BillingDocument": "9000012345", "AccountingDocument": "0100012345", "FiscalYear": "2026", "CompanyCode": "1000", "PostingDate": "/Date(1764547200000)/", "AccountingDocExternalReference": "FI-001234"}
+        }
+      }
+    },
+    "sap-s4-sales-order-simulation-srv-mcp-server": {
+      "mcp_server_name": "sap.s4:apiResource:API_SALES_ORDER_SIMULATION_SRV:v1",
+      "description": "SAP S/4HANA Sales Order Simulation MCP server for ATP checks, pricing simulation, and credit simulation.",
+      "tools": {
+        "get_metadata_api_sales_order_simulation_srv": {
+          "description": "Retrieve OData metadata for the Sales Order Simulation API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"$metadata": "Sales Order Simulation OData metadata retrieved successfully."}
+        },
+        "batch_for_api_sales_order_simulation_srv": {
+          "description": "Execute batch OData requests for the Sales Order Simulation API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"responses": []}
+        },
+        "create_a_salesordersimulation_for_api_sales_order_simulation_srv": {
+          "description": "Create a sales order simulation for ATP check and pricing.",
+          "input_schema": {"type": "object", "properties": {"SalesOrderType": {"type": "string"}, "SoldToParty": {"type": "string"}, "SalesOrganization": {"type": "string"}, "RequestedDeliveryDate": {"type": "string"}}, "required": ["SalesOrderType", "SoldToParty", "SalesOrganization"]},
+          "mock_response": {"SalesOrderSimulation": "SIM-001", "SalesOrderType": "OR", "SoldToParty": "CUST-1001", "TotalNetAmount": "125000.00", "TransactionCurrency": "USD", "PricingIsCompleted": true, "CreditCheckStatus": "A", "OverallSDProcessStatus": "A"}
+        },
+        "get_a_salesordersimulation_for_api_sales_order_simulation_srv": {
+          "description": "Retrieve a sales order simulation result.",
+          "input_schema": {"type": "object", "properties": {"SalesOrderSimulation": {"type": "string"}}, "required": ["SalesOrderSimulation"]},
+          "mock_response": {"SalesOrderSimulation": "SIM-001", "TotalNetAmount": "125000.00", "TransactionCurrency": "USD", "PricingIsCompleted": true, "CreditCheckStatus": "A"}
+        },
+        "get_a_salesorderitemsimulation": {
+          "description": "Retrieve ATP simulation results for a specific order item.",
+          "input_schema": {"type": "object", "properties": {"SalesOrderSimulation": {"type": "string"}, "SalesOrderItem": {"type": "string"}}, "required": ["SalesOrderSimulation", "SalesOrderItem"]},
+          "mock_response": {"SalesOrderSimulation": "SIM-001", "SalesOrderItem": "000010", "Material": "MAT-IND-001", "RequestedQuantity": "5", "ConfirmedQuantity": "5", "ConfirmedDeliveryDate": "/Date(1764547200000)/", "ATPCheckStatus": "A"}
+        },
+        "count_a_salesorderitemsimulation": {
+          "description": "Count simulated order items.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        },
+        "get_a_salesorderschedulelinesimln": {
+          "description": "Retrieve schedule line simulation results (ATP by date).",
+          "input_schema": {"type": "object", "properties": {"SalesOrderSimulation": {"type": "string"}, "SalesOrderItem": {"type": "string"}, "ScheduleLine": {"type": "string"}}, "required": ["SalesOrderSimulation"]},
+          "mock_response": {"SalesOrderSimulation": "SIM-001", "SalesOrderItem": "000010", "ScheduleLine": "0001", "ConfirmedDeliveryDate": "/Date(1764547200000)/", "OrderQuantity": "5", "ConfdOrderQtyByMatlAvailChk": "5"}
+        },
+        "count_a_salesorderschedulelinesimln": {
+          "description": "Count simulated schedule lines.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 2
+        },
+        "get_a_salesordercreditsimulation": {
+          "description": "Retrieve credit simulation results for the order.",
+          "input_schema": {"type": "object", "properties": {"SalesOrderSimulation": {"type": "string"}}, "required": ["SalesOrderSimulation"]},
+          "mock_response": {"SalesOrderSimulation": "SIM-001", "CreditControlArea": "1000", "CreditLimit": "500000.00", "CreditExposure": "375000.00", "CreditAvailable": "125000.00", "CreditCheckStatus": "A", "CreditCheckStatusName": "No credit block"}
+        },
+        "count_a_salesordercreditsimulation": {
+          "description": "Count credit simulation results.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 1
+        }
+      }
+    },
+    "sap-s4-crdtmbusinesspartner-mcp-server": {
+      "mcp_server_name": "sap.s4:apiResource:API_CRDTMBUSINESSPARTNER:v1",
+      "description": "SAP S/4HANA Credit Management Master Data MCP server for retrieving customer credit profiles.",
+      "tools": {
+        "get_metadata_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve OData metadata for the Credit Management API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"$metadata": "Credit Management OData metadata retrieved successfully."}
+        },
+        "batch_for_cds_api_crdtmbusinesspartner": {
+          "description": "Execute batch OData requests for the Credit Management API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"responses": []}
+        },
+        "list_creditmgmtbusinesspartner_for_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve credit master data for business partners.",
+          "input_schema": {"type": "object", "properties": {"$top": {"type": "string"}, "$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"BusinessPartner": "CUST-1001", "CreditControlArea": "1000", "CreditLimit": "500000.00", "CreditExposure": "375000.00", "CreditLimitUtilizationPercentage": "75.00", "CreditRiskClass": "03", "CreditBlockingReasonCode": "", "CustomerIsBlocked": false, "CreditLimitIsActive": true}, {"BusinessPartner": "CUST-1002", "CreditControlArea": "1000", "CreditLimit": "200000.00", "CreditExposure": "205000.00", "CreditLimitUtilizationPercentage": "102.50", "CreditRiskClass": "05", "CreditBlockingReasonCode": "02", "CustomerIsBlocked": true, "CreditLimitIsActive": true}]}
+        },
+        "get_creditmgmtbusinesspartner_for_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve credit master data for a specific business partner.",
+          "input_schema": {"type": "object", "properties": {"BusinessPartner": {"type": "string"}, "CreditControlArea": {"type": "string"}}, "required": ["BusinessPartner"]},
+          "mock_response": {"BusinessPartner": "CUST-1001", "CreditControlArea": "1000", "CreditLimit": "500000.00", "CreditExposure": "375000.00", "CreditLimitUtilizationPercentage": "75.00", "CreditRiskClass": "03", "CreditBlockingReasonCode": "", "CustomerIsBlocked": false, "CreditLimitIsActive": true, "CreditLimitValidityPeriodEnd": "/Date(1796198400000)/"}
+        },
+        "count_creditmgmtbusinesspartner_for_cds_api_crdtmbusinesspartner": {
+          "description": "Count credit management business partner records.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 125
+        },
+        "list_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve collateral data for a credit account.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": []}
+        },
+        "get_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve a specific collateral record.",
+          "input_schema": {"type": "object", "properties": {"BusinessPartner": {"type": "string"}}, "required": ["BusinessPartner"]},
+          "mock_response": {"BusinessPartner": "CUST-1001", "CollateralType": "01", "CollateralAmount": "0.00"}
+        },
+        "list_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve credit insurance data for a credit account.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": []}
+        },
+        "get_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner": {
+          "description": "Retrieve specific credit insurance record.",
+          "input_schema": {"type": "object", "properties": {"BusinessPartner": {"type": "string"}}, "required": ["BusinessPartner"]},
+          "mock_response": {"BusinessPartner": "CUST-1001", "CreditInsuranceType": "01", "InsuredAmount": "0.00"}
+        }
+      }
+    },
+    "sap-s4-credit-memo-request-srv-mcp-server": {
+      "mcp_server_name": "sap.s4:apiResource:API_CREDIT_MEMO_REQUEST_SRV:v1",
+      "description": "SAP S/4HANA Credit Memo Request MCP server for creating and reading credit memo requests.",
+      "tools": {
+        "get_metadata_api_credit_memo_request_srv": {
+          "description": "Retrieve OData metadata for the Credit Memo Request API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"$metadata": "Credit Memo Request OData metadata retrieved successfully."}
+        },
+        "batch_for_api_credit_memo_request_srv": {
+          "description": "Execute batch OData requests for the Credit Memo Request API.",
+          "input_schema": {"type": "object", "properties": {}, "required": []},
+          "mock_response": {"responses": []}
+        },
+        "list_a_creditmemorequest_for_api_credit_memo_request_srv": {
+          "description": "Retrieve a list of credit memo requests.",
+          "input_schema": {"type": "object", "properties": {"$top": {"type": "string"}, "$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"CreditMemoRequest": "7000001234", "CreditMemoRequestType": "CR", "SoldToParty": "CUST-1001", "SalesOrganization": "1000", "TotalNetAmount": "5000.00", "TransactionCurrency": "USD", "CreditMemoRequestDate": "/Date(1764374400000)/", "SDProcessStatus": "A"}]}
+        },
+        "create_a_creditmemorequest_for_api_credit_memo_request_srv": {
+          "description": "Create a new credit memo request.",
+          "input_schema": {"type": "object", "properties": {"CreditMemoRequestType": {"type": "string"}, "SoldToParty": {"type": "string"}, "SalesOrganization": {"type": "string"}, "SDDocumentReason": {"type": "string"}}, "required": ["CreditMemoRequestType", "SoldToParty", "SalesOrganization"]},
+          "mock_response": {"CreditMemoRequest": "7000001235", "CreditMemoRequestType": "CR", "SoldToParty": "CUST-1001", "SalesOrganization": "1000", "TotalNetAmount": "0.00", "TransactionCurrency": "USD", "SDProcessStatus": "A"}
+        },
+        "get_a_creditmemorequest_for_api_credit_memo_request_srv": {
+          "description": "Retrieve a specific credit memo request.",
+          "input_schema": {"type": "object", "properties": {"CreditMemoRequest": {"type": "string"}}, "required": ["CreditMemoRequest"]},
+          "mock_response": {"CreditMemoRequest": "7000001234", "CreditMemoRequestType": "CR", "SoldToParty": "CUST-1001", "SalesOrganization": "1000", "TotalNetAmount": "5000.00", "TransactionCurrency": "USD", "CreditMemoRequestDate": "/Date(1764374400000)/", "SDDocumentReason": "03", "SDProcessStatus": "A", "ReferenceSDDocument": "1000012345"}
+        },
+        "count_a_creditmemorequest_for_api_credit_memo_request_srv": {
+          "description": "Count credit memo requests.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": 7
+        },
+        "list_a_creditmemoreqpartner_for_api_credit_memo_request_srv": {
+          "description": "Retrieve partners for a credit memo request.",
+          "input_schema": {"type": "object", "properties": {"$filter": {"type": "string"}}, "required": []},
+          "mock_response": {"results": [{"CreditMemoRequest": "7000001234", "PartnerFunction": "AG", "Customer": "CUST-1001"}]}
+        },
+        "get_a_creditmemoreqpartner_for_api_credit_memo_request_srv": {
+          "description": "Retrieve a specific partner for a credit memo request.",
+          "input_schema": {"type": "object", "properties": {"CreditMemoRequest": {"type": "string"}, "PartnerFunction": {"type": "string"}}, "required": ["CreditMemoRequest", "PartnerFunction"]},
+          "mock_response": {"CreditMemoRequest": "7000001234", "PartnerFunction": "AG", "Customer": "CUST-1001", "CustomerName": "Stellar Industrial Corp"}
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created_for_agent": "order-management-agent",
+    "mock_mode": true,
+    "deterministic": true,
+    "total_servers": 6,
+    "total_tools": 74,
+    "generated_from": [
+      "assets/sap-s4-salesorder-0001-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-sales-quotation-srv-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-billingdocument-0001-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-sales-order-simulation-srv-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-crdtmbusinesspartner-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-credit-memo-request-srv-mcp-server/mcp-translation/translation.json"
+    ],
+    "generation_date": "2026-12-02"
+  }
+}

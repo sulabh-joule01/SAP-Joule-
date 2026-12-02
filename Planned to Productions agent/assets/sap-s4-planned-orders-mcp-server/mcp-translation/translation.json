@@ -1,0 +1,1070 @@
+{
+  "mcpTranslationVersion": "0.8",
+  "target": {
+    "ordId": "sap.s4:apiResource:API_PLANNED_ORDERS:v1",
+    "type": "edmx"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/api_planned_orders",
+    "title": "api_planned_orders",
+    "version": "1.0.0",
+    "description": "MCP server for the api_planned_orders service."
+  },
+  "tools": [
+    {
+      "name": "get_metadata_api_planned_orders",
+      "title": "get_metadata_api_planned_orders",
+      "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+      "odataType": {
+        "metadataRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "batch_for_api_planned_orders",
+      "title": "batch_for_api_planned_orders",
+      "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+      "odataType": {
+        "batchRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_a_plannedorder_for_api_planned_orders",
+      "title": "list_A_PlannedOrder_for_api_planned_orders",
+      "description": "Retrieve a list of entities from the A_PlannedOrder collection in the api_planned_orders service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PlannedOrder",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_a_plannedorder_for_api_planned_orders",
+      "title": "create_A_PlannedOrder_for_api_planned_orders",
+      "description": "Create a new instance of the A_PlannedOrder EntitySet in the api_planned_orders service. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PlannedOrder",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "PlannedOrder",
+              "newParameterName": "plannedorder"
+            },
+            {
+              "name": "PlannedOrderType",
+              "newParameterName": "plannedordertype"
+            },
+            {
+              "name": "PlannedOrderProfile",
+              "newParameterName": "plannedorderprofile"
+            },
+            {
+              "name": "Material",
+              "newParameterName": "material"
+            },
+            {
+              "name": "MaterialName",
+              "newParameterName": "materialname"
+            },
+            {
+              "name": "ProductionPlant",
+              "newParameterName": "productionplant"
+            },
+            {
+              "name": "MRPPlant",
+              "newParameterName": "mrpplant"
+            },
+            {
+              "name": "MRPArea",
+              "newParameterName": "mrparea"
+            },
+            {
+              "name": "ProductionVersion",
+              "newParameterName": "productionversion"
+            },
+            {
+              "name": "MaterialProcurementCategory",
+              "newParameterName": "materialprocurementcategory"
+            },
+            {
+              "name": "MaterialProcurementType",
+              "newParameterName": "materialprocurementtype"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "BaseUnit",
+              "newParameterName": "baseunit"
+            },
+            {
+              "name": "TotalQuantity",
+              "newParameterName": "totalquantity"
+            },
+            {
+              "name": "PlndOrderPlannedScrapQty",
+              "newParameterName": "plndorderplannedscrapqty"
+            },
+            {
+              "name": "GoodsReceiptQty",
+              "newParameterName": "goodsreceiptqty"
+            },
+            {
+              "name": "IssuedQuantity",
+              "newParameterName": "issuedquantity"
+            },
+            {
+              "name": "PlndOrderPlannedStartDate",
+              "newParameterName": "plndorderplannedstartdate"
+            },
+            {
+              "name": "PlndOrderPlannedStartTime",
+              "newParameterName": "plndorderplannedstarttime"
+            },
+            {
+              "name": "PlndOrderPlannedEndDate",
+              "newParameterName": "plndorderplannedenddate"
+            },
+            {
+              "name": "PlndOrderPlannedEndTime",
+              "newParameterName": "plndorderplannedendtime"
+            },
+            {
+              "name": "PlannedOrderOpeningDate",
+              "newParameterName": "plannedorderopeningdate"
+            },
+            {
+              "name": "LastChangeDateTime",
+              "newParameterName": "lastchangedatetime"
+            },
+            {
+              "name": "ProductionStartDate",
+              "newParameterName": "productionstartdate"
+            },
+            {
+              "name": "ProductionEndDate",
+              "newParameterName": "productionenddate"
+            },
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "Customer",
+              "newParameterName": "customer"
+            },
+            {
+              "name": "WBSElementInternalID",
+              "newParameterName": "wbselementinternalid"
+            },
+            {
+              "name": "WBSElement",
+              "newParameterName": "wbselement"
+            },
+            {
+              "name": "WBSDescription",
+              "newParameterName": "wbsdescription"
+            },
+            {
+              "name": "AccountAssignmentCategory",
+              "newParameterName": "accountassignmentcategory"
+            },
+            {
+              "name": "Reservation",
+              "newParameterName": "reservation"
+            },
+            {
+              "name": "MRPController",
+              "newParameterName": "mrpcontroller"
+            },
+            {
+              "name": "ProductionSupervisor",
+              "newParameterName": "productionsupervisor"
+            },
+            {
+              "name": "PurchasingGroup",
+              "newParameterName": "purchasinggroup"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "FixedSupplier",
+              "newParameterName": "fixedsupplier"
+            },
+            {
+              "name": "PurchasingDocument",
+              "newParameterName": "purchasingdocument"
+            },
+            {
+              "name": "PurchasingDocumentItem",
+              "newParameterName": "purchasingdocumentitem"
+            },
+            {
+              "name": "QuotaArrangement",
+              "newParameterName": "quotaarrangement"
+            },
+            {
+              "name": "QuotaArrangementItem",
+              "newParameterName": "quotaarrangementitem"
+            },
+            {
+              "name": "SupplierName",
+              "newParameterName": "suppliername"
+            },
+            {
+              "name": "PlannedOrderIsFirm",
+              "newParameterName": "plannedorderisfirm"
+            },
+            {
+              "name": "PlannedOrderIsConvertible",
+              "newParameterName": "plannedorderisconvertible"
+            },
+            {
+              "name": "PlannedOrderBOMIsFixed",
+              "newParameterName": "plannedorderbomisfixed"
+            },
+            {
+              "name": "PlannedOrderCapacityIsDsptchd",
+              "newParameterName": "plannedordercapacityisdsptchd"
+            },
+            {
+              "name": "CapacityRequirement",
+              "newParameterName": "capacityrequirement"
+            },
+            {
+              "name": "CapacityRequirementOrigin",
+              "newParameterName": "capacityrequirementorigin"
+            },
+            {
+              "name": "BillOfOperationsType",
+              "newParameterName": "billofoperationstype"
+            },
+            {
+              "name": "BillOfOperationsGroup",
+              "newParameterName": "billofoperationsgroup"
+            },
+            {
+              "name": "BillOfOperations",
+              "newParameterName": "billofoperations"
+            },
+            {
+              "name": "LastScheduledDate",
+              "newParameterName": "lastscheduleddate"
+            },
+            {
+              "name": "ScheduledBasicEndDate",
+              "newParameterName": "scheduledbasicenddate"
+            },
+            {
+              "name": "ScheduledBasicEndTime",
+              "newParameterName": "scheduledbasicendtime"
+            },
+            {
+              "name": "ScheduledBasicStartDate",
+              "newParameterName": "scheduledbasicstartdate"
+            },
+            {
+              "name": "ScheduledBasicStartTime",
+              "newParameterName": "scheduledbasicstarttime"
+            },
+            {
+              "name": "SchedulingType",
+              "newParameterName": "schedulingtype"
+            },
+            {
+              "name": "to_PlannedOrderCapacity",
+              "newParameterName": "to_plannedordercapacity"
+            },
+            {
+              "name": "to_PlannedOrderComponent",
+              "newParameterName": "to_plannedordercomponent"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "update_a_plannedorder_for_api_planned_orders",
+      "title": "update_A_PlannedOrder_for_api_planned_orders",
+      "description": "Update an entity in A_PlannedOrder EntitySet in the api_planned_orders service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PlannedOrder",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "PlannedOrder",
+              "newParameterName": "plannedorder"
+            },
+            {
+              "name": "PlannedOrderType",
+              "newParameterName": "plannedordertype"
+            },
+            {
+              "name": "PlannedOrderProfile",
+              "newParameterName": "plannedorderprofile"
+            },
+            {
+              "name": "Material",
+              "newParameterName": "material"
+            },
+            {
+              "name": "MaterialName",
+              "newParameterName": "materialname"
+            },
+            {
+              "name": "ProductionPlant",
+              "newParameterName": "productionplant"
+            },
+            {
+              "name": "MRPPlant",
+              "newParameterName": "mrpplant"
+            },
+            {
+              "name": "MRPArea",
+              "newParameterName": "mrparea"
+            },
+            {
+              "name": "ProductionVersion",
+              "newParameterName": "productionversion"
+            },
+            {
+              "name": "MaterialProcurementCategory",
+              "newParameterName": "materialprocurementcategory"
+            },
+            {
+              "name": "MaterialProcurementType",
+              "newParameterName": "materialprocurementtype"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "BaseUnit",
+              "newParameterName": "baseunit"
+            },
+            {
+              "name": "TotalQuantity",
+              "newParameterName": "totalquantity"
+            },
+            {
+              "name": "PlndOrderPlannedScrapQty",
+              "newParameterName": "plndorderplannedscrapqty"
+            },
+            {
+              "name": "GoodsReceiptQty",
+              "newParameterName": "goodsreceiptqty"
+            },
+            {
+              "name": "IssuedQuantity",
+              "newParameterName": "issuedquantity"
+            },
+            {
+              "name": "PlndOrderPlannedStartDate",
+              "newParameterName": "plndorderplannedstartdate"
+            },
+            {
+              "name": "PlndOrderPlannedStartTime",
+              "newParameterName": "plndorderplannedstarttime"
+            },
+            {
+              "name": "PlndOrderPlannedEndDate",
+              "newParameterName": "plndorderplannedenddate"
+            },
+            {
+              "name": "PlndOrderPlannedEndTime",
+              "newParameterName": "plndorderplannedendtime"
+            },
+            {
+              "name": "PlannedOrderOpeningDate",
+              "newParameterName": "plannedorderopeningdate"
+            },
+            {
+              "name": "LastChangeDateTime",
+              "newParameterName": "lastchangedatetime"
+            },
+            {
+              "name": "ProductionStartDate",
+              "newParameterName": "productionstartdate"
+            },
+            {
+              "name": "ProductionEndDate",
+              "newParameterName": "productionenddate"
+            },
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "Customer",
+              "newParameterName": "customer"
+            },
+            {
+              "name": "WBSElementInternalID",
+              "newParameterName": "wbselementinternalid"
+            },
+            {
+              "name": "WBSElement",
+              "newParameterName": "wbselement"
+            },
+            {
+              "name": "WBSDescription",
+              "newParameterName": "wbsdescription"
+            },
+            {
+              "name": "AccountAssignmentCategory",
+              "newParameterName": "accountassignmentcategory"
+            },
+            {
+              "name": "Reservation",
+              "newParameterName": "reservation"
+            },
+            {
+              "name": "MRPController",
+              "newParameterName": "mrpcontroller"
+            },
+            {
+              "name": "ProductionSupervisor",
+              "newParameterName": "productionsupervisor"
+            },
+            {
+              "name": "PurchasingGroup",
+              "newParameterName": "purchasinggroup"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "FixedSupplier",
+              "newParameterName": "fixedsupplier"
+            },
+            {
+              "name": "PurchasingDocument",
+              "newParameterName": "purchasingdocument"
+            },
+            {
+              "name": "PurchasingDocumentItem",
+              "newParameterName": "purchasingdocumentitem"
+            },
+            {
+              "name": "QuotaArrangement",
+              "newParameterName": "quotaarrangement"
+            },
+            {
+              "name": "QuotaArrangementItem",
+              "newParameterName": "quotaarrangementitem"
+            },
+            {
+              "name": "SupplierName",
+              "newParameterName": "suppliername"
+            },
+            {
+              "name": "PlannedOrderIsFirm",
+              "newParameterName": "plannedorderisfirm"
+            },
+            {
+              "name": "PlannedOrderIsConvertible",
+              "newParameterName": "plannedorderisconvertible"
+            },
+            {
+              "name": "PlannedOrderBOMIsFixed",
+              "newParameterName": "plannedorderbomisfixed"
+            },
+            {
+              "name": "PlannedOrderCapacityIsDsptchd",
+              "newParameterName": "plannedordercapacityisdsptchd"
+            },
+            {
+              "name": "CapacityRequirement",
+              "newParameterName": "capacityrequirement"
+            },
+            {
+              "name": "CapacityRequirementOrigin",
+              "newParameterName": "capacityrequirementorigin"
+            },
+            {
+              "name": "BillOfOperationsType",
+              "newParameterName": "billofoperationstype"
+            },
+            {
+              "name": "BillOfOperationsGroup",
+              "newParameterName": "billofoperationsgroup"
+            },
+            {
+              "name": "BillOfOperations",
+              "newParameterName": "billofoperations"
+            },
+            {
+              "name": "LastScheduledDate",
+              "newParameterName": "lastscheduleddate"
+            },
+            {
+              "name": "ScheduledBasicEndDate",
+              "newParameterName": "scheduledbasicenddate"
+            },
+            {
+              "name": "ScheduledBasicEndTime",
+              "newParameterName": "scheduledbasicendtime"
+            },
+            {
+              "name": "ScheduledBasicStartDate",
+              "newParameterName": "scheduledbasicstartdate"
+            },
+            {
+              "name": "ScheduledBasicStartTime",
+              "newParameterName": "scheduledbasicstarttime"
+            },
+            {
+              "name": "SchedulingType",
+              "newParameterName": "schedulingtype"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_a_plannedorder_for_api_planned_orders",
+      "title": "get_A_PlannedOrder_for_api_planned_orders",
+      "description": "Retrieve a single entity by its key from the A_PlannedOrder collection in the api_planned_orders service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PlannedOrder",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "PlannedOrder",
+              "newParameterName": "plannedorder"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_plannedordercapacity_for_api_planned_orders",
+      "title": "list_A_PlannedOrderCapacity_for_api_planned_orders",
+      "description": "Retrieve a list of entities from the A_PlannedOrderCapacity collection in the api_planned_orders service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PlannedOrderCapacity",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_plannedordercomponent_for_api_planned_orders",
+      "title": "list_A_PlannedOrderComponent_for_api_planned_orders",
+      "description": "Retrieve a list of entities from the A_PlannedOrderComponent collection in the api_planned_orders service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PlannedOrderComponent",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "function_plannedorderschedule_for_api_planned_orders",
+      "title": "function_PlannedOrderSchedule_for_api_planned_orders",
+      "description": "OData function: PlannedOrderSchedule (Based on a task list a detailed scheduling of a planned order will be performed.) in the api_planned_orders service. Returns: API_PLANNED_ORDERS.A_PlannedOrderType",
+      "odataType": {
+        "operation": {
+          "name": "PlannedOrderSchedule",
+          "type": "function",
+          "parameters": [
+            {
+              "name": "PlannedOrder",
+              "newParameterName": "plannedorder"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: agent
+
+metadata:
+  name: order-management-agent
+  description: Intelligent SAP S/4HANA Order Management Agent for Stella Manufacturing that manages the full order-to-cash lifecycle including quotation conversion, sales order processing, credit checks, material availability, delivery monitoring, billing, and payment settlement with human approval controls.
+  version: "1.0.0"
+
+provides:
+  apis:
+    - name: order-management-agent
+      kind: a2a
+      ordId: customer.build:apiResource:stella-order-mgmt-01d47.order-management-agent:v1
+
+container:
+  buildPath: .
+  port: 5000
+
+requires:
+  - name: sap-s4-salesorder-0001-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-salesorder-0001-mcp-server:v1
+  - name: sap-s4-sales-quotation-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-sales-quotation-srv-mcp-server:v1
+  - name: sap-s4-billingdocument-0001-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-billingdocument-0001-mcp-server:v1
+  - name: sap-s4-sales-order-simulation-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-sales-order-simulation-srv-mcp-server:v1
+  - name: sap-s4-crdtmbusinesspartner-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-crdtmbusinesspartner-mcp-server:v1
+  - name: sap-s4-credit-memo-request-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-credit-memo-request-srv-mcp-server:v1
+
+probes:
+  startup:
+    path: /.well-known/agent.json
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 18
+  liveness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 15
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readiness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 5
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 3

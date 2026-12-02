@@ -1,0 +1,2200 @@
+[
+  {
+    "name": "get_metadata_api_prod_order_confirmation_2_srv",
+    "title": "get_metadata_api_prod_order_confirmation_2_srv",
+    "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+    "odataType": {
+      "metadataRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "batch_for_api_prod_order_confirmation_2_srv",
+    "title": "batch_for_api_prod_order_confirmation_2_srv",
+    "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+    "odataType": {
+      "batchRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_prodnordconfmatldocitm",
+    "title": "list_ProdnOrdConfMatlDocItm_for_api_prod_order_confirmation_2_srv",
+    "description": "Retrieve a list of entities from the ProdnOrdConfMatlDocItm collection in the api_prod_order_confirmation_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConfMatlDocItm",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_prodnordconfmatldocitm_for_api_prod_order_confirmation_2_srv",
+    "title": "get_ProdnOrdConfMatlDocItm_for_api_prod_order_confirmation_2_srv",
+    "description": "Retrieve a single entity by its key from the ProdnOrdConfMatlDocItm collection in the api_prod_order_confirmation_2_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConfMatlDocItm",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "MaterialDocument",
+            "newParameterName": "materialdocument"
+          },
+          {
+            "name": "MaterialDocumentItem",
+            "newParameterName": "materialdocumentitem"
+          },
+          {
+            "name": "MaterialDocumentYear",
+            "newParameterName": "materialdocumentyear"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_prodnordconfmatldocitm",
+    "title": "count_ProdnOrdConfMatlDocItm_for_api_prod_order_confirmation_2_srv",
+    "description": "Get the total count of entities in the ProdnOrdConfMatlDocItm collection in the api_prod_order_confirmation_2_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConfMatlDocItm",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_prodnorderconfbatchcharc",
+    "title": "list_ProdnOrderConfBatchCharc_for_api_prod_order_confirmation_2_srv",
+    "description": "Retrieve a list of entities from the ProdnOrderConfBatchCharc collection in the api_prod_order_confirmation_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrderConfBatchCharc",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_prodnorderconfbatchcharc",
+    "title": "get_ProdnOrderConfBatchCharc_for_api_prod_order_confirmation_2_srv",
+    "description": "Retrieve a single entity by its key from the ProdnOrderConfBatchCharc collection in the api_prod_order_confirmation_2_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrderConfBatchCharc",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "MaterialDocument",
+            "newParameterName": "materialdocument"
+          },
+          {
+            "name": "MaterialDocumentItem",
+            "newParameterName": "materialdocumentitem"
+          },
+          {
+            "name": "MaterialDocumentYear",
+            "newParameterName": "materialdocumentyear"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "Batch",
+            "newParameterName": "batch"
+          },
+          {
+            "name": "CharcInternalID",
+            "newParameterName": "charcinternalid"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_prodnorderconfbatchcharc",
+    "title": "count_ProdnOrderConfBatchCharc_for_api_prod_order_confirmation_2_srv",
+    "description": "Get the total count of entities in the ProdnOrderConfBatchCharc collection in the api_prod_order_confirmation_2_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrderConfBatchCharc",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_prodnordconf2_for_api_prod_order_confirmation_2_srv",
+    "title": "list_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Retrieve a list of entities from the ProdnOrdConf2 collection in the api_prod_order_confirmation_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_prodnordconf2_for_api_prod_order_confirmation_2_srv",
+    "title": "create_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Create a new instance of the ProdnOrdConf2 EntitySet in the api_prod_order_confirmation_2_srv service. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "OrderID",
+            "newParameterName": "orderid"
+          },
+          {
+            "name": "Sequence",
+            "newParameterName": "sequence"
+          },
+          {
+            "name": "OrderOperation",
+            "newParameterName": "orderoperation"
+          },
+          {
+            "name": "OrderSuboperation",
+            "newParameterName": "ordersuboperation"
+          },
+          {
+            "name": "OrderType",
+            "newParameterName": "ordertype"
+          },
+          {
+            "name": "OrderOperationInternalID",
+            "newParameterName": "orderoperationinternalid"
+          },
+          {
+            "name": "ConfirmationText",
+            "newParameterName": "confirmationtext"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          },
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "OrderPlannedTotalQty",
+            "newParameterName": "orderplannedtotalqty"
+          },
+          {
+            "name": "ProductionUnit",
+            "newParameterName": "productionunit"
+          },
+          {
+            "name": "FinalConfirmationType",
+            "newParameterName": "finalconfirmationtype"
+          },
+          {
+            "name": "IsFinalConfirmation",
+            "newParameterName": "isfinalconfirmation"
+          },
+          {
+            "name": "OpenReservationsIsCleared",
+            "newParameterName": "openreservationsiscleared"
+          },
+          {
+            "name": "IsReversed",
+            "newParameterName": "isreversed"
+          },
+          {
+            "name": "IsReversal",
+            "newParameterName": "isreversal"
+          },
+          {
+            "name": "APIConfHasNoGoodsMovements",
+            "newParameterName": "apiconfhasnogoodsmovements"
+          },
+          {
+            "name": "OrderConfirmationRecordType",
+            "newParameterName": "orderconfirmationrecordtype"
+          },
+          {
+            "name": "ConfirmationEntryDate",
+            "newParameterName": "confirmationentrydate"
+          },
+          {
+            "name": "ConfirmationEntryTime",
+            "newParameterName": "confirmationentrytime"
+          },
+          {
+            "name": "EnteredByUser",
+            "newParameterName": "enteredbyuser"
+          },
+          {
+            "name": "LastChangeDate",
+            "newParameterName": "lastchangedate"
+          },
+          {
+            "name": "LastChangedByUser",
+            "newParameterName": "lastchangedbyuser"
+          },
+          {
+            "name": "ConfirmationExternalEntryDate",
+            "newParameterName": "confirmationexternalentrydate"
+          },
+          {
+            "name": "ConfirmationExternalEntryTime",
+            "newParameterName": "confirmationexternalentrytime"
+          },
+          {
+            "name": "EnteredByExternalUser",
+            "newParameterName": "enteredbyexternaluser"
+          },
+          {
+            "name": "ExternalSystemConfirmation",
+            "newParameterName": "externalsystemconfirmation"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "WorkCenterTypeCode",
+            "newParameterName": "workcentertypecode"
+          },
+          {
+            "name": "WorkCenter",
+            "newParameterName": "workcenter"
+          },
+          {
+            "name": "CapacityCategoryCode",
+            "newParameterName": "capacitycategorycode"
+          },
+          {
+            "name": "CapacityRequirementSplit",
+            "newParameterName": "capacityrequirementsplit"
+          },
+          {
+            "name": "ShiftGrouping",
+            "newParameterName": "shiftgrouping"
+          },
+          {
+            "name": "ShiftDefinition",
+            "newParameterName": "shiftdefinition"
+          },
+          {
+            "name": "Personnel",
+            "newParameterName": "personnel"
+          },
+          {
+            "name": "TimeRecording",
+            "newParameterName": "timerecording"
+          },
+          {
+            "name": "EmployeeWageType",
+            "newParameterName": "employeewagetype"
+          },
+          {
+            "name": "EmployeeWageGroup",
+            "newParameterName": "employeewagegroup"
+          },
+          {
+            "name": "BreakDurationUnit",
+            "newParameterName": "breakdurationunit"
+          },
+          {
+            "name": "BreakDurationUnitISOCode",
+            "newParameterName": "breakdurationunitisocode"
+          },
+          {
+            "name": "BreakDurationUnitSAPCode",
+            "newParameterName": "breakdurationunitsapcode"
+          },
+          {
+            "name": "ConfirmedBreakDuration",
+            "newParameterName": "confirmedbreakduration"
+          },
+          {
+            "name": "EmployeeSuitability",
+            "newParameterName": "employeesuitability"
+          },
+          {
+            "name": "NumberOfEmployees",
+            "newParameterName": "numberofemployees"
+          },
+          {
+            "name": "PostingDate",
+            "newParameterName": "postingdate"
+          },
+          {
+            "name": "ConfirmedExecutionStartDate",
+            "newParameterName": "confirmedexecutionstartdate"
+          },
+          {
+            "name": "ConfirmedExecutionStartTime",
+            "newParameterName": "confirmedexecutionstarttime"
+          },
+          {
+            "name": "ConfirmedSetupEndDate",
+            "newParameterName": "confirmedsetupenddate"
+          },
+          {
+            "name": "ConfirmedSetupEndTime",
+            "newParameterName": "confirmedsetupendtime"
+          },
+          {
+            "name": "ConfirmedProcessingStartDate",
+            "newParameterName": "confirmedprocessingstartdate"
+          },
+          {
+            "name": "ConfirmedProcessingStartTime",
+            "newParameterName": "confirmedprocessingstarttime"
+          },
+          {
+            "name": "ConfirmedProcessingEndDate",
+            "newParameterName": "confirmedprocessingenddate"
+          },
+          {
+            "name": "ConfirmedProcessingEndTime",
+            "newParameterName": "confirmedprocessingendtime"
+          },
+          {
+            "name": "ConfirmedTeardownStartDate",
+            "newParameterName": "confirmedteardownstartdate"
+          },
+          {
+            "name": "ConfirmedTeardownStartTime",
+            "newParameterName": "confirmedteardownstarttime"
+          },
+          {
+            "name": "ConfirmedExecutionEndDate",
+            "newParameterName": "confirmedexecutionenddate"
+          },
+          {
+            "name": "ConfirmedExecutionEndTime",
+            "newParameterName": "confirmedexecutionendtime"
+          },
+          {
+            "name": "ConfirmationUnit",
+            "newParameterName": "confirmationunit"
+          },
+          {
+            "name": "ConfirmationUnitISOCode",
+            "newParameterName": "confirmationunitisocode"
+          },
+          {
+            "name": "ConfirmationUnitSAPCode",
+            "newParameterName": "confirmationunitsapcode"
+          },
+          {
+            "name": "ConfirmationYieldQuantity",
+            "newParameterName": "confirmationyieldquantity"
+          },
+          {
+            "name": "ConfirmationScrapQuantity",
+            "newParameterName": "confirmationscrapquantity"
+          },
+          {
+            "name": "ConfirmationReworkQuantity",
+            "newParameterName": "confirmationreworkquantity"
+          },
+          {
+            "name": "VarianceReasonCode",
+            "newParameterName": "variancereasoncode"
+          },
+          {
+            "name": "OpWorkQuantityUnit1",
+            "newParameterName": "opworkquantityunit1"
+          },
+          {
+            "name": "WorkQuantityUnit1ISOCode",
+            "newParameterName": "workquantityunit1isocode"
+          },
+          {
+            "name": "WorkQuantityUnit1SAPCode",
+            "newParameterName": "workquantityunit1sapcode"
+          },
+          {
+            "name": "OpConfirmedWorkQuantity1",
+            "newParameterName": "opconfirmedworkquantity1"
+          },
+          {
+            "name": "NoFurtherOpWorkQuantity1IsExpd",
+            "newParameterName": "nofurtheropworkquantity1isexpd"
+          },
+          {
+            "name": "OpWorkQuantityUnit2",
+            "newParameterName": "opworkquantityunit2"
+          },
+          {
+            "name": "WorkQuantityUnit2ISOCode",
+            "newParameterName": "workquantityunit2isocode"
+          },
+          {
+            "name": "WorkQuantityUnit2SAPCode",
+            "newParameterName": "workquantityunit2sapcode"
+          },
+          {
+            "name": "OpConfirmedWorkQuantity2",
+            "newParameterName": "opconfirmedworkquantity2"
+          },
+          {
+            "name": "NoFurtherOpWorkQuantity2IsExpd",
+            "newParameterName": "nofurtheropworkquantity2isexpd"
+          },
+          {
+            "name": "OpWorkQuantityUnit3",
+            "newParameterName": "opworkquantityunit3"
+          },
+          {
+            "name": "WorkQuantityUnit3ISOCode",
+            "newParameterName": "workquantityunit3isocode"
+          },
+          {
+            "name": "WorkQuantityUnit3SAPCode",
+            "newParameterName": "workquantityunit3sapcode"
+          },
+          {
+            "name": "OpConfirmedWorkQuantity3",
+            "newParameterName": "opconfirmedworkquantity3"
+          },
+          {
+            "name": "NoFurtherOpWorkQuantity3IsExpd",
+            "newParameterName": "nofurtheropworkquantity3isexpd"
+          },
+          {
+            "name": "OpWorkQuantityUnit4",
+            "newParameterName": "opworkquantityunit4"
+          },
+          {
+            "name": "WorkQuantityUnit4ISOCode",
+            "newParameterName": "workquantityunit4isocode"
+          },
+          {
+            "name": "WorkQuantityUnit4SAPCode",
+            "newParameterName": "workquantityunit4sapcode"
+          },
+          {
+            "name": "OpConfirmedWorkQuantity4",
+            "newParameterName": "opconfirmedworkquantity4"
+          },
+          {
+            "name": "NoFurtherOpWorkQuantity4IsExpd",
+            "newParameterName": "nofurtheropworkquantity4isexpd"
+          },
+          {
+            "name": "OpWorkQuantityUnit5",
+            "newParameterName": "opworkquantityunit5"
+          },
+          {
+            "name": "WorkQuantityUnit5ISOCode",
+            "newParameterName": "workquantityunit5isocode"
+          },
+          {
+            "name": "WorkQuantityUnit5SAPCode",
+            "newParameterName": "workquantityunit5sapcode"
+          },
+          {
+            "name": "OpConfirmedWorkQuantity5",
+            "newParameterName": "opconfirmedworkquantity5"
+          },
+          {
+            "name": "NoFurtherOpWorkQuantity5IsExpd",
+            "newParameterName": "nofurtheropworkquantity5isexpd"
+          },
+          {
+            "name": "OpWorkQuantityUnit6",
+            "newParameterName": "opworkquantityunit6"
+          },
+          {
+            "name": "WorkQuantityUnit6ISOCode",
+            "newParameterName": "workquantityunit6isocode"
+          },
+          {
+            "name": "WorkQuantityUnit6SAPCode",
+            "newParameterName": "workquantityunit6sapcode"
+          },
+          {
+            "name": "OpConfirmedWorkQuantity6",
+            "newParameterName": "opconfirmedworkquantity6"
+          },
+          {
+            "name": "NoFurtherOpWorkQuantity6IsExpd",
+            "newParameterName": "nofurtheropworkquantity6isexpd"
+          },
+          {
+            "name": "BusinessProcessEntryUnit",
+            "newParameterName": "businessprocessentryunit"
+          },
+          {
+            "name": "BusProcessEntrUnitISOCode",
+            "newParameterName": "busprocessentrunitisocode"
+          },
+          {
+            "name": "BusProcessEntryUnitSAPCode",
+            "newParameterName": "busprocessentryunitsapcode"
+          },
+          {
+            "name": "BusinessProcessConfirmedQty",
+            "newParameterName": "businessprocessconfirmedqty"
+          },
+          {
+            "name": "NoFurtherBusinessProcQtyIsExpd",
+            "newParameterName": "nofurtherbusinessprocqtyisexpd"
+          },
+          {
+            "name": "to_ProdnOrdConfMatlDocItm",
+            "newParameterName": "to_prodnordconfmatldocitm"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_prodnordconf2_for_api_prod_order_confirmation_2_srv",
+    "title": "get_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Retrieve a single entity by its key from the ProdnOrdConf2 collection in the api_prod_order_confirmation_2_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_prodnordconf2_for_api_prod_order_confirmation_2_srv",
+    "title": "count_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Get the total count of entities in the ProdnOrdConf2 collection in the api_prod_order_confirmation_2_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_prodnorderconfbatchcharc_in_prodnordconfmatldocitm",
+    "title": "list_to_ProdnOrderConfBatchCharc_in_ProdnOrdConfMatlDocItm_for_api_prod_order_confirmation_2_srv",
+    "description": "Navigate from ProdnOrdConfMatlDocItm to related ProdnOrderConfBatchCharcType entities via the 'to_ProdnOrderConfBatchCharc' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConfMatlDocItm",
+        "navigationProperty": {
+          "name": "to_ProdnOrderConfBatchCharc",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "MaterialDocument",
+            "newParameterName": "materialdocument"
+          },
+          {
+            "name": "MaterialDocumentItem",
+            "newParameterName": "materialdocumentitem"
+          },
+          {
+            "name": "MaterialDocumentYear",
+            "newParameterName": "materialdocumentyear"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_prodnorderconfbatchcharc_in_prodnordconfmatldocitm",
+    "title": "create_to_ProdnOrderConfBatchCharc_in_ProdnOrdConfMatlDocItm_for_api_prod_order_confirmation_2_srv",
+    "description": "Create a new ProdnOrderConfBatchCharcType entity via the 'to_ProdnOrderConfBatchCharc' navigation property of ProdnOrdConfMatlDocItm. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_prod_order_confirmation_2_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConfMatlDocItm",
+        "navigationProperty": {
+          "name": "to_ProdnOrderConfBatchCharc",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "Characteristic",
+              "newParameterName": "characteristic"
+            },
+            {
+              "name": "CharcValue",
+              "newParameterName": "charcvalue"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "MaterialDocument",
+            "newParameterName": "materialdocument"
+          },
+          {
+            "name": "MaterialDocumentItem",
+            "newParameterName": "materialdocumentitem"
+          },
+          {
+            "name": "MaterialDocumentYear",
+            "newParameterName": "materialdocumentyear"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_prodnorderconfbatchcharc_in_prodnordconfmatldocitm",
+    "title": "count_to_ProdnOrderConfBatchCharc_in_ProdnOrdConfMatlDocItm_for_api_prod_order_confirmation_2_srv",
+    "description": "Count ProdnOrderConfBatchCharcType entities accessible via the 'to_ProdnOrderConfBatchCharc' navigation property of ProdnOrdConfMatlDocItm in the api_prod_order_confirmation_2_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConfMatlDocItm",
+        "navigationProperty": {
+          "name": "to_ProdnOrderConfBatchCharc",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "MaterialDocument",
+            "newParameterName": "materialdocument"
+          },
+          {
+            "name": "MaterialDocumentItem",
+            "newParameterName": "materialdocumentitem"
+          },
+          {
+            "name": "MaterialDocumentYear",
+            "newParameterName": "materialdocumentyear"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_prodnordconfmatldocitm_in_prodnordconf2",
+    "title": "list_to_ProdnOrdConfMatlDocItm_in_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Navigate from ProdnOrdConf2 to related ProdnOrdConfMatlDocItmType entities via the 'to_ProdnOrdConfMatlDocItm' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "navigationProperty": {
+          "name": "to_ProdnOrdConfMatlDocItm",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_prodnordconfmatldocitm_in_prodnordconf2",
+    "title": "create_to_ProdnOrdConfMatlDocItm_in_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Create a new ProdnOrdConfMatlDocItmType entity via the 'to_ProdnOrdConfMatlDocItm' navigation property of ProdnOrdConf2. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_prod_order_confirmation_2_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "navigationProperty": {
+          "name": "to_ProdnOrdConfMatlDocItm",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "OrderType",
+              "newParameterName": "ordertype"
+            },
+            {
+              "name": "OrderID",
+              "newParameterName": "orderid"
+            },
+            {
+              "name": "OrderItem",
+              "newParameterName": "orderitem"
+            },
+            {
+              "name": "ManufacturingOrderCategory",
+              "newParameterName": "manufacturingordercategory"
+            },
+            {
+              "name": "Material",
+              "newParameterName": "material"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "Reservation",
+              "newParameterName": "reservation"
+            },
+            {
+              "name": "ReservationItem",
+              "newParameterName": "reservationitem"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "ProductionSupplyArea",
+              "newParameterName": "productionsupplyarea"
+            },
+            {
+              "name": "Batch",
+              "newParameterName": "batch"
+            },
+            {
+              "name": "InventoryValuationType",
+              "newParameterName": "inventoryvaluationtype"
+            },
+            {
+              "name": "GoodsMovementType",
+              "newParameterName": "goodsmovementtype"
+            },
+            {
+              "name": "GoodsMovementReasonCode",
+              "newParameterName": "goodsmovementreasoncode"
+            },
+            {
+              "name": "GoodsMovementRefDocType",
+              "newParameterName": "goodsmovementrefdoctype"
+            },
+            {
+              "name": "InventoryUsabilityCode",
+              "newParameterName": "inventoryusabilitycode"
+            },
+            {
+              "name": "InventorySpecialStockType",
+              "newParameterName": "inventoryspecialstocktype"
+            },
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "WBSElementExternalID",
+              "newParameterName": "wbselementexternalid"
+            },
+            {
+              "name": "Supplier",
+              "newParameterName": "supplier"
+            },
+            {
+              "name": "Customer",
+              "newParameterName": "customer"
+            },
+            {
+              "name": "ReservationIsFinallyIssued",
+              "newParameterName": "reservationisfinallyissued"
+            },
+            {
+              "name": "IsCompletelyDelivered",
+              "newParameterName": "iscompletelydelivered"
+            },
+            {
+              "name": "ShelfLifeExpirationDate",
+              "newParameterName": "shelflifeexpirationdate"
+            },
+            {
+              "name": "ManufactureDate",
+              "newParameterName": "manufacturedate"
+            },
+            {
+              "name": "StorageType",
+              "newParameterName": "storagetype"
+            },
+            {
+              "name": "StorageBin",
+              "newParameterName": "storagebin"
+            },
+            {
+              "name": "EWMWarehouse",
+              "newParameterName": "ewmwarehouse"
+            },
+            {
+              "name": "EWMStorageBin",
+              "newParameterName": "ewmstoragebin"
+            },
+            {
+              "name": "HandlingUnitExternalID",
+              "newParameterName": "handlingunitexternalid"
+            },
+            {
+              "name": "MaterialDocumentItemText",
+              "newParameterName": "materialdocumentitemtext"
+            },
+            {
+              "name": "EntryUnit",
+              "newParameterName": "entryunit"
+            },
+            {
+              "name": "EntryUnitISOCode",
+              "newParameterName": "entryunitisocode"
+            },
+            {
+              "name": "EntryUnitSAPCode",
+              "newParameterName": "entryunitsapcode"
+            },
+            {
+              "name": "QuantityInEntryUnit",
+              "newParameterName": "quantityinentryunit"
+            },
+            {
+              "name": "to_ProdnOrderConfBatchCharc",
+              "newParameterName": "to_prodnorderconfbatchcharc"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_prodnordconfmatldocitm_in_prodnordconf2",
+    "title": "count_to_ProdnOrdConfMatlDocItm_in_ProdnOrdConf2_for_api_prod_order_confirmation_2_srv",
+    "description": "Count ProdnOrdConfMatlDocItmType entities accessible via the 'to_ProdnOrdConfMatlDocItm' navigation property of ProdnOrdConf2 in the api_prod_order_confirmation_2_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "ProdnOrdConf2",
+        "navigationProperty": {
+          "name": "to_ProdnOrdConfMatlDocItm",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "function_cancelprodnordconf",
+    "title": "function_CancelProdnOrdConf_for_api_prod_order_confirmation_2_srv",
+    "description": "OData function: CancelProdnOrdConf (Cancels a production order confirmation that you specify using the confirmation group and confirmation count.) in the api_prod_order_confirmation_2_srv service. Returns: API_PROD_ORDER_CONFIRMATION_2_SRV.ProdnOrdConf2Type",
+    "odataType": {
+      "operation": {
+        "name": "CancelProdnOrdConf",
+        "type": "function",
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "ConfirmationCount",
+            "newParameterName": "confirmationcount"
+          },
+          {
+            "name": "PostingDate",
+            "newParameterName": "postingdate"
+          },
+          {
+            "name": "ConfirmationText",
+            "newParameterName": "confirmationtext"
+          },
+          {
+            "name": "ExternalSystemConfirmation",
+            "newParameterName": "externalsystemconfirmation"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "function_getconfproposal_for_api_prod_order_confirmation_2_srv",
+    "title": "function_GetConfProposal_for_api_prod_order_confirmation_2_srv",
+    "description": "OData function: GetConfProposal (Fetches proposal data of a confirmation that you specify using the necessary properties depending on the type of confirmation.) in the api_prod_order_confirmation_2_srv service. Returns: API_PROD_ORDER_CONFIRMATION_2_SRV.AProductionorderconf2",
+    "odataType": {
+      "operation": {
+        "name": "GetConfProposal",
+        "type": "function",
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "OrderID",
+            "newParameterName": "orderid"
+          },
+          {
+            "name": "OrderOperation",
+            "newParameterName": "orderoperation"
+          },
+          {
+            "name": "Sequence",
+            "newParameterName": "sequence"
+          },
+          {
+            "name": "OrderSuboperation",
+            "newParameterName": "ordersuboperation"
+          },
+          {
+            "name": "OrderConfirmationRecordType",
+            "newParameterName": "orderconfirmationrecordtype"
+          },
+          {
+            "name": "ConfirmationUnit",
+            "newParameterName": "confirmationunit"
+          },
+          {
+            "name": "ConfirmationUnitISOCode",
+            "newParameterName": "confirmationunitisocode"
+          },
+          {
+            "name": "ConfirmationUnitSAPCode",
+            "newParameterName": "confirmationunitsapcode"
+          },
+          {
+            "name": "ConfirmationYieldQuantity",
+            "newParameterName": "confirmationyieldquantity"
+          },
+          {
+            "name": "ConfirmationScrapQuantity",
+            "newParameterName": "confirmationscrapquantity"
+          },
+          {
+            "name": "ConfirmationReworkQuantity",
+            "newParameterName": "confirmationreworkquantity"
+          },
+          {
+            "name": "QuantityIsToBeProposed",
+            "newParameterName": "quantityistobeproposed"
+          },
+          {
+            "name": "ActivityIsToBeProposed",
+            "newParameterName": "activityistobeproposed"
+          },
+          {
+            "name": "DateAndTimeIsToBeProposed",
+            "newParameterName": "dateandtimeistobeproposed"
+          },
+          {
+            "name": "PersonnelIsToBeProposed",
+            "newParameterName": "personnelistobeproposed"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "function_getgdsmvtproposal_for_api_prod_order_confirmation_2_srv",
+    "title": "function_GetGdsMvtProposal_for_api_prod_order_confirmation_2_srv",
+    "description": "OData function: GetGdsMvtProposal (Fetches proposal data for goods movements of a confirmation that you specify using the necessary properties depending on the type of confirmation.) in the api_prod_order_confirmation_2_srv service. Returns: Collection(API_PROD_ORDER_CONFIRMATION_2_SRV.AProdnordconfmatldocitem)",
+    "odataType": {
+      "operation": {
+        "name": "GetGdsMvtProposal",
+        "type": "function",
+        "parameters": [
+          {
+            "name": "ConfirmationGroup",
+            "newParameterName": "confirmationgroup"
+          },
+          {
+            "name": "OrderID",
+            "newParameterName": "orderid"
+          },
+          {
+            "name": "OrderOperation",
+            "newParameterName": "orderoperation"
+          },
+          {
+            "name": "Sequence",
+            "newParameterName": "sequence"
+          },
+          {
+            "name": "OrderSuboperation",
+            "newParameterName": "ordersuboperation"
+          },
+          {
+            "name": "OrderConfirmationRecordType",
+            "newParameterName": "orderconfirmationrecordtype"
+          },
+          {
+            "name": "ConfirmationUnit",
+            "newParameterName": "confirmationunit"
+          },
+          {
+            "name": "ConfirmationUnitISOCode",
+            "newParameterName": "confirmationunitisocode"
+          },
+          {
+            "name": "ConfirmationUnitSAPCode",
+            "newParameterName": "confirmationunitsapcode"
+          },
+          {
+            "name": "ConfirmationYieldQuantity",
+            "newParameterName": "confirmationyieldquantity"
+          },
+          {
+            "name": "ConfirmationScrapQuantity",
+            "newParameterName": "confirmationscrapquantity"
+          },
+          {
+            "name": "ConfirmationReworkQuantity",
+            "newParameterName": "confirmationreworkquantity"
+          },
+          {
+            "name": "QuantityIsToBeProposed",
+            "newParameterName": "quantityistobeproposed"
+          },
+          {
+            "name": "ActivityIsToBeProposed",
+            "newParameterName": "activityistobeproposed"
+          },
+          {
+            "name": "DateAndTimeIsToBeProposed",
+            "newParameterName": "dateandtimeistobeproposed"
+          },
+          {
+            "name": "PersonnelIsToBeProposed",
+            "newParameterName": "personnelistobeproposed"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  }
+]

@@ -1,0 +1,5905 @@
+{
+  "mcpTranslationVersion": "0.8",
+  "target": {
+    "ordId": "sap.s4:apiResource:API_INFORECORD_PROCESS_SRV:v1",
+    "type": "edmx"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/api_inforecord_process_srv",
+    "title": "api_inforecord_process_srv",
+    "version": "1.0.0",
+    "description": "MCP server for the api_inforecord_process_srv service."
+  },
+  "tools": [
+    {
+      "name": "get_metadata_api_inforecord_process_srv",
+      "title": "get_metadata_api_inforecord_process_srv",
+      "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+      "odataType": {
+        "metadataRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purchasinginforecord_for_api_inforecord_process_srv",
+      "title": "list_A_PurchasingInfoRecord_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurchasingInfoRecord collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecord",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purchasinginforecordnote_for_api_inforecord_process_srv",
+      "title": "list_A_PurchasingInfoRecordNote_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurchasingInfoRecordNote collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecordNote",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purginforecdorganizationnote",
+      "title": "list_A_PurgInfoRecdOrganizationNote_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurgInfoRecdOrganizationNote collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrganizationNote",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purginforecdorgplantdata_for_api_inforecord_process_srv",
+      "title": "list_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurgInfoRecdOrgPlantData collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purginforecdorgpotext_for_api_inforecord_process_srv",
+      "title": "list_A_PurgInfoRecdOrgPOText_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurgInfoRecdOrgPOText collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPOText",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purinforecdprcgcndn_for_api_inforecord_process_srv",
+      "title": "list_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurInfoRecdPrcgCndn collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purinforecdprcgcndnscale_for_api_inforecord_process_srv",
+      "title": "list_A_PurInfoRecdPrcgCndnScale_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurInfoRecdPrcgCndnScale collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnScale",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purinforecdprcgcndnvalidity",
+      "title": "list_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurInfoRecdPrcgCndnValidity collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_purinforecdsuplmntprcgcndn_for_api_inforecord_process_srv",
+      "title": "list_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Retrieve a list of entities from the A_PurInfoRecdSuplmntPrcgCndn collection in the api_inforecord_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_to_purginforecdorgplantdata_in_a_purchasinginforecord",
+      "title": "list_to_PurgInfoRecdOrgPlantData_in_A_PurchasingInfoRecord_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurchasingInfoRecord to related A_PurgInfoRecdOrgPlantDataType entities via the 'to_PurgInfoRecdOrgPlantData' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecord",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purginforecdorgplantdata_in_a_purchasinginforecord",
+      "title": "create_to_PurgInfoRecdOrgPlantData_in_A_PurchasingInfoRecord_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurgInfoRecdOrgPlantDataType entity via the 'to_PurgInfoRecdOrgPlantData' navigation property of A_PurchasingInfoRecord. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecord",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "PurchasingInfoRecord",
+                "newParameterName": "purchasinginforecord_2"
+              },
+              {
+                "name": "PurchasingInfoRecordCategory",
+                "newParameterName": "purchasinginforecordcategory"
+              },
+              {
+                "name": "PurchasingOrganization",
+                "newParameterName": "purchasingorganization"
+              },
+              {
+                "name": "Plant",
+                "newParameterName": "plant"
+              },
+              {
+                "name": "CreatedByUser",
+                "newParameterName": "createdbyuser"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsMarkedForDeletion",
+                "newParameterName": "ismarkedfordeletion"
+              },
+              {
+                "name": "PurchasingGroup",
+                "newParameterName": "purchasinggroup"
+              },
+              {
+                "name": "Currency",
+                "newParameterName": "currency"
+              },
+              {
+                "name": "MinimumPurchaseOrderQuantity",
+                "newParameterName": "minimumpurchaseorderquantity"
+              },
+              {
+                "name": "StandardPurchaseOrderQuantity",
+                "newParameterName": "standardpurchaseorderquantity"
+              },
+              {
+                "name": "MaterialPlannedDeliveryDurn",
+                "newParameterName": "materialplanneddeliverydurn"
+              },
+              {
+                "name": "OverdelivTolrtdLmtRatioInPct",
+                "newParameterName": "overdelivtolrtdlmtratioinpct"
+              },
+              {
+                "name": "UnderdelivTolrtdLmtRatioInPct",
+                "newParameterName": "underdelivtolrtdlmtratioinpct"
+              },
+              {
+                "name": "UnlimitedOverdeliveryIsAllowed",
+                "newParameterName": "unlimitedoverdeliveryisallowed"
+              },
+              {
+                "name": "LastReferencingPurchaseOrder",
+                "newParameterName": "lastreferencingpurchaseorder"
+              },
+              {
+                "name": "LastReferencingPurOrderItem",
+                "newParameterName": "lastreferencingpurorderitem"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "NetPriceAmount",
+                "newParameterName": "netpriceamount"
+              },
+              {
+                "name": "MaterialPriceUnitQty",
+                "newParameterName": "materialpriceunitqty"
+              },
+              {
+                "name": "PurchaseOrderPriceUnit",
+                "newParameterName": "purchaseorderpriceunit"
+              },
+              {
+                "name": "OrderPriceUnitToOrderUnitNmrtr",
+                "newParameterName": "orderpriceunittoorderunitnmrtr"
+              },
+              {
+                "name": "OrdPriceUnitToOrderUnitDnmntr",
+                "newParameterName": "ordpriceunittoorderunitdnmntr"
+              },
+              {
+                "name": "PriceValidityEndDate",
+                "newParameterName": "pricevalidityenddate"
+              },
+              {
+                "name": "ShippingInstruction",
+                "newParameterName": "shippinginstruction"
+              },
+              {
+                "name": "InvoiceIsGoodsReceiptBased",
+                "newParameterName": "invoiceisgoodsreceiptbased"
+              },
+              {
+                "name": "TaxCode",
+                "newParameterName": "taxcode"
+              },
+              {
+                "name": "IncotermsClassification",
+                "newParameterName": "incotermsclassification"
+              },
+              {
+                "name": "IncotermsTransferLocation",
+                "newParameterName": "incotermstransferlocation"
+              },
+              {
+                "name": "IncotermsLocation1",
+                "newParameterName": "incotermslocation1"
+              },
+              {
+                "name": "MaximumOrderQuantity",
+                "newParameterName": "maximumorderquantity"
+              },
+              {
+                "name": "IsRelevantForAutomSrcg",
+                "newParameterName": "isrelevantforautomsrcg"
+              },
+              {
+                "name": "SupplierQuotation",
+                "newParameterName": "supplierquotation"
+              },
+              {
+                "name": "SupplierQuotationDate",
+                "newParameterName": "supplierquotationdate"
+              },
+              {
+                "name": "MinRemainingShelfLife",
+                "newParameterName": "minremainingshelflife"
+              },
+              {
+                "name": "IsEvaluatedRcptSettlmtAllowed",
+                "newParameterName": "isevaluatedrcptsettlmtallowed"
+              },
+              {
+                "name": "IsPurOrderAllwdForInbDeliv",
+                "newParameterName": "ispurorderallwdforinbdeliv"
+              },
+              {
+                "name": "IsOrderAcknRqd",
+                "newParameterName": "isorderacknrqd"
+              },
+              {
+                "name": "IsRetMatlAuthznRqdBySupplier",
+                "newParameterName": "isretmatlauthznrqdbysupplier"
+              },
+              {
+                "name": "IsCashDiscountGranted",
+                "newParameterName": "iscashdiscountgranted"
+              },
+              {
+                "name": "MaterialConditionGroup",
+                "newParameterName": "materialconditiongroup"
+              },
+              {
+                "name": "PurchasingDocumentDate",
+                "newParameterName": "purchasingdocumentdate"
+              },
+              {
+                "name": "ShelfLifeExpirationDatePeriod",
+                "newParameterName": "shelflifeexpirationdateperiod"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierConfirmationControlKey",
+                "newParameterName": "supplierconfirmationcontrolkey"
+              },
+              {
+                "name": "PricingDateControl",
+                "newParameterName": "pricingdatecontrol"
+              },
+              {
+                "name": "TimeDependentTaxValidFromDate",
+                "newParameterName": "timedependenttaxvalidfromdate"
+              },
+              {
+                "name": "TaxCountry",
+                "newParameterName": "taxcountry"
+              },
+              {
+                "name": "MaterialRoundingProfile",
+                "newParameterName": "materialroundingprofile"
+              },
+              {
+                "name": "MatlMstrTxtIsNotRlvtForPOItm",
+                "newParameterName": "matlmstrtxtisnotrlvtforpoitm"
+              },
+              {
+                "name": "ProductionVersion",
+                "newParameterName": "productionversion"
+              },
+              {
+                "name": "PurgDocExportImportProcedure",
+                "newParameterName": "purgdocexportimportprocedure"
+              },
+              {
+                "name": "to_PurgInfoRecd",
+                "newParameterName": "to_purginforecd"
+              },
+              {
+                "name": "to_PurInfoRecdPrcgCndnValidity",
+                "newParameterName": "to_purinforecdprcgcndnvalidity"
+              },
+              {
+                "name": "to_PurInfoRecdPurOrgText",
+                "newParameterName": "to_purinforecdpurorgtext"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purginforecdorgplantdata_in_a_purchasinginforecord",
+      "title": "count_to_PurgInfoRecdOrgPlantData_in_A_PurchasingInfoRecord_for_api_inforecord_process_srv",
+      "description": "Count A_PurgInfoRecdOrgPlantDataType entities accessible via the 'to_PurgInfoRecdOrgPlantData' navigation property of A_PurchasingInfoRecord in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecord",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_to_purchasinginforecord_in_a_purchasinginforecordnote",
+      "title": "get_to_PurchasingInfoRecord_in_A_PurchasingInfoRecordNote_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurchasingInfoRecordNote to the related A_PurchasingInfoRecordType entity via the 'to_PurchasingInfoRecord' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecordNote",
+          "navigationProperty": {
+            "name": "to_PurchasingInfoRecord",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "TextObjectType",
+              "newParameterName": "textobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purchasinginforecord_in_a_purchasinginforecordnote",
+      "title": "update_to_PurchasingInfoRecord_in_A_PurchasingInfoRecordNote_for_api_inforecord_process_srv",
+      "description": "Update the A_PurchasingInfoRecordType entity navigated from A_PurchasingInfoRecordNote via the 'to_PurchasingInfoRecord' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurchasingInfoRecordNote",
+          "navigationProperty": {
+            "name": "to_PurchasingInfoRecord",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsDeleted",
+                "newParameterName": "isdeleted"
+              },
+              {
+                "name": "PurchasingInfoRecordDesc",
+                "newParameterName": "purchasinginforecorddesc"
+              },
+              {
+                "name": "PurgInfoRecNonStockItmSortTerm",
+                "newParameterName": "purginforecnonstockitmsortterm"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyNmrtr",
+                "newParameterName": "orderitemqtytobaseqtynmrtr"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyDnmntr",
+                "newParameterName": "orderitemqtytobaseqtydnmntr"
+              },
+              {
+                "name": "SupplierMaterialNumber",
+                "newParameterName": "suppliermaterialnumber"
+              },
+              {
+                "name": "SupplierRespSalesPersonName",
+                "newParameterName": "supplierrespsalespersonname"
+              },
+              {
+                "name": "SupplierPhoneNumber",
+                "newParameterName": "supplierphonenumber"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "SupplierMaterialGroup",
+                "newParameterName": "suppliermaterialgroup"
+              },
+              {
+                "name": "PriorSupplier",
+                "newParameterName": "priorsupplier"
+              },
+              {
+                "name": "AvailabilityStartDate",
+                "newParameterName": "availabilitystartdate"
+              },
+              {
+                "name": "AvailabilityEndDate",
+                "newParameterName": "availabilityenddate"
+              },
+              {
+                "name": "VarblPurOrdUnitIsActive",
+                "newParameterName": "varblpurordunitisactive"
+              },
+              {
+                "name": "Manufacturer",
+                "newParameterName": "manufacturer"
+              },
+              {
+                "name": "IsRegularSupplier",
+                "newParameterName": "isregularsupplier"
+              },
+              {
+                "name": "SupplierSubrange",
+                "newParameterName": "suppliersubrange"
+              },
+              {
+                "name": "NoDaysReminder1",
+                "newParameterName": "nodaysreminder1"
+              },
+              {
+                "name": "NoDaysReminder2",
+                "newParameterName": "nodaysreminder2"
+              },
+              {
+                "name": "NoDaysReminder3",
+                "newParameterName": "nodaysreminder3"
+              },
+              {
+                "name": "ProductPurchasePointsQty",
+                "newParameterName": "productpurchasepointsqty"
+              },
+              {
+                "name": "ProductPurchasePointsQtyUnit",
+                "newParameterName": "productpurchasepointsqtyunit"
+              },
+              {
+                "name": "SupplierSubrangeSortNumber",
+                "newParameterName": "suppliersubrangesortnumber"
+              },
+              {
+                "name": "LastChangeDateTime",
+                "newParameterName": "lastchangedatetime"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierCertOriginCountry",
+                "newParameterName": "suppliercertorigincountry"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "TextObjectType",
+              "newParameterName": "textobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_to_purginforecdorgplantdata_in_a_purginforecdorganizationnot",
+      "title": "get_to_PurgInfoRecdOrgPlantData_in_A_PurgInfoRecdOrganizationNote_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurgInfoRecdOrganizationNote to the related A_PurgInfoRecdOrgPlantDataType entity via the 'to_PurgInfoRecdOrgPlantData' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrganizationNote",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "TextObjectType",
+              "newParameterName": "textobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purginforecdorgplantdata_in_a_purginforecdorganization",
+      "title": "update_to_PurgInfoRecdOrgPlantData_in_A_PurgInfoRecdOrganizationNote_for_api_inforecord_process_srv",
+      "description": "Update the A_PurgInfoRecdOrgPlantDataType entity navigated from A_PurgInfoRecdOrganizationNote via the 'to_PurgInfoRecdOrgPlantData' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrganizationNote",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "CreatedByUser",
+                "newParameterName": "createdbyuser"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsMarkedForDeletion",
+                "newParameterName": "ismarkedfordeletion"
+              },
+              {
+                "name": "PurchasingGroup",
+                "newParameterName": "purchasinggroup"
+              },
+              {
+                "name": "Currency",
+                "newParameterName": "currency"
+              },
+              {
+                "name": "MinimumPurchaseOrderQuantity",
+                "newParameterName": "minimumpurchaseorderquantity"
+              },
+              {
+                "name": "StandardPurchaseOrderQuantity",
+                "newParameterName": "standardpurchaseorderquantity"
+              },
+              {
+                "name": "MaterialPlannedDeliveryDurn",
+                "newParameterName": "materialplanneddeliverydurn"
+              },
+              {
+                "name": "OverdelivTolrtdLmtRatioInPct",
+                "newParameterName": "overdelivtolrtdlmtratioinpct"
+              },
+              {
+                "name": "UnderdelivTolrtdLmtRatioInPct",
+                "newParameterName": "underdelivtolrtdlmtratioinpct"
+              },
+              {
+                "name": "UnlimitedOverdeliveryIsAllowed",
+                "newParameterName": "unlimitedoverdeliveryisallowed"
+              },
+              {
+                "name": "LastReferencingPurchaseOrder",
+                "newParameterName": "lastreferencingpurchaseorder"
+              },
+              {
+                "name": "LastReferencingPurOrderItem",
+                "newParameterName": "lastreferencingpurorderitem"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "NetPriceAmount",
+                "newParameterName": "netpriceamount"
+              },
+              {
+                "name": "MaterialPriceUnitQty",
+                "newParameterName": "materialpriceunitqty"
+              },
+              {
+                "name": "PurchaseOrderPriceUnit",
+                "newParameterName": "purchaseorderpriceunit"
+              },
+              {
+                "name": "OrderPriceUnitToOrderUnitNmrtr",
+                "newParameterName": "orderpriceunittoorderunitnmrtr"
+              },
+              {
+                "name": "OrdPriceUnitToOrderUnitDnmntr",
+                "newParameterName": "ordpriceunittoorderunitdnmntr"
+              },
+              {
+                "name": "PriceValidityEndDate",
+                "newParameterName": "pricevalidityenddate"
+              },
+              {
+                "name": "ShippingInstruction",
+                "newParameterName": "shippinginstruction"
+              },
+              {
+                "name": "InvoiceIsGoodsReceiptBased",
+                "newParameterName": "invoiceisgoodsreceiptbased"
+              },
+              {
+                "name": "TaxCode",
+                "newParameterName": "taxcode"
+              },
+              {
+                "name": "IncotermsClassification",
+                "newParameterName": "incotermsclassification"
+              },
+              {
+                "name": "IncotermsTransferLocation",
+                "newParameterName": "incotermstransferlocation"
+              },
+              {
+                "name": "IncotermsLocation1",
+                "newParameterName": "incotermslocation1"
+              },
+              {
+                "name": "MaximumOrderQuantity",
+                "newParameterName": "maximumorderquantity"
+              },
+              {
+                "name": "IsRelevantForAutomSrcg",
+                "newParameterName": "isrelevantforautomsrcg"
+              },
+              {
+                "name": "SupplierQuotation",
+                "newParameterName": "supplierquotation"
+              },
+              {
+                "name": "SupplierQuotationDate",
+                "newParameterName": "supplierquotationdate"
+              },
+              {
+                "name": "MinRemainingShelfLife",
+                "newParameterName": "minremainingshelflife"
+              },
+              {
+                "name": "IsEvaluatedRcptSettlmtAllowed",
+                "newParameterName": "isevaluatedrcptsettlmtallowed"
+              },
+              {
+                "name": "IsPurOrderAllwdForInbDeliv",
+                "newParameterName": "ispurorderallwdforinbdeliv"
+              },
+              {
+                "name": "IsOrderAcknRqd",
+                "newParameterName": "isorderacknrqd"
+              },
+              {
+                "name": "IsRetMatlAuthznRqdBySupplier",
+                "newParameterName": "isretmatlauthznrqdbysupplier"
+              },
+              {
+                "name": "IsCashDiscountGranted",
+                "newParameterName": "iscashdiscountgranted"
+              },
+              {
+                "name": "MaterialConditionGroup",
+                "newParameterName": "materialconditiongroup"
+              },
+              {
+                "name": "PurchasingDocumentDate",
+                "newParameterName": "purchasingdocumentdate"
+              },
+              {
+                "name": "ShelfLifeExpirationDatePeriod",
+                "newParameterName": "shelflifeexpirationdateperiod"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierConfirmationControlKey",
+                "newParameterName": "supplierconfirmationcontrolkey"
+              },
+              {
+                "name": "PricingDateControl",
+                "newParameterName": "pricingdatecontrol"
+              },
+              {
+                "name": "TimeDependentTaxValidFromDate",
+                "newParameterName": "timedependenttaxvalidfromdate"
+              },
+              {
+                "name": "TaxCountry",
+                "newParameterName": "taxcountry"
+              },
+              {
+                "name": "MaterialRoundingProfile",
+                "newParameterName": "materialroundingprofile"
+              },
+              {
+                "name": "MatlMstrTxtIsNotRlvtForPOItm",
+                "newParameterName": "matlmstrtxtisnotrlvtforpoitm"
+              },
+              {
+                "name": "ProductionVersion",
+                "newParameterName": "productionversion"
+              },
+              {
+                "name": "PurgDocExportImportProcedure",
+                "newParameterName": "purgdocexportimportprocedure"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "TextObjectType",
+              "newParameterName": "textobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_to_purginforecord_in_a_purginforecdorganizationnote",
+      "title": "get_to_PurgInfoRecord_in_A_PurgInfoRecdOrganizationNote_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurgInfoRecdOrganizationNote to the related A_PurchasingInfoRecordType entity via the 'to_PurgInfoRecord' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrganizationNote",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecord",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "TextObjectType",
+              "newParameterName": "textobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purginforecord_in_a_purginforecdorganizationnote",
+      "title": "update_to_PurgInfoRecord_in_A_PurgInfoRecdOrganizationNote_for_api_inforecord_process_srv",
+      "description": "Update the A_PurchasingInfoRecordType entity navigated from A_PurgInfoRecdOrganizationNote via the 'to_PurgInfoRecord' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrganizationNote",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecord",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsDeleted",
+                "newParameterName": "isdeleted"
+              },
+              {
+                "name": "PurchasingInfoRecordDesc",
+                "newParameterName": "purchasinginforecorddesc"
+              },
+              {
+                "name": "PurgInfoRecNonStockItmSortTerm",
+                "newParameterName": "purginforecnonstockitmsortterm"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyNmrtr",
+                "newParameterName": "orderitemqtytobaseqtynmrtr"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyDnmntr",
+                "newParameterName": "orderitemqtytobaseqtydnmntr"
+              },
+              {
+                "name": "SupplierMaterialNumber",
+                "newParameterName": "suppliermaterialnumber"
+              },
+              {
+                "name": "SupplierRespSalesPersonName",
+                "newParameterName": "supplierrespsalespersonname"
+              },
+              {
+                "name": "SupplierPhoneNumber",
+                "newParameterName": "supplierphonenumber"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "SupplierMaterialGroup",
+                "newParameterName": "suppliermaterialgroup"
+              },
+              {
+                "name": "PriorSupplier",
+                "newParameterName": "priorsupplier"
+              },
+              {
+                "name": "AvailabilityStartDate",
+                "newParameterName": "availabilitystartdate"
+              },
+              {
+                "name": "AvailabilityEndDate",
+                "newParameterName": "availabilityenddate"
+              },
+              {
+                "name": "VarblPurOrdUnitIsActive",
+                "newParameterName": "varblpurordunitisactive"
+              },
+              {
+                "name": "Manufacturer",
+                "newParameterName": "manufacturer"
+              },
+              {
+                "name": "IsRegularSupplier",
+                "newParameterName": "isregularsupplier"
+              },
+              {
+                "name": "SupplierSubrange",
+                "newParameterName": "suppliersubrange"
+              },
+              {
+                "name": "NoDaysReminder1",
+                "newParameterName": "nodaysreminder1"
+              },
+              {
+                "name": "NoDaysReminder2",
+                "newParameterName": "nodaysreminder2"
+              },
+              {
+                "name": "NoDaysReminder3",
+                "newParameterName": "nodaysreminder3"
+              },
+              {
+                "name": "ProductPurchasePointsQty",
+                "newParameterName": "productpurchasepointsqty"
+              },
+              {
+                "name": "ProductPurchasePointsQtyUnit",
+                "newParameterName": "productpurchasepointsqtyunit"
+              },
+              {
+                "name": "SupplierSubrangeSortNumber",
+                "newParameterName": "suppliersubrangesortnumber"
+              },
+              {
+                "name": "LastChangeDateTime",
+                "newParameterName": "lastchangedatetime"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierCertOriginCountry",
+                "newParameterName": "suppliercertorigincountry"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "TextObjectType",
+              "newParameterName": "textobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_to_purginforecd_in_a_purginforecdorgplantdata",
+      "title": "get_to_PurgInfoRecd_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurgInfoRecdOrgPlantData to the related A_PurchasingInfoRecordType entity via the 'to_PurgInfoRecd' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecd",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purginforecd_in_a_purginforecdorgplantdata",
+      "title": "update_to_PurgInfoRecd_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Update the A_PurchasingInfoRecordType entity navigated from A_PurgInfoRecdOrgPlantData via the 'to_PurgInfoRecd' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecd",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsDeleted",
+                "newParameterName": "isdeleted"
+              },
+              {
+                "name": "PurchasingInfoRecordDesc",
+                "newParameterName": "purchasinginforecorddesc"
+              },
+              {
+                "name": "PurgInfoRecNonStockItmSortTerm",
+                "newParameterName": "purginforecnonstockitmsortterm"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyNmrtr",
+                "newParameterName": "orderitemqtytobaseqtynmrtr"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyDnmntr",
+                "newParameterName": "orderitemqtytobaseqtydnmntr"
+              },
+              {
+                "name": "SupplierMaterialNumber",
+                "newParameterName": "suppliermaterialnumber"
+              },
+              {
+                "name": "SupplierRespSalesPersonName",
+                "newParameterName": "supplierrespsalespersonname"
+              },
+              {
+                "name": "SupplierPhoneNumber",
+                "newParameterName": "supplierphonenumber"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "SupplierMaterialGroup",
+                "newParameterName": "suppliermaterialgroup"
+              },
+              {
+                "name": "PriorSupplier",
+                "newParameterName": "priorsupplier"
+              },
+              {
+                "name": "AvailabilityStartDate",
+                "newParameterName": "availabilitystartdate"
+              },
+              {
+                "name": "AvailabilityEndDate",
+                "newParameterName": "availabilityenddate"
+              },
+              {
+                "name": "VarblPurOrdUnitIsActive",
+                "newParameterName": "varblpurordunitisactive"
+              },
+              {
+                "name": "Manufacturer",
+                "newParameterName": "manufacturer"
+              },
+              {
+                "name": "IsRegularSupplier",
+                "newParameterName": "isregularsupplier"
+              },
+              {
+                "name": "SupplierSubrange",
+                "newParameterName": "suppliersubrange"
+              },
+              {
+                "name": "NoDaysReminder1",
+                "newParameterName": "nodaysreminder1"
+              },
+              {
+                "name": "NoDaysReminder2",
+                "newParameterName": "nodaysreminder2"
+              },
+              {
+                "name": "NoDaysReminder3",
+                "newParameterName": "nodaysreminder3"
+              },
+              {
+                "name": "ProductPurchasePointsQty",
+                "newParameterName": "productpurchasepointsqty"
+              },
+              {
+                "name": "ProductPurchasePointsQtyUnit",
+                "newParameterName": "productpurchasepointsqtyunit"
+              },
+              {
+                "name": "SupplierSubrangeSortNumber",
+                "newParameterName": "suppliersubrangesortnumber"
+              },
+              {
+                "name": "LastChangeDateTime",
+                "newParameterName": "lastchangedatetime"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierCertOriginCountry",
+                "newParameterName": "suppliercertorigincountry"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_to_purinforecdprcgcndnvalidity_in_a_purginforecdorgplantdat",
+      "title": "list_to_PurInfoRecdPrcgCndnValidity_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurgInfoRecdOrgPlantData to related A_PurInfoRecdPrcgCndnValidityType entities via the 'to_PurInfoRecdPrcgCndnValidity' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purinforecdprcgcndnvalidity_in_a_purginforecdorgplantd",
+      "title": "create_to_PurInfoRecdPrcgCndnValidity_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurInfoRecdPrcgCndnValidityType entity via the 'to_PurInfoRecdPrcgCndnValidity' navigation property of A_PurgInfoRecdOrgPlantData. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "ConditionRecord",
+                "newParameterName": "conditionrecord"
+              },
+              {
+                "name": "ConditionValidityEndDate",
+                "newParameterName": "conditionvalidityenddate"
+              },
+              {
+                "name": "ConditionValidityStartDate",
+                "newParameterName": "conditionvaliditystartdate"
+              },
+              {
+                "name": "ConditionApplication",
+                "newParameterName": "conditionapplication"
+              },
+              {
+                "name": "ConditionType",
+                "newParameterName": "conditiontype"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "PurchasingOrganization",
+                "newParameterName": "purchasingorganization_2"
+              },
+              {
+                "name": "PurchasingInfoRecordCategory",
+                "newParameterName": "purchasinginforecordcategory_2"
+              },
+              {
+                "name": "PurchasingInfoRecord",
+                "newParameterName": "purchasinginforecord_2"
+              },
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "Plant",
+                "newParameterName": "plant_2"
+              },
+              {
+                "name": "to_PurgInfoRecd",
+                "newParameterName": "to_purginforecd"
+              },
+              {
+                "name": "to_PurgInfoRecdOrgPlantData",
+                "newParameterName": "to_purginforecdorgplantdata"
+              },
+              {
+                "name": "to_PurInfoRecdPrcgCndn",
+                "newParameterName": "to_purinforecdprcgcndn"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purinforecdprcgcndnvalidity_in_a_purginforecdorgplantda",
+      "title": "count_to_PurInfoRecdPrcgCndnValidity_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Count A_PurInfoRecdPrcgCndnValidityType entities accessible via the 'to_PurInfoRecdPrcgCndnValidity' navigation property of A_PurgInfoRecdOrgPlantData in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_to_purinforecdpurorgtext_in_a_purginforecdorgplantdata",
+      "title": "list_to_PurInfoRecdPurOrgText_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurgInfoRecdOrgPlantData to related A_PurgInfoRecdOrgPOTextType entities via the 'to_PurInfoRecdPurOrgText' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPurOrgText",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purinforecdpurorgtext_in_a_purginforecdorgplantdata",
+      "title": "create_to_PurInfoRecdPurOrgText_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurgInfoRecdOrgPOTextType entity via the 'to_PurInfoRecdPurOrgText' navigation property of A_PurgInfoRecdOrgPlantData. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPurOrgText",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "Language",
+                "newParameterName": "language"
+              },
+              {
+                "name": "DocumentText",
+                "newParameterName": "documenttext"
+              },
+              {
+                "name": "TechnicalObjectType",
+                "newParameterName": "technicalobjecttype"
+              },
+              {
+                "name": "ArchObjectNumber",
+                "newParameterName": "archobjectnumber"
+              },
+              {
+                "name": "PurchasingInfoRecord",
+                "newParameterName": "purchasinginforecord_2"
+              },
+              {
+                "name": "PurchasingOrganization",
+                "newParameterName": "purchasingorganization_2"
+              },
+              {
+                "name": "PurchasingInfoRecordCategory",
+                "newParameterName": "purchasinginforecordcategory_2"
+              },
+              {
+                "name": "Plant",
+                "newParameterName": "plant_2"
+              },
+              {
+                "name": "NoteDescription",
+                "newParameterName": "notedescription"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purinforecdpurorgtext_in_a_purginforecdorgplantdata",
+      "title": "count_to_PurInfoRecdPurOrgText_in_A_PurgInfoRecdOrgPlantData_for_api_inforecord_process_srv",
+      "description": "Count A_PurgInfoRecdOrgPOTextType entities accessible via the 'to_PurInfoRecdPurOrgText' navigation property of A_PurgInfoRecdOrgPlantData in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurgInfoRecdOrgPlantData",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPurOrgText",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "PurchasingInfoRecordCategory",
+              "newParameterName": "purchasinginforecordcategory"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_to_purginfopricingcndnrecdscale_in_a_purinforecdprcgcndn",
+      "title": "list_to_PurgInfoPricingCndnRecdScale_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdPrcgCndn to related A_PurInfoRecdPrcgCndnScaleType entities via the 'to_PurgInfoPricingCndnRecdScale' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurgInfoPricingCndnRecdScale",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purginfopricingcndnrecdscale_in_a_purinforecdprcgcndn",
+      "title": "create_to_PurgInfoPricingCndnRecdScale_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurInfoRecdPrcgCndnScaleType entity via the 'to_PurgInfoPricingCndnRecdScale' navigation property of A_PurInfoRecdPrcgCndn. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurgInfoPricingCndnRecdScale",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "ConditionRecord",
+                "newParameterName": "conditionrecord_2"
+              },
+              {
+                "name": "ConditionSequentialNumber",
+                "newParameterName": "conditionsequentialnumber"
+              },
+              {
+                "name": "ConditionScaleLine",
+                "newParameterName": "conditionscaleline"
+              },
+              {
+                "name": "ConditionScaleQuantity",
+                "newParameterName": "conditionscalequantity"
+              },
+              {
+                "name": "ConditionScaleQuantityUnit",
+                "newParameterName": "conditionscalequantityunit"
+              },
+              {
+                "name": "ConditionScaleAmount",
+                "newParameterName": "conditionscaleamount"
+              },
+              {
+                "name": "ConditionScaleAmountCurrency",
+                "newParameterName": "conditionscaleamountcurrency"
+              },
+              {
+                "name": "ConditionRateValue",
+                "newParameterName": "conditionratevalue"
+              },
+              {
+                "name": "ConditionRateValueUnit",
+                "newParameterName": "conditionratevalueunit"
+              },
+              {
+                "name": "ConditionRateRatioUnit",
+                "newParameterName": "conditionrateratiounit"
+              },
+              {
+                "name": "ConditionRateRatio",
+                "newParameterName": "conditionrateratio"
+              },
+              {
+                "name": "ConditionCurrency",
+                "newParameterName": "conditioncurrency"
+              },
+              {
+                "name": "ConditionRateAmount",
+                "newParameterName": "conditionrateamount"
+              },
+              {
+                "name": "ConditionScaleIsDeleted",
+                "newParameterName": "conditionscaleisdeleted"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purginfopricingcndnrecdscale_in_a_purinforecdprcgcndn",
+      "title": "count_to_PurgInfoPricingCndnRecdScale_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Count A_PurInfoRecdPrcgCndnScaleType entities accessible via the 'to_PurgInfoPricingCndnRecdScale' navigation property of A_PurInfoRecdPrcgCndn in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurgInfoPricingCndnRecdScale",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_to_purinforecdprcgcndnvalidity_in_a_purinforecdprcgcndn",
+      "title": "list_to_PurInfoRecdPrcgCndnValidity_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdPrcgCndn to related A_PurInfoRecdPrcgCndnValidityType entities via the 'to_PurInfoRecdPrcgCndnValidity' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purinforecdprcgcndnvalidity_in_a_purinforecdprcgcndn",
+      "title": "create_to_PurInfoRecdPrcgCndnValidity_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurInfoRecdPrcgCndnValidityType entity via the 'to_PurInfoRecdPrcgCndnValidity' navigation property of A_PurInfoRecdPrcgCndn. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "ConditionRecord",
+                "newParameterName": "conditionrecord_2"
+              },
+              {
+                "name": "ConditionValidityEndDate",
+                "newParameterName": "conditionvalidityenddate"
+              },
+              {
+                "name": "ConditionValidityStartDate",
+                "newParameterName": "conditionvaliditystartdate"
+              },
+              {
+                "name": "ConditionApplication",
+                "newParameterName": "conditionapplication"
+              },
+              {
+                "name": "ConditionType",
+                "newParameterName": "conditiontype"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "PurchasingOrganization",
+                "newParameterName": "purchasingorganization"
+              },
+              {
+                "name": "PurchasingInfoRecordCategory",
+                "newParameterName": "purchasinginforecordcategory"
+              },
+              {
+                "name": "PurchasingInfoRecord",
+                "newParameterName": "purchasinginforecord"
+              },
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "Plant",
+                "newParameterName": "plant"
+              },
+              {
+                "name": "to_PurgInfoRecd",
+                "newParameterName": "to_purginforecd"
+              },
+              {
+                "name": "to_PurgInfoRecdOrgPlantData",
+                "newParameterName": "to_purginforecdorgplantdata"
+              },
+              {
+                "name": "to_PurInfoRecdPrcgCndn",
+                "newParameterName": "to_purinforecdprcgcndn"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purinforecdprcgcndnvalidity_in_a_purinforecdprcgcndn",
+      "title": "count_to_PurInfoRecdPrcgCndnValidity_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Count A_PurInfoRecdPrcgCndnValidityType entities accessible via the 'to_PurInfoRecdPrcgCndnValidity' navigation property of A_PurInfoRecdPrcgCndn in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_to_purinforecdsuplmntprcgcndn_in_a_purinforecdprcgcndn",
+      "title": "list_to_PurInfoRecdSuplmntPrcgCndn_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdPrcgCndn to related A_PurInfoRecdSuplmntPrcgCndnType entities via the 'to_PurInfoRecdSuplmntPrcgCndn' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdSuplmntPrcgCndn",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purinforecdsuplmntprcgcndn_in_a_purinforecdprcgcndn",
+      "title": "create_to_PurInfoRecdSuplmntPrcgCndn_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurInfoRecdSuplmntPrcgCndnType entity via the 'to_PurInfoRecdSuplmntPrcgCndn' navigation property of A_PurInfoRecdPrcgCndn. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdSuplmntPrcgCndn",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "ConditionRecord",
+                "newParameterName": "conditionrecord_2"
+              },
+              {
+                "name": "ConditionSequentialNumber",
+                "newParameterName": "conditionsequentialnumber"
+              },
+              {
+                "name": "ConditionApplication",
+                "newParameterName": "conditionapplication"
+              },
+              {
+                "name": "ConditionType",
+                "newParameterName": "conditiontype"
+              },
+              {
+                "name": "ConditionValidityEndDate",
+                "newParameterName": "conditionvalidityenddate"
+              },
+              {
+                "name": "ConditionValidityStartDate",
+                "newParameterName": "conditionvaliditystartdate"
+              },
+              {
+                "name": "CreatedByUser",
+                "newParameterName": "createdbyuser"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "ConditionTextID",
+                "newParameterName": "conditiontextid"
+              },
+              {
+                "name": "PricingScaleType",
+                "newParameterName": "pricingscaletype"
+              },
+              {
+                "name": "PricingScaleBasis",
+                "newParameterName": "pricingscalebasis"
+              },
+              {
+                "name": "ConditionScaleQuantity",
+                "newParameterName": "conditionscalequantity"
+              },
+              {
+                "name": "ConditionScaleQuantityUnit",
+                "newParameterName": "conditionscalequantityunit"
+              },
+              {
+                "name": "ConditionScaleAmount",
+                "newParameterName": "conditionscaleamount"
+              },
+              {
+                "name": "ConditionScaleAmountCurrency",
+                "newParameterName": "conditionscaleamountcurrency"
+              },
+              {
+                "name": "ConditionCalculationType",
+                "newParameterName": "conditioncalculationtype"
+              },
+              {
+                "name": "ConditionRateValue",
+                "newParameterName": "conditionratevalue"
+              },
+              {
+                "name": "ConditionRateValueUnit",
+                "newParameterName": "conditionratevalueunit"
+              },
+              {
+                "name": "ConditionRateRatioUnit",
+                "newParameterName": "conditionrateratiounit"
+              },
+              {
+                "name": "ConditionRateRatio",
+                "newParameterName": "conditionrateratio"
+              },
+              {
+                "name": "ConditionCurrency",
+                "newParameterName": "conditioncurrency"
+              },
+              {
+                "name": "ConditionRateAmount",
+                "newParameterName": "conditionrateamount"
+              },
+              {
+                "name": "ConditionQuantity",
+                "newParameterName": "conditionquantity"
+              },
+              {
+                "name": "ConditionQuantityUnit",
+                "newParameterName": "conditionquantityunit"
+              },
+              {
+                "name": "ConditionToBaseQtyNmrtr",
+                "newParameterName": "conditiontobaseqtynmrtr"
+              },
+              {
+                "name": "ConditionToBaseQtyDnmntr",
+                "newParameterName": "conditiontobaseqtydnmntr"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "ConditionLowerLimit",
+                "newParameterName": "conditionlowerlimit"
+              },
+              {
+                "name": "ConditionUpperLimit",
+                "newParameterName": "conditionupperlimit"
+              },
+              {
+                "name": "ConditionAlternativeCurrency",
+                "newParameterName": "conditionalternativecurrency"
+              },
+              {
+                "name": "ConditionExclusion",
+                "newParameterName": "conditionexclusion"
+              },
+              {
+                "name": "ConditionIsDeleted",
+                "newParameterName": "conditionisdeleted"
+              },
+              {
+                "name": "AdditionalValueDays",
+                "newParameterName": "additionalvaluedays"
+              },
+              {
+                "name": "FixedValueDate",
+                "newParameterName": "fixedvaluedate"
+              },
+              {
+                "name": "PaymentTerms",
+                "newParameterName": "paymentterms"
+              },
+              {
+                "name": "CndnMaxNumberOfSalesOrders",
+                "newParameterName": "cndnmaxnumberofsalesorders"
+              },
+              {
+                "name": "MinimumConditionBasisValue",
+                "newParameterName": "minimumconditionbasisvalue"
+              },
+              {
+                "name": "MaximumConditionBasisValue",
+                "newParameterName": "maximumconditionbasisvalue"
+              },
+              {
+                "name": "MaximumConditionAmount",
+                "newParameterName": "maximumconditionamount"
+              },
+              {
+                "name": "IncrementalScale",
+                "newParameterName": "incrementalscale"
+              },
+              {
+                "name": "PricingScaleLine",
+                "newParameterName": "pricingscaleline"
+              },
+              {
+                "name": "ConditionReleaseStatus",
+                "newParameterName": "conditionreleasestatus"
+              },
+              {
+                "name": "to_PurgInfoPricingCndnRecdScale",
+                "newParameterName": "to_purginfopricingcndnrecdscale"
+              },
+              {
+                "name": "to_PurInfoRecdPrcgCndn",
+                "newParameterName": "to_purinforecdprcgcndn"
+              },
+              {
+                "name": "to_PurInfoRecdPrcgCndnValidity",
+                "newParameterName": "to_purinforecdprcgcndnvalidity"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purinforecdsuplmntprcgcndn_in_a_purinforecdprcgcndn",
+      "title": "count_to_PurInfoRecdSuplmntPrcgCndn_in_A_PurInfoRecdPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Count A_PurInfoRecdSuplmntPrcgCndnType entities accessible via the 'to_PurInfoRecdSuplmntPrcgCndn' navigation property of A_PurInfoRecdPrcgCndn in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdSuplmntPrcgCndn",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_to_purginforecd_in_a_purinforecdprcgcndnvalidity",
+      "title": "get_to_PurgInfoRecd_in_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdPrcgCndnValidity to the related A_PurchasingInfoRecordType entity via the 'to_PurgInfoRecd' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecd",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionValidityEndDate",
+              "newParameterName": "conditionvalidityenddate"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purginforecd_in_a_purinforecdprcgcndnvalidity",
+      "title": "update_to_PurgInfoRecd_in_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Update the A_PurchasingInfoRecordType entity navigated from A_PurInfoRecdPrcgCndnValidity via the 'to_PurgInfoRecd' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecd",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsDeleted",
+                "newParameterName": "isdeleted"
+              },
+              {
+                "name": "PurchasingInfoRecordDesc",
+                "newParameterName": "purchasinginforecorddesc"
+              },
+              {
+                "name": "PurgInfoRecNonStockItmSortTerm",
+                "newParameterName": "purginforecnonstockitmsortterm"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyNmrtr",
+                "newParameterName": "orderitemqtytobaseqtynmrtr"
+              },
+              {
+                "name": "OrderItemQtyToBaseQtyDnmntr",
+                "newParameterName": "orderitemqtytobaseqtydnmntr"
+              },
+              {
+                "name": "SupplierMaterialNumber",
+                "newParameterName": "suppliermaterialnumber"
+              },
+              {
+                "name": "SupplierRespSalesPersonName",
+                "newParameterName": "supplierrespsalespersonname"
+              },
+              {
+                "name": "SupplierPhoneNumber",
+                "newParameterName": "supplierphonenumber"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "SupplierMaterialGroup",
+                "newParameterName": "suppliermaterialgroup"
+              },
+              {
+                "name": "PriorSupplier",
+                "newParameterName": "priorsupplier"
+              },
+              {
+                "name": "AvailabilityStartDate",
+                "newParameterName": "availabilitystartdate"
+              },
+              {
+                "name": "AvailabilityEndDate",
+                "newParameterName": "availabilityenddate"
+              },
+              {
+                "name": "VarblPurOrdUnitIsActive",
+                "newParameterName": "varblpurordunitisactive"
+              },
+              {
+                "name": "Manufacturer",
+                "newParameterName": "manufacturer"
+              },
+              {
+                "name": "IsRegularSupplier",
+                "newParameterName": "isregularsupplier"
+              },
+              {
+                "name": "SupplierSubrange",
+                "newParameterName": "suppliersubrange"
+              },
+              {
+                "name": "NoDaysReminder1",
+                "newParameterName": "nodaysreminder1"
+              },
+              {
+                "name": "NoDaysReminder2",
+                "newParameterName": "nodaysreminder2"
+              },
+              {
+                "name": "NoDaysReminder3",
+                "newParameterName": "nodaysreminder3"
+              },
+              {
+                "name": "ProductPurchasePointsQty",
+                "newParameterName": "productpurchasepointsqty"
+              },
+              {
+                "name": "ProductPurchasePointsQtyUnit",
+                "newParameterName": "productpurchasepointsqtyunit"
+              },
+              {
+                "name": "SupplierSubrangeSortNumber",
+                "newParameterName": "suppliersubrangesortnumber"
+              },
+              {
+                "name": "LastChangeDateTime",
+                "newParameterName": "lastchangedatetime"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierCertOriginCountry",
+                "newParameterName": "suppliercertorigincountry"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionValidityEndDate",
+              "newParameterName": "conditionvalidityenddate"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_to_purginforecdorgplantdata_in_a_purinforecdprcgcndnvalidity",
+      "title": "get_to_PurgInfoRecdOrgPlantData_in_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdPrcgCndnValidity to the related A_PurgInfoRecdOrgPlantDataType entity via the 'to_PurgInfoRecdOrgPlantData' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionValidityEndDate",
+              "newParameterName": "conditionvalidityenddate"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purginforecdorgplantdata_in_a_purinforecdprcgcndnvalid",
+      "title": "update_to_PurgInfoRecdOrgPlantData_in_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Update the A_PurgInfoRecdOrgPlantDataType entity navigated from A_PurInfoRecdPrcgCndnValidity via the 'to_PurgInfoRecdOrgPlantData' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "navigationProperty": {
+            "name": "to_PurgInfoRecdOrgPlantData",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "CreatedByUser",
+                "newParameterName": "createdbyuser"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "IsMarkedForDeletion",
+                "newParameterName": "ismarkedfordeletion"
+              },
+              {
+                "name": "PurchasingGroup",
+                "newParameterName": "purchasinggroup"
+              },
+              {
+                "name": "Currency",
+                "newParameterName": "currency"
+              },
+              {
+                "name": "MinimumPurchaseOrderQuantity",
+                "newParameterName": "minimumpurchaseorderquantity"
+              },
+              {
+                "name": "StandardPurchaseOrderQuantity",
+                "newParameterName": "standardpurchaseorderquantity"
+              },
+              {
+                "name": "MaterialPlannedDeliveryDurn",
+                "newParameterName": "materialplanneddeliverydurn"
+              },
+              {
+                "name": "OverdelivTolrtdLmtRatioInPct",
+                "newParameterName": "overdelivtolrtdlmtratioinpct"
+              },
+              {
+                "name": "UnderdelivTolrtdLmtRatioInPct",
+                "newParameterName": "underdelivtolrtdlmtratioinpct"
+              },
+              {
+                "name": "UnlimitedOverdeliveryIsAllowed",
+                "newParameterName": "unlimitedoverdeliveryisallowed"
+              },
+              {
+                "name": "LastReferencingPurchaseOrder",
+                "newParameterName": "lastreferencingpurchaseorder"
+              },
+              {
+                "name": "LastReferencingPurOrderItem",
+                "newParameterName": "lastreferencingpurorderitem"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "NetPriceAmount",
+                "newParameterName": "netpriceamount"
+              },
+              {
+                "name": "MaterialPriceUnitQty",
+                "newParameterName": "materialpriceunitqty"
+              },
+              {
+                "name": "PurchaseOrderPriceUnit",
+                "newParameterName": "purchaseorderpriceunit"
+              },
+              {
+                "name": "OrderPriceUnitToOrderUnitNmrtr",
+                "newParameterName": "orderpriceunittoorderunitnmrtr"
+              },
+              {
+                "name": "OrdPriceUnitToOrderUnitDnmntr",
+                "newParameterName": "ordpriceunittoorderunitdnmntr"
+              },
+              {
+                "name": "PriceValidityEndDate",
+                "newParameterName": "pricevalidityenddate"
+              },
+              {
+                "name": "ShippingInstruction",
+                "newParameterName": "shippinginstruction"
+              },
+              {
+                "name": "InvoiceIsGoodsReceiptBased",
+                "newParameterName": "invoiceisgoodsreceiptbased"
+              },
+              {
+                "name": "TaxCode",
+                "newParameterName": "taxcode"
+              },
+              {
+                "name": "IncotermsClassification",
+                "newParameterName": "incotermsclassification"
+              },
+              {
+                "name": "IncotermsTransferLocation",
+                "newParameterName": "incotermstransferlocation"
+              },
+              {
+                "name": "IncotermsLocation1",
+                "newParameterName": "incotermslocation1"
+              },
+              {
+                "name": "MaximumOrderQuantity",
+                "newParameterName": "maximumorderquantity"
+              },
+              {
+                "name": "IsRelevantForAutomSrcg",
+                "newParameterName": "isrelevantforautomsrcg"
+              },
+              {
+                "name": "SupplierQuotation",
+                "newParameterName": "supplierquotation"
+              },
+              {
+                "name": "SupplierQuotationDate",
+                "newParameterName": "supplierquotationdate"
+              },
+              {
+                "name": "MinRemainingShelfLife",
+                "newParameterName": "minremainingshelflife"
+              },
+              {
+                "name": "IsEvaluatedRcptSettlmtAllowed",
+                "newParameterName": "isevaluatedrcptsettlmtallowed"
+              },
+              {
+                "name": "IsPurOrderAllwdForInbDeliv",
+                "newParameterName": "ispurorderallwdforinbdeliv"
+              },
+              {
+                "name": "IsOrderAcknRqd",
+                "newParameterName": "isorderacknrqd"
+              },
+              {
+                "name": "IsRetMatlAuthznRqdBySupplier",
+                "newParameterName": "isretmatlauthznrqdbysupplier"
+              },
+              {
+                "name": "IsCashDiscountGranted",
+                "newParameterName": "iscashdiscountgranted"
+              },
+              {
+                "name": "MaterialConditionGroup",
+                "newParameterName": "materialconditiongroup"
+              },
+              {
+                "name": "PurchasingDocumentDate",
+                "newParameterName": "purchasingdocumentdate"
+              },
+              {
+                "name": "ShelfLifeExpirationDatePeriod",
+                "newParameterName": "shelflifeexpirationdateperiod"
+              },
+              {
+                "name": "IsEndOfPurposeBlocked",
+                "newParameterName": "isendofpurposeblocked"
+              },
+              {
+                "name": "SupplierConfirmationControlKey",
+                "newParameterName": "supplierconfirmationcontrolkey"
+              },
+              {
+                "name": "PricingDateControl",
+                "newParameterName": "pricingdatecontrol"
+              },
+              {
+                "name": "TimeDependentTaxValidFromDate",
+                "newParameterName": "timedependenttaxvalidfromdate"
+              },
+              {
+                "name": "TaxCountry",
+                "newParameterName": "taxcountry"
+              },
+              {
+                "name": "MaterialRoundingProfile",
+                "newParameterName": "materialroundingprofile"
+              },
+              {
+                "name": "MatlMstrTxtIsNotRlvtForPOItm",
+                "newParameterName": "matlmstrtxtisnotrlvtforpoitm"
+              },
+              {
+                "name": "ProductionVersion",
+                "newParameterName": "productionversion"
+              },
+              {
+                "name": "PurgDocExportImportProcedure",
+                "newParameterName": "purgdocexportimportprocedure"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionValidityEndDate",
+              "newParameterName": "conditionvalidityenddate"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_to_purinforecdprcgcndn_in_a_purinforecdprcgcndnvalidity",
+      "title": "get_to_PurInfoRecdPrcgCndn_in_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdPrcgCndnValidity to the related A_PurInfoRecdPrcgCndnType entity via the 'to_PurInfoRecdPrcgCndn' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndn",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionValidityEndDate",
+              "newParameterName": "conditionvalidityenddate"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purinforecdprcgcndn_in_a_purinforecdprcgcndnvalidity",
+      "title": "update_to_PurInfoRecdPrcgCndn_in_A_PurInfoRecdPrcgCndnValidity_for_api_inforecord_process_srv",
+      "description": "Update the A_PurInfoRecdPrcgCndnType entity navigated from A_PurInfoRecdPrcgCndnValidity via the 'to_PurInfoRecdPrcgCndn' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdPrcgCndnValidity",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndn",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "ConditionSequentialNumber",
+                "newParameterName": "conditionsequentialnumber"
+              },
+              {
+                "name": "ConditionApplication",
+                "newParameterName": "conditionapplication"
+              },
+              {
+                "name": "ConditionType",
+                "newParameterName": "conditiontype"
+              },
+              {
+                "name": "ConditionValidityEndDate",
+                "newParameterName": "conditionvalidityenddate_2"
+              },
+              {
+                "name": "ConditionValidityStartDate",
+                "newParameterName": "conditionvaliditystartdate"
+              },
+              {
+                "name": "CreatedByUser",
+                "newParameterName": "createdbyuser"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "ConditionTextID",
+                "newParameterName": "conditiontextid"
+              },
+              {
+                "name": "PricingScaleType",
+                "newParameterName": "pricingscaletype"
+              },
+              {
+                "name": "PricingScaleBasis",
+                "newParameterName": "pricingscalebasis"
+              },
+              {
+                "name": "ConditionScaleQuantity",
+                "newParameterName": "conditionscalequantity"
+              },
+              {
+                "name": "ConditionScaleQuantityUnit",
+                "newParameterName": "conditionscalequantityunit"
+              },
+              {
+                "name": "ConditionScaleAmount",
+                "newParameterName": "conditionscaleamount"
+              },
+              {
+                "name": "ConditionScaleAmountCurrency",
+                "newParameterName": "conditionscaleamountcurrency"
+              },
+              {
+                "name": "ConditionCalculationType",
+                "newParameterName": "conditioncalculationtype"
+              },
+              {
+                "name": "ConditionRateValue",
+                "newParameterName": "conditionratevalue"
+              },
+              {
+                "name": "ConditionRateValueUnit",
+                "newParameterName": "conditionratevalueunit"
+              },
+              {
+                "name": "ConditionRateRatioUnit",
+                "newParameterName": "conditionrateratiounit"
+              },
+              {
+                "name": "ConditionRateRatio",
+                "newParameterName": "conditionrateratio"
+              },
+              {
+                "name": "ConditionCurrency",
+                "newParameterName": "conditioncurrency"
+              },
+              {
+                "name": "ConditionRateAmount",
+                "newParameterName": "conditionrateamount"
+              },
+              {
+                "name": "ConditionQuantity",
+                "newParameterName": "conditionquantity"
+              },
+              {
+                "name": "ConditionQuantityUnit",
+                "newParameterName": "conditionquantityunit"
+              },
+              {
+                "name": "ConditionToBaseQtyNmrtr",
+                "newParameterName": "conditiontobaseqtynmrtr"
+              },
+              {
+                "name": "ConditionToBaseQtyDnmntr",
+                "newParameterName": "conditiontobaseqtydnmntr"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "ConditionLowerLimit",
+                "newParameterName": "conditionlowerlimit"
+              },
+              {
+                "name": "ConditionUpperLimit",
+                "newParameterName": "conditionupperlimit"
+              },
+              {
+                "name": "ConditionAlternativeCurrency",
+                "newParameterName": "conditionalternativecurrency"
+              },
+              {
+                "name": "ConditionExclusion",
+                "newParameterName": "conditionexclusion"
+              },
+              {
+                "name": "ConditionIsDeleted",
+                "newParameterName": "conditionisdeleted"
+              },
+              {
+                "name": "AdditionalValueDays",
+                "newParameterName": "additionalvaluedays"
+              },
+              {
+                "name": "FixedValueDate",
+                "newParameterName": "fixedvaluedate"
+              },
+              {
+                "name": "PaymentTerms",
+                "newParameterName": "paymentterms"
+              },
+              {
+                "name": "CndnMaxNumberOfSalesOrders",
+                "newParameterName": "cndnmaxnumberofsalesorders"
+              },
+              {
+                "name": "MinimumConditionBasisValue",
+                "newParameterName": "minimumconditionbasisvalue"
+              },
+              {
+                "name": "MaximumConditionBasisValue",
+                "newParameterName": "maximumconditionbasisvalue"
+              },
+              {
+                "name": "MaximumConditionAmount",
+                "newParameterName": "maximumconditionamount"
+              },
+              {
+                "name": "IncrementalScale",
+                "newParameterName": "incrementalscale"
+              },
+              {
+                "name": "PricingScaleLine",
+                "newParameterName": "pricingscaleline"
+              },
+              {
+                "name": "ConditionReleaseStatus",
+                "newParameterName": "conditionreleasestatus"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionValidityEndDate",
+              "newParameterName": "conditionvalidityenddate"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_to_purginfopricingcndnrecdscale_in_a_purinforecdsuplmntprcg",
+      "title": "list_to_PurgInfoPricingCndnRecdScale_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdSuplmntPrcgCndn to related A_PurInfoRecdPrcgCndnScaleType entities via the 'to_PurgInfoPricingCndnRecdScale' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurgInfoPricingCndnRecdScale",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purginfopricingcndnrecdscale_in_a_purinforecdsuplmntpr",
+      "title": "create_to_PurgInfoPricingCndnRecdScale_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurInfoRecdPrcgCndnScaleType entity via the 'to_PurgInfoPricingCndnRecdScale' navigation property of A_PurInfoRecdSuplmntPrcgCndn. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurgInfoPricingCndnRecdScale",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "ConditionRecord",
+                "newParameterName": "conditionrecord_2"
+              },
+              {
+                "name": "ConditionSequentialNumber",
+                "newParameterName": "conditionsequentialnumber_2"
+              },
+              {
+                "name": "ConditionScaleLine",
+                "newParameterName": "conditionscaleline"
+              },
+              {
+                "name": "ConditionScaleQuantity",
+                "newParameterName": "conditionscalequantity"
+              },
+              {
+                "name": "ConditionScaleQuantityUnit",
+                "newParameterName": "conditionscalequantityunit"
+              },
+              {
+                "name": "ConditionScaleAmount",
+                "newParameterName": "conditionscaleamount"
+              },
+              {
+                "name": "ConditionScaleAmountCurrency",
+                "newParameterName": "conditionscaleamountcurrency"
+              },
+              {
+                "name": "ConditionRateValue",
+                "newParameterName": "conditionratevalue"
+              },
+              {
+                "name": "ConditionRateValueUnit",
+                "newParameterName": "conditionratevalueunit"
+              },
+              {
+                "name": "ConditionRateRatioUnit",
+                "newParameterName": "conditionrateratiounit"
+              },
+              {
+                "name": "ConditionRateRatio",
+                "newParameterName": "conditionrateratio"
+              },
+              {
+                "name": "ConditionCurrency",
+                "newParameterName": "conditioncurrency"
+              },
+              {
+                "name": "ConditionRateAmount",
+                "newParameterName": "conditionrateamount"
+              },
+              {
+                "name": "ConditionScaleIsDeleted",
+                "newParameterName": "conditionscaleisdeleted"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purginfopricingcndnrecdscale_in_a_purinforecdsuplmntprc",
+      "title": "count_to_PurgInfoPricingCndnRecdScale_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Count A_PurInfoRecdPrcgCndnScaleType entities accessible via the 'to_PurgInfoPricingCndnRecdScale' navigation property of A_PurInfoRecdSuplmntPrcgCndn in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurgInfoPricingCndnRecdScale",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_to_purinforecdprcgcndn_in_a_purinforecdsuplmntprcgcndn",
+      "title": "get_to_PurInfoRecdPrcgCndn_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdSuplmntPrcgCndn to the related A_PurInfoRecdPrcgCndnType entity via the 'to_PurInfoRecdPrcgCndn' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndn",
+            "crudOperation": "readByKey",
+            "parameters": [
+              {
+                "name": "select"
+              },
+              {
+                "name": "expand"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_to_purinforecdprcgcndn_in_a_purinforecdsuplmntprcgcndn",
+      "title": "update_to_PurInfoRecdPrcgCndn_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Update the A_PurInfoRecdPrcgCndnType entity navigated from A_PurInfoRecdSuplmntPrcgCndn via the 'to_PurInfoRecdPrcgCndn' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndn",
+            "crudOperation": "update",
+            "parameters": [
+              {
+                "name": "ConditionSequentialNumber",
+                "newParameterName": "conditionsequentialnumber_2"
+              },
+              {
+                "name": "ConditionApplication",
+                "newParameterName": "conditionapplication"
+              },
+              {
+                "name": "ConditionType",
+                "newParameterName": "conditiontype"
+              },
+              {
+                "name": "ConditionValidityEndDate",
+                "newParameterName": "conditionvalidityenddate"
+              },
+              {
+                "name": "ConditionValidityStartDate",
+                "newParameterName": "conditionvaliditystartdate"
+              },
+              {
+                "name": "CreatedByUser",
+                "newParameterName": "createdbyuser"
+              },
+              {
+                "name": "CreationDate",
+                "newParameterName": "creationdate"
+              },
+              {
+                "name": "ConditionTextID",
+                "newParameterName": "conditiontextid"
+              },
+              {
+                "name": "PricingScaleType",
+                "newParameterName": "pricingscaletype"
+              },
+              {
+                "name": "PricingScaleBasis",
+                "newParameterName": "pricingscalebasis"
+              },
+              {
+                "name": "ConditionScaleQuantity",
+                "newParameterName": "conditionscalequantity"
+              },
+              {
+                "name": "ConditionScaleQuantityUnit",
+                "newParameterName": "conditionscalequantityunit"
+              },
+              {
+                "name": "ConditionScaleAmount",
+                "newParameterName": "conditionscaleamount"
+              },
+              {
+                "name": "ConditionScaleAmountCurrency",
+                "newParameterName": "conditionscaleamountcurrency"
+              },
+              {
+                "name": "ConditionCalculationType",
+                "newParameterName": "conditioncalculationtype"
+              },
+              {
+                "name": "ConditionRateValue",
+                "newParameterName": "conditionratevalue"
+              },
+              {
+                "name": "ConditionRateValueUnit",
+                "newParameterName": "conditionratevalueunit"
+              },
+              {
+                "name": "ConditionRateRatioUnit",
+                "newParameterName": "conditionrateratiounit"
+              },
+              {
+                "name": "ConditionRateRatio",
+                "newParameterName": "conditionrateratio"
+              },
+              {
+                "name": "ConditionCurrency",
+                "newParameterName": "conditioncurrency"
+              },
+              {
+                "name": "ConditionRateAmount",
+                "newParameterName": "conditionrateamount"
+              },
+              {
+                "name": "ConditionQuantity",
+                "newParameterName": "conditionquantity"
+              },
+              {
+                "name": "ConditionQuantityUnit",
+                "newParameterName": "conditionquantityunit"
+              },
+              {
+                "name": "ConditionToBaseQtyNmrtr",
+                "newParameterName": "conditiontobaseqtynmrtr"
+              },
+              {
+                "name": "ConditionToBaseQtyDnmntr",
+                "newParameterName": "conditiontobaseqtydnmntr"
+              },
+              {
+                "name": "BaseUnit",
+                "newParameterName": "baseunit"
+              },
+              {
+                "name": "ConditionLowerLimit",
+                "newParameterName": "conditionlowerlimit"
+              },
+              {
+                "name": "ConditionUpperLimit",
+                "newParameterName": "conditionupperlimit"
+              },
+              {
+                "name": "ConditionAlternativeCurrency",
+                "newParameterName": "conditionalternativecurrency"
+              },
+              {
+                "name": "ConditionExclusion",
+                "newParameterName": "conditionexclusion"
+              },
+              {
+                "name": "ConditionIsDeleted",
+                "newParameterName": "conditionisdeleted"
+              },
+              {
+                "name": "AdditionalValueDays",
+                "newParameterName": "additionalvaluedays"
+              },
+              {
+                "name": "FixedValueDate",
+                "newParameterName": "fixedvaluedate"
+              },
+              {
+                "name": "PaymentTerms",
+                "newParameterName": "paymentterms"
+              },
+              {
+                "name": "CndnMaxNumberOfSalesOrders",
+                "newParameterName": "cndnmaxnumberofsalesorders"
+              },
+              {
+                "name": "MinimumConditionBasisValue",
+                "newParameterName": "minimumconditionbasisvalue"
+              },
+              {
+                "name": "MaximumConditionBasisValue",
+                "newParameterName": "maximumconditionbasisvalue"
+              },
+              {
+                "name": "MaximumConditionAmount",
+                "newParameterName": "maximumconditionamount"
+              },
+              {
+                "name": "IncrementalScale",
+                "newParameterName": "incrementalscale"
+              },
+              {
+                "name": "PricingScaleLine",
+                "newParameterName": "pricingscaleline"
+              },
+              {
+                "name": "ConditionReleaseStatus",
+                "newParameterName": "conditionreleasestatus"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_to_purinforecdprcgcndnvalidity_in_a_purinforecdsuplmntprcgc",
+      "title": "list_to_PurInfoRecdPrcgCndnValidity_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Navigate from A_PurInfoRecdSuplmntPrcgCndn to related A_PurInfoRecdPrcgCndnValidityType entities via the 'to_PurInfoRecdPrcgCndnValidity' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_inforecord_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "read",
+            "parameters": [
+              {
+                "name": "filter"
+              },
+              {
+                "name": "select"
+              },
+              {
+                "name": "orderby"
+              },
+              {
+                "name": "top"
+              },
+              {
+                "name": "skip"
+              },
+              {
+                "name": "expand"
+              },
+              {
+                "name": "inlinecount"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_to_purinforecdprcgcndnvalidity_in_a_purinforecdsuplmntprc",
+      "title": "create_to_PurInfoRecdPrcgCndnValidity_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Create a new A_PurInfoRecdPrcgCndnValidityType entity via the 'to_PurInfoRecdPrcgCndnValidity' navigation property of A_PurInfoRecdSuplmntPrcgCndn. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_inforecord_process_srv tool first.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "create",
+            "parameters": [
+              {
+                "name": "ConditionRecord",
+                "newParameterName": "conditionrecord_2"
+              },
+              {
+                "name": "ConditionValidityEndDate",
+                "newParameterName": "conditionvalidityenddate"
+              },
+              {
+                "name": "ConditionValidityStartDate",
+                "newParameterName": "conditionvaliditystartdate"
+              },
+              {
+                "name": "ConditionApplication",
+                "newParameterName": "conditionapplication"
+              },
+              {
+                "name": "ConditionType",
+                "newParameterName": "conditiontype"
+              },
+              {
+                "name": "PurgDocOrderQuantityUnit",
+                "newParameterName": "purgdocorderquantityunit"
+              },
+              {
+                "name": "PurchasingOrganization",
+                "newParameterName": "purchasingorganization"
+              },
+              {
+                "name": "PurchasingInfoRecordCategory",
+                "newParameterName": "purchasinginforecordcategory"
+              },
+              {
+                "name": "PurchasingInfoRecord",
+                "newParameterName": "purchasinginforecord"
+              },
+              {
+                "name": "Supplier",
+                "newParameterName": "supplier"
+              },
+              {
+                "name": "MaterialGroup",
+                "newParameterName": "materialgroup"
+              },
+              {
+                "name": "Material",
+                "newParameterName": "material"
+              },
+              {
+                "name": "Plant",
+                "newParameterName": "plant"
+              },
+              {
+                "name": "to_PurgInfoRecd",
+                "newParameterName": "to_purginforecd"
+              },
+              {
+                "name": "to_PurgInfoRecdOrgPlantData",
+                "newParameterName": "to_purginforecdorgplantdata"
+              },
+              {
+                "name": "to_PurInfoRecdPrcgCndn",
+                "newParameterName": "to_purinforecdprcgcndn"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "count_to_purinforecdprcgcndnvalidity_in_a_purinforecdsuplmntprcg",
+      "title": "count_to_PurInfoRecdPrcgCndnValidity_in_A_PurInfoRecdSuplmntPrcgCndn_for_api_inforecord_process_srv",
+      "description": "Count A_PurInfoRecdPrcgCndnValidityType entities accessible via the 'to_PurInfoRecdPrcgCndnValidity' navigation property of A_PurInfoRecdSuplmntPrcgCndn in the api_inforecord_process_srv service. Returns the total number of matching entities.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_PurInfoRecdSuplmntPrcgCndn",
+          "navigationProperty": {
+            "name": "to_PurInfoRecdPrcgCndnValidity",
+            "crudOperation": "count",
+            "parameters": [
+              {
+                "name": "filter"
+              }
+            ]
+          },
+          "parameters": [
+            {
+              "name": "ConditionRecord",
+              "newParameterName": "conditionrecord"
+            },
+            {
+              "name": "ConditionSequentialNumber",
+              "newParameterName": "conditionsequentialnumber"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    }
+  ]
+}

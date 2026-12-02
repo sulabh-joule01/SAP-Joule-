@@ -1,0 +1,944 @@
+{
+  "servers": {
+    "sap-s4-product-srv": {
+      "mcp_server_name": "sap.s4/API_PRODUCT_SRV",
+      "description": "SAP S/4HANA Product Master (A2X) OData API \u2014 read-only access to material master data across plants, storage locations, MRP, valuation, purchasing, sales and quality views.",
+      "tools": {
+        "list_a_product_for_api_product_srv": {
+          "description": "List product master records",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              },
+              "$select": {
+                "type": "string"
+              },
+              "$orderby": {
+                "type": "string"
+              },
+              "$expand": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "BaseUnit": "KG",
+                "MaterialType": "FERT",
+                "MaterialGroup": "EL001",
+                "GrossWeight": "5.500",
+                "NetWeight": "5.000",
+                "WeightUnit": "KG",
+                "MaterialIsConfigurableProduct": false,
+                "ProductOldID": "",
+                "CreationDate": "/Date(1700000000000)/",
+                "LastChangeDate": "/Date(1750000000000)/",
+                "IsMarkedForDeletion": false,
+                "ProductHierarchy": "00001000100001",
+                "Division": "01",
+                "ItemCategoryGroup": "NORM",
+                "MaterialRevisionLevel": "",
+                "MaterialEdition": "00",
+                "BatchManagementIsRequired": false,
+                "SerialIdentProfile": "",
+                "PurchaseOrderQuantityUnit": "KG",
+                "SizeOrDimensionText": "300x200x150",
+                "IndustryStandardName": "ISO-12345",
+                "to_Description": {
+                  "results": [
+                    {
+                      "Material": "MAT-10001",
+                      "Language": "EN",
+                      "MaterialName": "Industrial Gear Assembly Type A"
+                    },
+                    {
+                      "Material": "MAT-10001",
+                      "Language": "DE",
+                      "MaterialName": "Industriegetriebe Bauart A"
+                    },
+                    {
+                      "Material": "MAT-10001",
+                      "Language": "FI",
+                      "MaterialName": "Teollisuusvaihteis-tyyppi A"
+                    }
+                  ]
+                },
+                "to_Plant": {
+                  "results": [
+                    {
+                      "Material": "MAT-10001",
+                      "Plant": "1000",
+                      "MRPType": "PD",
+                      "MRPController": "001",
+                      "LotSizingProcedure": "EX",
+                      "PlanningTimeFence": "5",
+                      "ReorderThresholdQuantity": "0.000",
+                      "MinimumLotSizeQuantity": "10.000",
+                      "MaximumLotSizeQuantity": "500.000"
+                    },
+                    {
+                      "Material": "MAT-10001",
+                      "Plant": "1100",
+                      "MRPType": "PD",
+                      "MRPController": "002",
+                      "LotSizingProcedure": "EX",
+                      "PlanningTimeFence": "5",
+                      "ReorderThresholdQuantity": "0.000",
+                      "MinimumLotSizeQuantity": "10.000",
+                      "MaximumLotSizeQuantity": "500.000"
+                    }
+                  ]
+                }
+              },
+              {
+                "Material": "MAT-10002",
+                "BaseUnit": "KG",
+                "MaterialType": "ROH",
+                "MaterialGroup": "RM001",
+                "GrossWeight": "5.500",
+                "NetWeight": "5.000",
+                "WeightUnit": "KG",
+                "MaterialIsConfigurableProduct": false,
+                "ProductOldID": "",
+                "CreationDate": "/Date(1700000000000)/",
+                "LastChangeDate": "/Date(1750000000000)/",
+                "IsMarkedForDeletion": false,
+                "ProductHierarchy": "00001000100001",
+                "Division": "01",
+                "ItemCategoryGroup": "NORM",
+                "MaterialRevisionLevel": "",
+                "MaterialEdition": "00",
+                "BatchManagementIsRequired": false,
+                "SerialIdentProfile": "",
+                "PurchaseOrderQuantityUnit": "KG",
+                "SizeOrDimensionText": "300x200x150",
+                "IndustryStandardName": "ISO-12345",
+                "to_Description": {
+                  "results": [
+                    {
+                      "Material": "MAT-10001",
+                      "Language": "EN",
+                      "MaterialName": "Industrial Gear Assembly Type A"
+                    },
+                    {
+                      "Material": "MAT-10001",
+                      "Language": "DE",
+                      "MaterialName": "Industriegetriebe Bauart A"
+                    },
+                    {
+                      "Material": "MAT-10001",
+                      "Language": "FI",
+                      "MaterialName": "Teollisuusvaihteis-tyyppi A"
+                    }
+                  ]
+                },
+                "to_Plant": {
+                  "results": [
+                    {
+                      "Material": "MAT-10001",
+                      "Plant": "1000",
+                      "MRPType": "PD",
+                      "MRPController": "001",
+                      "LotSizingProcedure": "EX",
+                      "PlanningTimeFence": "5",
+                      "ReorderThresholdQuantity": "0.000",
+                      "MinimumLotSizeQuantity": "10.000",
+                      "MaximumLotSizeQuantity": "500.000"
+                    },
+                    {
+                      "Material": "MAT-10001",
+                      "Plant": "1100",
+                      "MRPType": "PD",
+                      "MRPController": "002",
+                      "LotSizingProcedure": "EX",
+                      "PlanningTimeFence": "5",
+                      "ReorderThresholdQuantity": "0.000",
+                      "MinimumLotSizeQuantity": "10.000",
+                      "MaximumLotSizeQuantity": "500.000"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "get_a_product_for_api_product_srv": {
+          "description": "Get a single product master record by material number",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "Material": {
+                "type": "string",
+                "description": "Material number"
+              },
+              "$expand": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "Material"
+            ]
+          },
+          "mock_response": {
+            "Material": "MAT-10001",
+            "BaseUnit": "KG",
+            "MaterialType": "FERT",
+            "MaterialGroup": "EL001",
+            "GrossWeight": "5.500",
+            "NetWeight": "5.000",
+            "WeightUnit": "KG",
+            "MaterialIsConfigurableProduct": false,
+            "ProductOldID": "",
+            "CreationDate": "/Date(1700000000000)/",
+            "LastChangeDate": "/Date(1750000000000)/",
+            "IsMarkedForDeletion": false,
+            "ProductHierarchy": "00001000100001",
+            "Division": "01",
+            "ItemCategoryGroup": "NORM",
+            "MaterialRevisionLevel": "",
+            "MaterialEdition": "00",
+            "BatchManagementIsRequired": false,
+            "SerialIdentProfile": "",
+            "PurchaseOrderQuantityUnit": "KG",
+            "SizeOrDimensionText": "300x200x150",
+            "IndustryStandardName": "ISO-12345",
+            "to_Description": {
+              "results": [
+                {
+                  "Material": "MAT-10001",
+                  "Language": "EN",
+                  "MaterialName": "Industrial Gear Assembly Type A"
+                },
+                {
+                  "Material": "MAT-10001",
+                  "Language": "DE",
+                  "MaterialName": "Industriegetriebe Bauart A"
+                },
+                {
+                  "Material": "MAT-10001",
+                  "Language": "FI",
+                  "MaterialName": "Teollisuusvaihteis-tyyppi A"
+                }
+              ]
+            },
+            "to_Plant": {
+              "results": [
+                {
+                  "Material": "MAT-10001",
+                  "Plant": "1000",
+                  "MRPType": "PD",
+                  "MRPController": "001",
+                  "LotSizingProcedure": "EX",
+                  "PlanningTimeFence": "5",
+                  "ReorderThresholdQuantity": "0.000",
+                  "MinimumLotSizeQuantity": "10.000",
+                  "MaximumLotSizeQuantity": "500.000"
+                },
+                {
+                  "Material": "MAT-10001",
+                  "Plant": "1100",
+                  "MRPType": "PD",
+                  "MRPController": "002",
+                  "LotSizingProcedure": "EX",
+                  "PlanningTimeFence": "5",
+                  "ReorderThresholdQuantity": "0.000",
+                  "MinimumLotSizeQuantity": "10.000",
+                  "MaximumLotSizeQuantity": "500.000"
+                }
+              ]
+            }
+          }
+        },
+        "list_a_productplant_for_api_product_srv": {
+          "description": "List product plant data",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              },
+              "$select": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "Plant": "1000",
+                "MRPType": "PD",
+                "MRPController": "001",
+                "LotSizingProcedure": "EX",
+                "PlanningTimeFence": "5",
+                "ReorderThresholdQuantity": "0.000",
+                "MaximumLotSizeQuantity": "500.000",
+                "PurchasingGroup": "001",
+                "PurchasingGracePeriodDays": "0",
+                "PlannedDeliveryDurationInDays": "10",
+                "StorageConditions": "0001",
+                "ProfitCenter": "PC-1001",
+                "ValuationClass": "7920",
+                "PriceControl": "S",
+                "MovingAveragePrice": "150.00",
+                "StandardPrice": "150.00",
+                "PriceUnitQty": "1",
+                "Currency": "EUR"
+              },
+              {
+                "Material": "MAT-10001",
+                "Plant": "1100",
+                "MRPType": "PD",
+                "MRPController": "002",
+                "LotSizingProcedure": "EX",
+                "PlanningTimeFence": "5",
+                "ReorderThresholdQuantity": "0.000",
+                "MaximumLotSizeQuantity": "500.000",
+                "PurchasingGroup": "001",
+                "PurchasingGracePeriodDays": "0",
+                "PlannedDeliveryDurationInDays": "10",
+                "StorageConditions": "0001",
+                "ProfitCenter": "PC-1001",
+                "ValuationClass": "7920",
+                "PriceControl": "S",
+                "MovingAveragePrice": "150.00",
+                "StandardPrice": "150.00",
+                "PriceUnitQty": "1",
+                "Currency": "EUR"
+              }
+            ]
+          }
+        },
+        "get_a_productplant_for_api_product_srv": {
+          "description": "Get plant-specific data for a material",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "Material": {
+                "type": "string"
+              },
+              "Plant": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "Material",
+              "Plant"
+            ]
+          },
+          "mock_response": {
+            "Material": "MAT-10001",
+            "Plant": "1000",
+            "MRPType": "PD",
+            "MRPController": "001",
+            "LotSizingProcedure": "EX",
+            "PlanningTimeFence": "5",
+            "ReorderThresholdQuantity": "0.000",
+            "MaximumLotSizeQuantity": "500.000",
+            "PurchasingGroup": "001",
+            "PurchasingGracePeriodDays": "0",
+            "PlannedDeliveryDurationInDays": "10",
+            "StorageConditions": "0001",
+            "ProfitCenter": "PC-1001",
+            "ValuationClass": "7920",
+            "PriceControl": "S",
+            "MovingAveragePrice": "150.00",
+            "StandardPrice": "150.00",
+            "PriceUnitQty": "1",
+            "Currency": "EUR"
+          }
+        },
+        "list_a_productdescription_for_api_product_srv": {
+          "description": "List material descriptions across languages",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "Language": "EN",
+                "MaterialName": "Industrial Gear Assembly Type A"
+              },
+              {
+                "Material": "MAT-10001",
+                "Language": "DE",
+                "MaterialName": "Industriegetriebe Bauart A"
+              },
+              {
+                "Material": "MAT-10001",
+                "Language": "FI",
+                "MaterialName": "Teollisuusvaihteis-tyyppi A"
+              },
+              {
+                "Material": "MAT-10001",
+                "Language": "SV",
+                "MaterialName": "Industriv\u00e4xel typ A"
+              },
+              {
+                "Material": "MAT-10001",
+                "Language": "FR",
+                "MaterialName": "Engrenage industriel type A"
+              }
+            ]
+          }
+        },
+        "list_a_productvaluation_for_api_product_srv": {
+          "description": "List material valuation data",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "ValuationArea": "1000",
+                "ValuationClass": "7920",
+                "PriceControl": "S",
+                "StandardPrice": "150.00",
+                "MovingAveragePrice": "150.00",
+                "Currency": "EUR",
+                "BaseUnit": "KG"
+              }
+            ]
+          }
+        },
+        "list_a_productunitsofmeasure_for_api_product_srv": {
+          "description": "List units of measure for a material",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$filter": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "AlternativeUnit": "KG",
+                "QuantityNumerator": "1.000",
+                "QuantityDenominator": "1.000",
+                "MaterialVolume": "0.001",
+                "VolumeUnit": "M3",
+                "GrossWeight": "5.500",
+                "WeightUnit": "KG"
+              },
+              {
+                "Material": "MAT-10001",
+                "AlternativeUnit": "PCE",
+                "QuantityNumerator": "1.000",
+                "QuantityDenominator": "5.000",
+                "GrossWeight": "1.100",
+                "WeightUnit": "KG"
+              }
+            ]
+          }
+        },
+        "get_metadata_api_product_srv": {
+          "description": "Retrieve OData service metadata for API_PRODUCT_SRV",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "$metadata": "OData metadata XML"
+          }
+        }
+      }
+    },
+    "sap-s4-clfn-product-srv": {
+      "mcp_server_name": "sap.s4/API_CLFN_PRODUCT_SRV",
+      "description": "SAP S/4HANA Product Classification OData API \u2014 read-only access to product classification attributes and characteristic values.",
+      "tools": {
+        "list_a_clfn_product_for_api_clfn_product_srv": {
+          "description": "List classified products",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              },
+              "$expand": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "MAT-10001",
+                "ClassType": "001",
+                "Class": "PROD_CLASS_A",
+                "ClassIsActive": true,
+                "to_CharacteristicValue": {
+                  "results": [
+                    {
+                      "CharcInternalID": "0000000001",
+                      "Characteristic": "MATERIAL_GRADE",
+                      "CharcValue": "A",
+                      "CharcValuePositionNumber": "0001"
+                    },
+                    {
+                      "CharcInternalID": "0000000002",
+                      "Characteristic": "SURFACE_FINISH",
+                      "CharcValue": "POLISHED",
+                      "CharcValuePositionNumber": "0001"
+                    }
+                  ]
+                }
+              },
+              {
+                "Product": "MAT-10002",
+                "ClassType": "001",
+                "Class": "PROD_CLASS_B",
+                "ClassIsActive": true,
+                "to_CharacteristicValue": {
+                  "results": [
+                    {
+                      "CharcInternalID": "0000000001",
+                      "Characteristic": "MATERIAL_GRADE",
+                      "CharcValue": "A",
+                      "CharcValuePositionNumber": "0001"
+                    },
+                    {
+                      "CharcInternalID": "0000000002",
+                      "Characteristic": "SURFACE_FINISH",
+                      "CharcValue": "POLISHED",
+                      "CharcValuePositionNumber": "0001"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "get_a_clfn_product_for_api_clfn_product_srv": {
+          "description": "Get classification data for a specific product",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "Product": {
+                "type": "string"
+              },
+              "ClassType": {
+                "type": "string"
+              },
+              "Class": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "Product",
+              "ClassType",
+              "Class"
+            ]
+          },
+          "mock_response": {
+            "Product": "MAT-10001",
+            "ClassType": "001",
+            "Class": "PROD_CLASS_A",
+            "ClassIsActive": true,
+            "to_CharacteristicValue": {
+              "results": [
+                {
+                  "CharcInternalID": "0000000001",
+                  "Characteristic": "MATERIAL_GRADE",
+                  "CharcValue": "A",
+                  "CharcValuePositionNumber": "0001"
+                },
+                {
+                  "CharcInternalID": "0000000002",
+                  "Characteristic": "SURFACE_FINISH",
+                  "CharcValue": "POLISHED",
+                  "CharcValuePositionNumber": "0001"
+                }
+              ]
+            }
+          }
+        },
+        "get_metadata_api_clfn_product_srv": {
+          "description": "Retrieve OData service metadata for API_CLFN_PRODUCT_SRV",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "$metadata": "OData metadata XML"
+          }
+        }
+      }
+    },
+    "sap-s4-qualityinforecord-srv": {
+      "mcp_server_name": "sap.s4/API_QUALITYINFORECORD_SRV",
+      "description": "SAP S/4HANA Quality Info Record OData API \u2014 read-only access to quality management data per material and plant.",
+      "tools": {
+        "list_a_quality_info_record_for_cds_api_qualityinforecord_srv": {
+          "description": "List quality info records",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "Plant": "1000",
+                "Supplier": "VEND-001",
+                "MaterialRevisionLevel": "00",
+                "PurchasingOrganization": "1000",
+                "QualityInspectionMemo": "Standard incoming inspection required",
+                "QltyMgmtSystemForSupplier": "ISO9001",
+                "ReleaseUntilDate": "/Date(1800000000000)/",
+                "BlockReason": "",
+                "IsBlocked": false,
+                "InspectionLotOrigin": "01",
+                "InspectionWithSuboperations": false,
+                "CreateQualityInspLotForReturns": false
+              },
+              {
+                "Material": "MAT-10001",
+                "Plant": "1100",
+                "Supplier": "VEND-002",
+                "MaterialRevisionLevel": "00",
+                "PurchasingOrganization": "1000",
+                "QualityInspectionMemo": "Standard incoming inspection required",
+                "QltyMgmtSystemForSupplier": "ISO9001",
+                "ReleaseUntilDate": "/Date(1800000000000)/",
+                "BlockReason": "",
+                "IsBlocked": false,
+                "InspectionLotOrigin": "01",
+                "InspectionWithSuboperations": false,
+                "CreateQualityInspLotForReturns": false
+              }
+            ]
+          }
+        },
+        "get_a_quality_info_record_for_cds_api_qualityinforecord_srv": {
+          "description": "Get a specific quality info record",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "Material": {
+                "type": "string"
+              },
+              "Plant": {
+                "type": "string"
+              },
+              "Supplier": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "Material",
+              "Plant"
+            ]
+          },
+          "mock_response": {
+            "Material": "MAT-10001",
+            "Plant": "1000",
+            "Supplier": "VEND-001",
+            "MaterialRevisionLevel": "00",
+            "PurchasingOrganization": "1000",
+            "QualityInspectionMemo": "Standard incoming inspection required",
+            "QltyMgmtSystemForSupplier": "ISO9001",
+            "ReleaseUntilDate": "/Date(1800000000000)/",
+            "BlockReason": "",
+            "IsBlocked": false,
+            "InspectionLotOrigin": "01",
+            "InspectionWithSuboperations": false,
+            "CreateQualityInspLotForReturns": false
+          }
+        },
+        "get_metadata_cds_api_qualityinforecord_srv": {
+          "description": "Retrieve OData service metadata",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "$metadata": "OData metadata XML"
+          }
+        }
+      }
+    },
+    "sap-s4-inforecord-process-srv": {
+      "mcp_server_name": "sap.s4/API_INFORECORD_PROCESS_SRV",
+      "description": "SAP S/4HANA Purchasing Info Record OData API \u2014 read-only access to vendor purchasing data and pricing conditions per material.",
+      "tools": {
+        "list_a_purchasing_info_record_for_api_inforecord_process_srv": {
+          "description": "List purchasing info records",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "PurchasingInfoRecord": "5300000001",
+                "Supplier": "VEND-001",
+                "Material": "MAT-10001",
+                "MaterialGroup": "EL001",
+                "PurchasingOrganization": "1000",
+                "Plant": "1000",
+                "PurchasingInfoRecordCategory": "0",
+                "LastChangeDate": "/Date(1750000000000)/",
+                "NetPriceAmount": "148.50",
+                "Currency": "EUR",
+                "PriceQuantity": "1.000",
+                "BaseUnit": "KG",
+                "MinimumPurchaseOrderQuantity": "10.000",
+                "PurchaseOrderQuantityUnit": "KG",
+                "PurchasingInfoRecordIsDeleted": false,
+                "PlannedDeliveryDurationInDays": "10",
+                "OverdelivTolrtdLmtRatioInPct": "5.000",
+                "UnderdelivTolrtdLmtRatioInPct": "5.000"
+              },
+              {
+                "PurchasingInfoRecord": "5300000002",
+                "Supplier": "VEND-002",
+                "Material": "MAT-10001",
+                "MaterialGroup": "EL001",
+                "PurchasingOrganization": "1000",
+                "Plant": "1000",
+                "PurchasingInfoRecordCategory": "0",
+                "LastChangeDate": "/Date(1750000000000)/",
+                "NetPriceAmount": "152.00",
+                "Currency": "EUR",
+                "PriceQuantity": "1.000",
+                "BaseUnit": "KG",
+                "MinimumPurchaseOrderQuantity": "10.000",
+                "PurchaseOrderQuantityUnit": "KG",
+                "PurchasingInfoRecordIsDeleted": false,
+                "PlannedDeliveryDurationInDays": "10",
+                "OverdelivTolrtdLmtRatioInPct": "5.000",
+                "UnderdelivTolrtdLmtRatioInPct": "5.000"
+              }
+            ]
+          }
+        },
+        "get_a_purchasing_info_record_for_api_inforecord_process_srv": {
+          "description": "Get a specific purchasing info record",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "PurchasingInfoRecord": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "PurchasingInfoRecord"
+            ]
+          },
+          "mock_response": {
+            "PurchasingInfoRecord": "5300000001",
+            "Supplier": "VEND-001",
+            "Material": "MAT-10001",
+            "MaterialGroup": "EL001",
+            "PurchasingOrganization": "1000",
+            "Plant": "1000",
+            "PurchasingInfoRecordCategory": "0",
+            "LastChangeDate": "/Date(1750000000000)/",
+            "NetPriceAmount": "148.50",
+            "Currency": "EUR",
+            "PriceQuantity": "1.000",
+            "BaseUnit": "KG",
+            "MinimumPurchaseOrderQuantity": "10.000",
+            "PurchaseOrderQuantityUnit": "KG",
+            "PurchasingInfoRecordIsDeleted": false,
+            "PlannedDeliveryDurationInDays": "10",
+            "OverdelivTolrtdLmtRatioInPct": "5.000",
+            "UnderdelivTolrtdLmtRatioInPct": "5.000"
+          }
+        },
+        "get_metadata_api_inforecord_process_srv": {
+          "description": "Retrieve OData service metadata",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "$metadata": "OData metadata XML"
+          }
+        }
+      }
+    },
+    "sap-s4-material-stock-srv": {
+      "mcp_server_name": "sap.s4/API_MATERIAL_STOCK_SRV",
+      "description": "SAP S/4HANA Material Stock Read OData API \u2014 read-only access to material stock levels by plant and storage location.",
+      "tools": {
+        "list_a_matl_stk_in_acct_mod_for_api_material_stock_srv": {
+          "description": "List material stock in account model",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "$top": {
+                "type": "string"
+              },
+              "$filter": {
+                "type": "string"
+              }
+            },
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Material": "MAT-10001",
+                "Plant": "1000",
+                "StorageLocation": "0001",
+                "Batch": "",
+                "Supplier": "",
+                "Customer": "",
+                "WBSElementExternalID": "",
+                "SDDocument": "",
+                "SDDocumentItem": "",
+                "InventorySpecialStockType": "",
+                "InventoryStockType": "UNRESTRICTED_USE",
+                "MatlWrhsStkQtyInMatlBaseUnit": "250.000",
+                "BaseUnit": "KG",
+                "MatlStkEWMStockQtyInBaseUnit": "0.000"
+              },
+              {
+                "Material": "MAT-10001",
+                "Plant": "1000",
+                "StorageLocation": "0002",
+                "Batch": "",
+                "Supplier": "",
+                "Customer": "",
+                "WBSElementExternalID": "",
+                "SDDocument": "",
+                "SDDocumentItem": "",
+                "InventorySpecialStockType": "",
+                "InventoryStockType": "UNRESTRICTED_USE",
+                "MatlWrhsStkQtyInMatlBaseUnit": "75.000",
+                "BaseUnit": "KG",
+                "MatlStkEWMStockQtyInBaseUnit": "0.000"
+              }
+            ]
+          }
+        },
+        "get_a_matl_stk_in_acct_mod_for_api_material_stock_srv": {
+          "description": "Get material stock for a specific material/plant/storage location",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "Material": {
+                "type": "string"
+              },
+              "Plant": {
+                "type": "string"
+              },
+              "StorageLocation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "Material",
+              "Plant"
+            ]
+          },
+          "mock_response": {
+            "Material": "MAT-10001",
+            "Plant": "1000",
+            "StorageLocation": "0001",
+            "Batch": "",
+            "Supplier": "",
+            "Customer": "",
+            "WBSElementExternalID": "",
+            "SDDocument": "",
+            "SDDocumentItem": "",
+            "InventorySpecialStockType": "",
+            "InventoryStockType": "UNRESTRICTED_USE",
+            "MatlWrhsStkQtyInMatlBaseUnit": "250.000",
+            "BaseUnit": "KG",
+            "MatlStkEWMStockQtyInBaseUnit": "0.000"
+          }
+        },
+        "get_metadata_api_material_stock_srv": {
+          "description": "Retrieve OData service metadata",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "$metadata": "OData metadata XML"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created_for_agent": "material-master-governance-agent",
+    "mock_mode": true,
+    "deterministic": true,
+    "total_servers": 5,
+    "total_tools": 20,
+    "generated_from": [
+      "translation.json",
+      "translation.json",
+      "translation.json",
+      "translation.json",
+      "translation.json"
+    ],
+    "generation_date": "2026-12-02"
+  }
+}

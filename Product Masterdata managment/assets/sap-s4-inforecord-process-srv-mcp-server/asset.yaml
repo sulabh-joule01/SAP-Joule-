@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-inforecord-process-srv-mcp-server
+  description: "MCP server exposing SAP S/4HANA Purchasing Info Record OData API as read-only MCP tools for retrieving vendor purchasing data and validity conditions per material."
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+provides:
+  apis:
+    - name: sap-s4-inforecord-process-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:material-master-governance-fb984.sap-s4-inforecord-process-srv-mcp-server:v1
+
+requires:
+  - name: API_INFORECORD_PROCESS_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_INFORECORD_PROCESS_SRV:v1

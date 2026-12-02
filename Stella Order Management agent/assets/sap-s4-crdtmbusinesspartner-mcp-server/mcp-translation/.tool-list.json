@@ -1,0 +1,6160 @@
+[
+  {
+    "name": "get_metadata_cds_api_crdtmbusinesspartner",
+    "title": "get_metadata_cds_api_crdtmbusinesspartner",
+    "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+    "odataType": {
+      "metadataRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "batch_for_cds_api_crdtmbusinesspartner",
+    "title": "batch_for_cds_api_crdtmbusinesspartner",
+    "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+    "odataType": {
+      "batchRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CrdtMAcctCollateral collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "update_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CrdtMAcctCollateral EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "ExceptionIsCreditCheckRelevant",
+            "newParameterName": "exceptioniscreditcheckrelevant"
+          },
+          {
+            "name": "AddlCreditDocAmtInTransacCrcy",
+            "newParameterName": "addlcreditdocamtintransaccrcy"
+          },
+          {
+            "name": "TransactionCurrency",
+            "newParameterName": "transactioncurrency"
+          },
+          {
+            "name": "ValidityStartDate",
+            "newParameterName": "validitystartdate"
+          },
+          {
+            "name": "ValidityEndDate",
+            "newParameterName": "validityenddate"
+          },
+          {
+            "name": "AdditionalCreditDocComment",
+            "newParameterName": "additionalcreditdoccomment"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "delete_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Delete an entity from CrdtMAcctCollateral EntitySet in the cds_api_crdtmbusinesspartner service.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CrdtMAcctCollateral collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_crdtmacctcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CrdtMAcctCollateral collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CrdtMAcctCrdtInsurance collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "update_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CrdtMAcctCrdtInsurance EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "ExceptionIsCreditCheckRelevant",
+            "newParameterName": "exceptioniscreditcheckrelevant"
+          },
+          {
+            "name": "AddlCreditDocAmtInTransacCrcy",
+            "newParameterName": "addlcreditdocamtintransaccrcy"
+          },
+          {
+            "name": "TransactionCurrency",
+            "newParameterName": "transactioncurrency"
+          },
+          {
+            "name": "ValidityStartDate",
+            "newParameterName": "validitystartdate"
+          },
+          {
+            "name": "ValidityEndDate",
+            "newParameterName": "validityenddate"
+          },
+          {
+            "name": "AdditionalCreditDocComment",
+            "newParameterName": "additionalcreditdoccomment"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "delete_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Delete an entity from CrdtMAcctCrdtInsurance EntitySet in the cds_api_crdtmbusinesspartner service.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CrdtMAcctCrdtInsurance collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_crdtmacctcrdtinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CrdtMAcctCrdtInsurance collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_creditmgmtbusinesspartner_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CreditMgmtBusinessPartner collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_creditmgmtbusinesspartner",
+    "title": "create_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new instance of the CreditMgmtBusinessPartner EntitySet in the cds_api_crdtmbusinesspartner service. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CrdtMgmtBusinessPartnerGroup",
+            "newParameterName": "crdtmgmtbusinesspartnergroup"
+          },
+          {
+            "name": "CreditWorthinessScoreValue",
+            "newParameterName": "creditworthinessscorevalue"
+          },
+          {
+            "name": "CrdtWrthnssScoreValdtyEndDate",
+            "newParameterName": "crdtwrthnssscorevaldtyenddate"
+          },
+          {
+            "name": "CrdtWorthinessScoreLastChgDate",
+            "newParameterName": "crdtworthinessscorelastchgdate"
+          },
+          {
+            "name": "CreditRiskClass",
+            "newParameterName": "creditriskclass"
+          },
+          {
+            "name": "CreditRiskClassLastChangeDate",
+            "newParameterName": "creditriskclasslastchangedate"
+          },
+          {
+            "name": "CreditCheckRule",
+            "newParameterName": "creditcheckrule"
+          },
+          {
+            "name": "CreditScoreAndLimitCalcRule",
+            "newParameterName": "creditscoreandlimitcalcrule"
+          },
+          {
+            "name": "CustBusinessRelshpStartYear",
+            "newParameterName": "custbusinessrelshpstartyear"
+          },
+          {
+            "name": "to_CrdtMBPCollateralTP",
+            "newParameterName": "to_crdtmbpcollateraltp"
+          },
+          {
+            "name": "to_CrdtMBPCreditInsuranceTP",
+            "newParameterName": "to_crdtmbpcreditinsurancetp"
+          },
+          {
+            "name": "to_CrdtMBPNegativeEventTP",
+            "newParameterName": "to_crdtmbpnegativeeventtp"
+          },
+          {
+            "name": "to_CreditMgmtAccountTP",
+            "newParameterName": "to_creditmgmtaccounttp"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_creditmgmtbusinesspartner",
+    "title": "update_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CreditMgmtBusinessPartner EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CrdtMgmtBusinessPartnerGroup",
+            "newParameterName": "crdtmgmtbusinesspartnergroup"
+          },
+          {
+            "name": "CreditWorthinessScoreValue",
+            "newParameterName": "creditworthinessscorevalue"
+          },
+          {
+            "name": "CrdtWrthnssScoreValdtyEndDate",
+            "newParameterName": "crdtwrthnssscorevaldtyenddate"
+          },
+          {
+            "name": "CrdtWorthinessScoreLastChgDate",
+            "newParameterName": "crdtworthinessscorelastchgdate"
+          },
+          {
+            "name": "CreditRiskClass",
+            "newParameterName": "creditriskclass"
+          },
+          {
+            "name": "CreditRiskClassLastChangeDate",
+            "newParameterName": "creditriskclasslastchangedate"
+          },
+          {
+            "name": "CreditCheckRule",
+            "newParameterName": "creditcheckrule"
+          },
+          {
+            "name": "CreditScoreAndLimitCalcRule",
+            "newParameterName": "creditscoreandlimitcalcrule"
+          },
+          {
+            "name": "CustBusinessRelshpStartYear",
+            "newParameterName": "custbusinessrelshpstartyear"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_creditmgmtbusinesspartner_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CreditMgmtBusinessPartner collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_creditmgmtbusinesspartner_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CreditMgmtBusinessPartner collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_crdtmgmtbpcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CrdtMgmtBPCollateral collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_crdtmgmtbpcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "update_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CrdtMgmtBPCollateral EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "ExceptionIsCreditCheckRelevant",
+            "newParameterName": "exceptioniscreditcheckrelevant"
+          },
+          {
+            "name": "AddlCreditDocAmtInTransacCrcy",
+            "newParameterName": "addlcreditdocamtintransaccrcy"
+          },
+          {
+            "name": "TransactionCurrency",
+            "newParameterName": "transactioncurrency"
+          },
+          {
+            "name": "ValidityStartDate",
+            "newParameterName": "validitystartdate"
+          },
+          {
+            "name": "ValidityEndDate",
+            "newParameterName": "validityenddate"
+          },
+          {
+            "name": "AdditionalCreditDocComment",
+            "newParameterName": "additionalcreditdoccomment"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_crdtmgmtbpcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "delete_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Delete an entity from CrdtMgmtBPCollateral EntitySet in the cds_api_crdtmbusinesspartner service.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_crdtmgmtbpcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CrdtMgmtBPCollateral collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_crdtmgmtbpcollateral_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CrdtMgmtBPCollateral collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_crdtmgmtbpcreditinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CrdtMgmtBPCreditInsurance collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_crdtmgmtbpcreditinsurance",
+    "title": "update_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CrdtMgmtBPCreditInsurance EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "ExceptionIsCreditCheckRelevant",
+            "newParameterName": "exceptioniscreditcheckrelevant"
+          },
+          {
+            "name": "AddlCreditDocAmtInTransacCrcy",
+            "newParameterName": "addlcreditdocamtintransaccrcy"
+          },
+          {
+            "name": "TransactionCurrency",
+            "newParameterName": "transactioncurrency"
+          },
+          {
+            "name": "ValidityStartDate",
+            "newParameterName": "validitystartdate"
+          },
+          {
+            "name": "ValidityEndDate",
+            "newParameterName": "validityenddate"
+          },
+          {
+            "name": "AdditionalCreditDocComment",
+            "newParameterName": "additionalcreditdoccomment"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_crdtmgmtbpcreditinsurance",
+    "title": "delete_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Delete an entity from CrdtMgmtBPCreditInsurance EntitySet in the cds_api_crdtmbusinesspartner service.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_crdtmgmtbpcreditinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CrdtMgmtBPCreditInsurance collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_crdtmgmtbpcreditinsurance_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CrdtMgmtBPCreditInsurance collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_crdtmgmtbpnegativeevent_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CrdtMgmtBPNegativeEvent collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_crdtmgmtbpnegativeevent_for_cds_api_crdtmbusinesspartner",
+    "title": "update_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CrdtMgmtBPNegativeEvent EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "ValidityStartDate",
+            "newParameterName": "validitystartdate"
+          },
+          {
+            "name": "ValidityEndDate",
+            "newParameterName": "validityenddate"
+          },
+          {
+            "name": "AdditionalCreditDocComment",
+            "newParameterName": "additionalcreditdoccomment"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_crdtmgmtbpnegativeevent_for_cds_api_crdtmbusinesspartner",
+    "title": "delete_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Delete an entity from CrdtMgmtBPNegativeEvent EntitySet in the cds_api_crdtmbusinesspartner service.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_crdtmgmtbpnegativeevent_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CrdtMgmtBPNegativeEvent collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_crdtmgmtbpnegativeevent_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CrdtMgmtBPNegativeEvent collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_creditmanagementaccount_for_cds_api_crdtmbusinesspartner",
+    "title": "list_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a list of entities from the CreditManagementAccount collection in the cds_api_crdtmbusinesspartner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_creditmanagementaccount_for_cds_api_crdtmbusinesspartner",
+    "title": "update_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Update an entity in CreditManagementAccount EntitySet in the cds_api_crdtmbusinesspartner service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "BusinessPartnerIsCritical",
+            "newParameterName": "businesspartneriscritical"
+          },
+          {
+            "name": "CreditAccountBlockReason",
+            "newParameterName": "creditaccountblockreason"
+          },
+          {
+            "name": "CreditAccountResubmissionDate",
+            "newParameterName": "creditaccountresubmissiondate"
+          },
+          {
+            "name": "CreditLimitAmount",
+            "newParameterName": "creditlimitamount"
+          },
+          {
+            "name": "CreditLimitValidityEndDate",
+            "newParameterName": "creditlimitvalidityenddate"
+          },
+          {
+            "name": "CreditLimitIsZero",
+            "newParameterName": "creditlimitiszero"
+          },
+          {
+            "name": "CreditLimitRequestedAmount",
+            "newParameterName": "creditlimitrequestedamount"
+          },
+          {
+            "name": "CreditLimitReqdValidityEndDate",
+            "newParameterName": "creditlimitreqdvalidityenddate"
+          },
+          {
+            "name": "CreditLimitRequestDate",
+            "newParameterName": "creditlimitrequestdate"
+          },
+          {
+            "name": "CreditSegmentCurrency",
+            "newParameterName": "creditsegmentcurrency"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_creditmanagementaccount_for_cds_api_crdtmbusinesspartner",
+    "title": "delete_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Delete an entity from CreditManagementAccount EntitySet in the cds_api_crdtmbusinesspartner service.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_creditmanagementaccount_for_cds_api_crdtmbusinesspartner",
+    "title": "get_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Retrieve a single entity by its key from the CreditManagementAccount collection in the cds_api_crdtmbusinesspartner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_creditmanagementaccount_for_cds_api_crdtmbusinesspartner",
+    "title": "count_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Get the total count of entities in the CreditManagementAccount collection in the cds_api_crdtmbusinesspartner service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_crdtmbusinesspartnertp_in_crdtmacctcollateral",
+    "title": "get_to_CrdtMBusinessPartnerTP_in_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMAcctCollateral to the related CreditMgmtBusinessPartnerType entity via the 'to_CrdtMBusinessPartnerTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_crdtmbusinesspartnertp_in_crdtmacctcollateral",
+    "title": "update_to_CrdtMBusinessPartnerTP_in_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditMgmtBusinessPartnerType entity navigated from CrdtMAcctCollateral via the 'to_CrdtMBusinessPartnerTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "CrdtMgmtBusinessPartnerGroup",
+              "newParameterName": "crdtmgmtbusinesspartnergroup"
+            },
+            {
+              "name": "CreditWorthinessScoreValue",
+              "newParameterName": "creditworthinessscorevalue"
+            },
+            {
+              "name": "CrdtWrthnssScoreValdtyEndDate",
+              "newParameterName": "crdtwrthnssscorevaldtyenddate"
+            },
+            {
+              "name": "CrdtWorthinessScoreLastChgDate",
+              "newParameterName": "crdtworthinessscorelastchgdate"
+            },
+            {
+              "name": "CreditRiskClass",
+              "newParameterName": "creditriskclass"
+            },
+            {
+              "name": "CreditRiskClassLastChangeDate",
+              "newParameterName": "creditriskclasslastchangedate"
+            },
+            {
+              "name": "CreditCheckRule",
+              "newParameterName": "creditcheckrule"
+            },
+            {
+              "name": "CreditScoreAndLimitCalcRule",
+              "newParameterName": "creditscoreandlimitcalcrule"
+            },
+            {
+              "name": "CustBusinessRelshpStartYear",
+              "newParameterName": "custbusinessrelshpstartyear"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_to_creditmgmtaccounttp_in_crdtmacctcollateral",
+    "title": "get_to_CreditMgmtAccountTP_in_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMAcctCollateral to the related CreditManagementAccountType entity via the 'to_CreditMgmtAccountTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_creditmgmtaccounttp_in_crdtmacctcollateral",
+    "title": "update_to_CreditMgmtAccountTP_in_CrdtMAcctCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditManagementAccountType entity navigated from CrdtMAcctCollateral via the 'to_CreditMgmtAccountTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCollateral",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "BusinessPartnerIsCritical",
+              "newParameterName": "businesspartneriscritical"
+            },
+            {
+              "name": "CreditAccountBlockReason",
+              "newParameterName": "creditaccountblockreason"
+            },
+            {
+              "name": "CreditAccountResubmissionDate",
+              "newParameterName": "creditaccountresubmissiondate"
+            },
+            {
+              "name": "CreditLimitAmount",
+              "newParameterName": "creditlimitamount"
+            },
+            {
+              "name": "CreditLimitValidityEndDate",
+              "newParameterName": "creditlimitvalidityenddate"
+            },
+            {
+              "name": "CreditLimitIsZero",
+              "newParameterName": "creditlimitiszero"
+            },
+            {
+              "name": "CreditLimitRequestedAmount",
+              "newParameterName": "creditlimitrequestedamount"
+            },
+            {
+              "name": "CreditLimitReqdValidityEndDate",
+              "newParameterName": "creditlimitreqdvalidityenddate"
+            },
+            {
+              "name": "CreditLimitRequestDate",
+              "newParameterName": "creditlimitrequestdate"
+            },
+            {
+              "name": "CreditSegmentCurrency",
+              "newParameterName": "creditsegmentcurrency"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_to_crdtmbusinesspartnertp_in_crdtmacctcrdtinsurance",
+    "title": "get_to_CrdtMBusinessPartnerTP_in_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMAcctCrdtInsurance to the related CreditMgmtBusinessPartnerType entity via the 'to_CrdtMBusinessPartnerTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_crdtmbusinesspartnertp_in_crdtmacctcrdtinsurance",
+    "title": "update_to_CrdtMBusinessPartnerTP_in_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditMgmtBusinessPartnerType entity navigated from CrdtMAcctCrdtInsurance via the 'to_CrdtMBusinessPartnerTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "CrdtMgmtBusinessPartnerGroup",
+              "newParameterName": "crdtmgmtbusinesspartnergroup"
+            },
+            {
+              "name": "CreditWorthinessScoreValue",
+              "newParameterName": "creditworthinessscorevalue"
+            },
+            {
+              "name": "CrdtWrthnssScoreValdtyEndDate",
+              "newParameterName": "crdtwrthnssscorevaldtyenddate"
+            },
+            {
+              "name": "CrdtWorthinessScoreLastChgDate",
+              "newParameterName": "crdtworthinessscorelastchgdate"
+            },
+            {
+              "name": "CreditRiskClass",
+              "newParameterName": "creditriskclass"
+            },
+            {
+              "name": "CreditRiskClassLastChangeDate",
+              "newParameterName": "creditriskclasslastchangedate"
+            },
+            {
+              "name": "CreditCheckRule",
+              "newParameterName": "creditcheckrule"
+            },
+            {
+              "name": "CreditScoreAndLimitCalcRule",
+              "newParameterName": "creditscoreandlimitcalcrule"
+            },
+            {
+              "name": "CustBusinessRelshpStartYear",
+              "newParameterName": "custbusinessrelshpstartyear"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_to_creditmgmtaccounttp_in_crdtmacctcrdtinsurance",
+    "title": "get_to_CreditMgmtAccountTP_in_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMAcctCrdtInsurance to the related CreditManagementAccountType entity via the 'to_CreditMgmtAccountTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_creditmgmtaccounttp_in_crdtmacctcrdtinsurance",
+    "title": "update_to_CreditMgmtAccountTP_in_CrdtMAcctCrdtInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditManagementAccountType entity navigated from CrdtMAcctCrdtInsurance via the 'to_CreditMgmtAccountTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMAcctCrdtInsurance",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "BusinessPartnerIsCritical",
+              "newParameterName": "businesspartneriscritical"
+            },
+            {
+              "name": "CreditAccountBlockReason",
+              "newParameterName": "creditaccountblockreason"
+            },
+            {
+              "name": "CreditAccountResubmissionDate",
+              "newParameterName": "creditaccountresubmissiondate"
+            },
+            {
+              "name": "CreditLimitAmount",
+              "newParameterName": "creditlimitamount"
+            },
+            {
+              "name": "CreditLimitValidityEndDate",
+              "newParameterName": "creditlimitvalidityenddate"
+            },
+            {
+              "name": "CreditLimitIsZero",
+              "newParameterName": "creditlimitiszero"
+            },
+            {
+              "name": "CreditLimitRequestedAmount",
+              "newParameterName": "creditlimitrequestedamount"
+            },
+            {
+              "name": "CreditLimitReqdValidityEndDate",
+              "newParameterName": "creditlimitreqdvalidityenddate"
+            },
+            {
+              "name": "CreditLimitRequestDate",
+              "newParameterName": "creditlimitrequestdate"
+            },
+            {
+              "name": "CreditSegmentCurrency",
+              "newParameterName": "creditsegmentcurrency"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_to_crdtmbpcollateraltp_in_creditmgmtbusinesspartner",
+    "title": "list_to_CrdtMBPCollateralTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditMgmtBusinessPartner to related CrdtMgmtBPCollateral_Type entities via the 'to_CrdtMBPCollateralTP' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPCollateralTP",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_crdtmbpcollateraltp_in_creditmgmtbusinesspartner",
+    "title": "create_to_CrdtMBPCollateralTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new CrdtMgmtBPCollateral_Type entity via the 'to_CrdtMBPCollateralTP' navigation property of CreditMgmtBusinessPartner. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPCollateralTP",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CreditSegment",
+              "newParameterName": "creditsegment"
+            },
+            {
+              "name": "CrdtAcctInformationCategory",
+              "newParameterName": "crdtacctinformationcategory"
+            },
+            {
+              "name": "CrdtAcctInformationType",
+              "newParameterName": "crdtacctinformationtype"
+            },
+            {
+              "name": "ExceptionIsCreditCheckRelevant",
+              "newParameterName": "exceptioniscreditcheckrelevant"
+            },
+            {
+              "name": "AddlCreditDocAmtInTransacCrcy",
+              "newParameterName": "addlcreditdocamtintransaccrcy"
+            },
+            {
+              "name": "TransactionCurrency",
+              "newParameterName": "transactioncurrency"
+            },
+            {
+              "name": "ValidityStartDate",
+              "newParameterName": "validitystartdate"
+            },
+            {
+              "name": "ValidityEndDate",
+              "newParameterName": "validityenddate"
+            },
+            {
+              "name": "AdditionalCreditDocComment",
+              "newParameterName": "additionalcreditdoccomment"
+            },
+            {
+              "name": "to_CrdtMBusinessPartnerTP",
+              "newParameterName": "to_crdtmbusinesspartnertp"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_crdtmbpcollateraltp_in_creditmgmtbusinesspartner",
+    "title": "count_to_CrdtMBPCollateralTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Count CrdtMgmtBPCollateral_Type entities accessible via the 'to_CrdtMBPCollateralTP' navigation property of CreditMgmtBusinessPartner in the cds_api_crdtmbusinesspartner service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPCollateralTP",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_crdtmbpcreditinsurancetp_in_creditmgmtbusinesspartner",
+    "title": "list_to_CrdtMBPCreditInsuranceTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditMgmtBusinessPartner to related CrdtMgmtBPCreditInsurance_Type entities via the 'to_CrdtMBPCreditInsuranceTP' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPCreditInsuranceTP",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_crdtmbpcreditinsurancetp_in_creditmgmtbusinesspartner",
+    "title": "create_to_CrdtMBPCreditInsuranceTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new CrdtMgmtBPCreditInsurance_Type entity via the 'to_CrdtMBPCreditInsuranceTP' navigation property of CreditMgmtBusinessPartner. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPCreditInsuranceTP",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CreditSegment",
+              "newParameterName": "creditsegment"
+            },
+            {
+              "name": "CrdtAcctInformationCategory",
+              "newParameterName": "crdtacctinformationcategory"
+            },
+            {
+              "name": "CrdtAcctInformationType",
+              "newParameterName": "crdtacctinformationtype"
+            },
+            {
+              "name": "ExceptionIsCreditCheckRelevant",
+              "newParameterName": "exceptioniscreditcheckrelevant"
+            },
+            {
+              "name": "AddlCreditDocAmtInTransacCrcy",
+              "newParameterName": "addlcreditdocamtintransaccrcy"
+            },
+            {
+              "name": "TransactionCurrency",
+              "newParameterName": "transactioncurrency"
+            },
+            {
+              "name": "ValidityStartDate",
+              "newParameterName": "validitystartdate"
+            },
+            {
+              "name": "ValidityEndDate",
+              "newParameterName": "validityenddate"
+            },
+            {
+              "name": "AdditionalCreditDocComment",
+              "newParameterName": "additionalcreditdoccomment"
+            },
+            {
+              "name": "to_CrdtMBusinessPartnerTP",
+              "newParameterName": "to_crdtmbusinesspartnertp"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_crdtmbpcreditinsurancetp_in_creditmgmtbusinesspartner",
+    "title": "count_to_CrdtMBPCreditInsuranceTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Count CrdtMgmtBPCreditInsurance_Type entities accessible via the 'to_CrdtMBPCreditInsuranceTP' navigation property of CreditMgmtBusinessPartner in the cds_api_crdtmbusinesspartner service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPCreditInsuranceTP",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_crdtmbpnegativeeventtp_in_creditmgmtbusinesspartner",
+    "title": "list_to_CrdtMBPNegativeEventTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditMgmtBusinessPartner to related CrdtMgmtBPNegativeEvent_Type entities via the 'to_CrdtMBPNegativeEventTP' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPNegativeEventTP",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_crdtmbpnegativeeventtp_in_creditmgmtbusinesspartner",
+    "title": "create_to_CrdtMBPNegativeEventTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new CrdtMgmtBPNegativeEvent_Type entity via the 'to_CrdtMBPNegativeEventTP' navigation property of CreditMgmtBusinessPartner. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPNegativeEventTP",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CreditSegment",
+              "newParameterName": "creditsegment"
+            },
+            {
+              "name": "CrdtAcctInformationCategory",
+              "newParameterName": "crdtacctinformationcategory"
+            },
+            {
+              "name": "CrdtAcctInformationType",
+              "newParameterName": "crdtacctinformationtype"
+            },
+            {
+              "name": "ValidityStartDate",
+              "newParameterName": "validitystartdate"
+            },
+            {
+              "name": "ValidityEndDate",
+              "newParameterName": "validityenddate"
+            },
+            {
+              "name": "AdditionalCreditDocComment",
+              "newParameterName": "additionalcreditdoccomment"
+            },
+            {
+              "name": "to_CrdtMBusinessPartnerTP",
+              "newParameterName": "to_crdtmbusinesspartnertp"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_crdtmbpnegativeeventtp_in_creditmgmtbusinesspartner",
+    "title": "count_to_CrdtMBPNegativeEventTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Count CrdtMgmtBPNegativeEvent_Type entities accessible via the 'to_CrdtMBPNegativeEventTP' navigation property of CreditMgmtBusinessPartner in the cds_api_crdtmbusinesspartner service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CrdtMBPNegativeEventTP",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_creditmgmtaccounttp_in_creditmgmtbusinesspartner",
+    "title": "list_to_CreditMgmtAccountTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditMgmtBusinessPartner to related CreditManagementAccountType entities via the 'to_CreditMgmtAccountTP' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_creditmgmtaccounttp_in_creditmgmtbusinesspartner",
+    "title": "create_to_CreditMgmtAccountTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new CreditManagementAccountType entity via the 'to_CreditMgmtAccountTP' navigation property of CreditMgmtBusinessPartner. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CreditSegment",
+              "newParameterName": "creditsegment"
+            },
+            {
+              "name": "BusinessPartnerIsCritical",
+              "newParameterName": "businesspartneriscritical"
+            },
+            {
+              "name": "CreditAccountBlockReason",
+              "newParameterName": "creditaccountblockreason"
+            },
+            {
+              "name": "CreditAccountResubmissionDate",
+              "newParameterName": "creditaccountresubmissiondate"
+            },
+            {
+              "name": "CreditLimitAmount",
+              "newParameterName": "creditlimitamount"
+            },
+            {
+              "name": "CreditLimitValidityEndDate",
+              "newParameterName": "creditlimitvalidityenddate"
+            },
+            {
+              "name": "CreditLimitIsZero",
+              "newParameterName": "creditlimitiszero"
+            },
+            {
+              "name": "CreditLimitRequestedAmount",
+              "newParameterName": "creditlimitrequestedamount"
+            },
+            {
+              "name": "CreditLimitReqdValidityEndDate",
+              "newParameterName": "creditlimitreqdvalidityenddate"
+            },
+            {
+              "name": "CreditLimitRequestDate",
+              "newParameterName": "creditlimitrequestdate"
+            },
+            {
+              "name": "CreditSegmentCurrency",
+              "newParameterName": "creditsegmentcurrency"
+            },
+            {
+              "name": "to_CrdtMBusinessPartnerTP",
+              "newParameterName": "to_crdtmbusinesspartnertp"
+            },
+            {
+              "name": "to_CrdtMAcctCollateralTP",
+              "newParameterName": "to_crdtmacctcollateraltp"
+            },
+            {
+              "name": "to_CrdtMAcctCrdtInsuranceTP",
+              "newParameterName": "to_crdtmacctcrdtinsurancetp"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_creditmgmtaccounttp_in_creditmgmtbusinesspartner",
+    "title": "count_to_CreditMgmtAccountTP_in_CreditMgmtBusinessPartner_for_cds_api_crdtmbusinesspartner",
+    "description": "Count CreditManagementAccountType entities accessible via the 'to_CreditMgmtAccountTP' navigation property of CreditMgmtBusinessPartner in the cds_api_crdtmbusinesspartner service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditMgmtBusinessPartner",
+        "navigationProperty": {
+          "name": "to_CreditMgmtAccountTP",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_crdtmbusinesspartnertp_in_crdtmgmtbpcollateral",
+    "title": "get_to_CrdtMBusinessPartnerTP_in_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMgmtBPCollateral to the related CreditMgmtBusinessPartnerType entity via the 'to_CrdtMBusinessPartnerTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_crdtmbusinesspartnertp_in_crdtmgmtbpcollateral",
+    "title": "update_to_CrdtMBusinessPartnerTP_in_CrdtMgmtBPCollateral_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditMgmtBusinessPartnerType entity navigated from CrdtMgmtBPCollateral via the 'to_CrdtMBusinessPartnerTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCollateral",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "CrdtMgmtBusinessPartnerGroup",
+              "newParameterName": "crdtmgmtbusinesspartnergroup"
+            },
+            {
+              "name": "CreditWorthinessScoreValue",
+              "newParameterName": "creditworthinessscorevalue"
+            },
+            {
+              "name": "CrdtWrthnssScoreValdtyEndDate",
+              "newParameterName": "crdtwrthnssscorevaldtyenddate"
+            },
+            {
+              "name": "CrdtWorthinessScoreLastChgDate",
+              "newParameterName": "crdtworthinessscorelastchgdate"
+            },
+            {
+              "name": "CreditRiskClass",
+              "newParameterName": "creditriskclass"
+            },
+            {
+              "name": "CreditRiskClassLastChangeDate",
+              "newParameterName": "creditriskclasslastchangedate"
+            },
+            {
+              "name": "CreditCheckRule",
+              "newParameterName": "creditcheckrule"
+            },
+            {
+              "name": "CreditScoreAndLimitCalcRule",
+              "newParameterName": "creditscoreandlimitcalcrule"
+            },
+            {
+              "name": "CustBusinessRelshpStartYear",
+              "newParameterName": "custbusinessrelshpstartyear"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_to_crdtmbusinesspartnertp_in_crdtmgmtbpcreditinsurance",
+    "title": "get_to_CrdtMBusinessPartnerTP_in_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMgmtBPCreditInsurance to the related CreditMgmtBusinessPartnerType entity via the 'to_CrdtMBusinessPartnerTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_crdtmbusinesspartnertp_in_crdtmgmtbpcreditinsurance",
+    "title": "update_to_CrdtMBusinessPartnerTP_in_CrdtMgmtBPCreditInsurance_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditMgmtBusinessPartnerType entity navigated from CrdtMgmtBPCreditInsurance via the 'to_CrdtMBusinessPartnerTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPCreditInsurance",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "CrdtMgmtBusinessPartnerGroup",
+              "newParameterName": "crdtmgmtbusinesspartnergroup"
+            },
+            {
+              "name": "CreditWorthinessScoreValue",
+              "newParameterName": "creditworthinessscorevalue"
+            },
+            {
+              "name": "CrdtWrthnssScoreValdtyEndDate",
+              "newParameterName": "crdtwrthnssscorevaldtyenddate"
+            },
+            {
+              "name": "CrdtWorthinessScoreLastChgDate",
+              "newParameterName": "crdtworthinessscorelastchgdate"
+            },
+            {
+              "name": "CreditRiskClass",
+              "newParameterName": "creditriskclass"
+            },
+            {
+              "name": "CreditRiskClassLastChangeDate",
+              "newParameterName": "creditriskclasslastchangedate"
+            },
+            {
+              "name": "CreditCheckRule",
+              "newParameterName": "creditcheckrule"
+            },
+            {
+              "name": "CreditScoreAndLimitCalcRule",
+              "newParameterName": "creditscoreandlimitcalcrule"
+            },
+            {
+              "name": "CustBusinessRelshpStartYear",
+              "newParameterName": "custbusinessrelshpstartyear"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_to_crdtmbusinesspartnertp_in_crdtmgmtbpnegativeevent",
+    "title": "get_to_CrdtMBusinessPartnerTP_in_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CrdtMgmtBPNegativeEvent to the related CreditMgmtBusinessPartnerType entity via the 'to_CrdtMBusinessPartnerTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_crdtmbusinesspartnertp_in_crdtmgmtbpnegativeevent",
+    "title": "update_to_CrdtMBusinessPartnerTP_in_CrdtMgmtBPNegativeEvent_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditMgmtBusinessPartnerType entity navigated from CrdtMgmtBPNegativeEvent via the 'to_CrdtMBusinessPartnerTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CrdtMgmtBPNegativeEvent",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "CrdtMgmtBusinessPartnerGroup",
+              "newParameterName": "crdtmgmtbusinesspartnergroup"
+            },
+            {
+              "name": "CreditWorthinessScoreValue",
+              "newParameterName": "creditworthinessscorevalue"
+            },
+            {
+              "name": "CrdtWrthnssScoreValdtyEndDate",
+              "newParameterName": "crdtwrthnssscorevaldtyenddate"
+            },
+            {
+              "name": "CrdtWorthinessScoreLastChgDate",
+              "newParameterName": "crdtworthinessscorelastchgdate"
+            },
+            {
+              "name": "CreditRiskClass",
+              "newParameterName": "creditriskclass"
+            },
+            {
+              "name": "CreditRiskClassLastChangeDate",
+              "newParameterName": "creditriskclasslastchangedate"
+            },
+            {
+              "name": "CreditCheckRule",
+              "newParameterName": "creditcheckrule"
+            },
+            {
+              "name": "CreditScoreAndLimitCalcRule",
+              "newParameterName": "creditscoreandlimitcalcrule"
+            },
+            {
+              "name": "CustBusinessRelshpStartYear",
+              "newParameterName": "custbusinessrelshpstartyear"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          },
+          {
+            "name": "CrdtAcctInformationCategory",
+            "newParameterName": "crdtacctinformationcategory"
+          },
+          {
+            "name": "CrdtAcctInformationType",
+            "newParameterName": "crdtacctinformationtype"
+          },
+          {
+            "name": "AdditionalCreditDocSequence",
+            "newParameterName": "additionalcreditdocsequence"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_to_crdtmbusinesspartnertp_in_creditmanagementaccount",
+    "title": "get_to_CrdtMBusinessPartnerTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditManagementAccount to the related CreditMgmtBusinessPartnerType entity via the 'to_CrdtMBusinessPartnerTP' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_crdtmbusinesspartnertp_in_creditmanagementaccount",
+    "title": "update_to_CrdtMBusinessPartnerTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Update the CreditMgmtBusinessPartnerType entity navigated from CreditManagementAccount via the 'to_CrdtMBusinessPartnerTP' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMBusinessPartnerTP",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "CrdtMgmtBusinessPartnerGroup",
+              "newParameterName": "crdtmgmtbusinesspartnergroup"
+            },
+            {
+              "name": "CreditWorthinessScoreValue",
+              "newParameterName": "creditworthinessscorevalue"
+            },
+            {
+              "name": "CrdtWrthnssScoreValdtyEndDate",
+              "newParameterName": "crdtwrthnssscorevaldtyenddate"
+            },
+            {
+              "name": "CrdtWorthinessScoreLastChgDate",
+              "newParameterName": "crdtworthinessscorelastchgdate"
+            },
+            {
+              "name": "CreditRiskClass",
+              "newParameterName": "creditriskclass"
+            },
+            {
+              "name": "CreditRiskClassLastChangeDate",
+              "newParameterName": "creditriskclasslastchangedate"
+            },
+            {
+              "name": "CreditCheckRule",
+              "newParameterName": "creditcheckrule"
+            },
+            {
+              "name": "CreditScoreAndLimitCalcRule",
+              "newParameterName": "creditscoreandlimitcalcrule"
+            },
+            {
+              "name": "CustBusinessRelshpStartYear",
+              "newParameterName": "custbusinessrelshpstartyear"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_to_crdtmacctcollateraltp_in_creditmanagementaccount",
+    "title": "list_to_CrdtMAcctCollateralTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditManagementAccount to related CrdtMAcctCollateral_Type entities via the 'to_CrdtMAcctCollateralTP' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMAcctCollateralTP",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_crdtmacctcollateraltp_in_creditmanagementaccount",
+    "title": "create_to_CrdtMAcctCollateralTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new CrdtMAcctCollateral_Type entity via the 'to_CrdtMAcctCollateralTP' navigation property of CreditManagementAccount. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMAcctCollateralTP",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CrdtAcctInformationCategory",
+              "newParameterName": "crdtacctinformationcategory"
+            },
+            {
+              "name": "CrdtAcctInformationType",
+              "newParameterName": "crdtacctinformationtype"
+            },
+            {
+              "name": "ExceptionIsCreditCheckRelevant",
+              "newParameterName": "exceptioniscreditcheckrelevant"
+            },
+            {
+              "name": "AddlCreditDocAmtInTransacCrcy",
+              "newParameterName": "addlcreditdocamtintransaccrcy"
+            },
+            {
+              "name": "TransactionCurrency",
+              "newParameterName": "transactioncurrency"
+            },
+            {
+              "name": "ValidityStartDate",
+              "newParameterName": "validitystartdate"
+            },
+            {
+              "name": "ValidityEndDate",
+              "newParameterName": "validityenddate"
+            },
+            {
+              "name": "AdditionalCreditDocComment",
+              "newParameterName": "additionalcreditdoccomment"
+            },
+            {
+              "name": "to_CrdtMBusinessPartnerTP",
+              "newParameterName": "to_crdtmbusinesspartnertp"
+            },
+            {
+              "name": "to_CreditMgmtAccountTP",
+              "newParameterName": "to_creditmgmtaccounttp"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_crdtmacctcollateraltp_in_creditmanagementaccount",
+    "title": "count_to_CrdtMAcctCollateralTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Count CrdtMAcctCollateral_Type entities accessible via the 'to_CrdtMAcctCollateralTP' navigation property of CreditManagementAccount in the cds_api_crdtmbusinesspartner service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMAcctCollateralTP",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_crdtmacctcrdtinsurancetp_in_creditmanagementaccount",
+    "title": "list_to_CrdtMAcctCrdtInsuranceTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Navigate from CreditManagementAccount to related CrdtMAcctCrdtInsurance_Type entities via the 'to_CrdtMAcctCrdtInsuranceTP' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_crdtmbusinesspartner tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMAcctCrdtInsuranceTP",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_crdtmacctcrdtinsurancetp_in_creditmanagementaccount",
+    "title": "create_to_CrdtMAcctCrdtInsuranceTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Create a new CrdtMAcctCrdtInsurance_Type entity via the 'to_CrdtMAcctCrdtInsuranceTP' navigation property of CreditManagementAccount. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_crdtmbusinesspartner tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMAcctCrdtInsuranceTP",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CrdtAcctInformationCategory",
+              "newParameterName": "crdtacctinformationcategory"
+            },
+            {
+              "name": "CrdtAcctInformationType",
+              "newParameterName": "crdtacctinformationtype"
+            },
+            {
+              "name": "ExceptionIsCreditCheckRelevant",
+              "newParameterName": "exceptioniscreditcheckrelevant"
+            },
+            {
+              "name": "AddlCreditDocAmtInTransacCrcy",
+              "newParameterName": "addlcreditdocamtintransaccrcy"
+            },
+            {
+              "name": "TransactionCurrency",
+              "newParameterName": "transactioncurrency"
+            },
+            {
+              "name": "ValidityStartDate",
+              "newParameterName": "validitystartdate"
+            },
+            {
+              "name": "ValidityEndDate",
+              "newParameterName": "validityenddate"
+            },
+            {
+              "name": "AdditionalCreditDocComment",
+              "newParameterName": "additionalcreditdoccomment"
+            },
+            {
+              "name": "to_CrdtMBusinessPartnerTP",
+              "newParameterName": "to_crdtmbusinesspartnertp"
+            },
+            {
+              "name": "to_CreditMgmtAccountTP",
+              "newParameterName": "to_creditmgmtaccounttp"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_crdtmacctcrdtinsurancetp_in_creditmanagementaccount",
+    "title": "count_to_CrdtMAcctCrdtInsuranceTP_in_CreditManagementAccount_for_cds_api_crdtmbusinesspartner",
+    "description": "Count CrdtMAcctCrdtInsurance_Type entities accessible via the 'to_CrdtMAcctCrdtInsuranceTP' navigation property of CreditManagementAccount in the cds_api_crdtmbusinesspartner service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "CreditManagementAccount",
+        "navigationProperty": {
+          "name": "to_CrdtMAcctCrdtInsuranceTP",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "BusinessPartner",
+            "newParameterName": "businesspartner"
+          },
+          {
+            "name": "CreditSegment",
+            "newParameterName": "creditsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  }
+]

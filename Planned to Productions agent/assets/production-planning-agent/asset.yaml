@@ -1,0 +1,60 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: agent
+
+metadata:
+  name: production-planning-agent
+  description: Intelligent Production Planning and Manufacturing Agent for Stella Manufacturing. Manages end-to-end Plan-to-Produce including material master data validation, MRP analysis, planned and production order management, production execution monitoring, and management reporting on SAP S/4HANA.
+  version: 1.0.0
+
+provides:
+  apis:
+    - name: production-planning-agent
+      kind: a2a
+      ordId: customer.build:apiResource:stella-production-planning-da285.production-planning-agent:v1
+
+container:
+  buildPath: .
+  port: 5000
+
+probes:
+  startup:
+    path: /.well-known/agent.json
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 18
+  liveness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 15
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readiness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 5
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 3
+
+requires:
+  - name: sap-s4-planned-orders-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-planned-orders-mcp-server:v1
+  - name: sap-s4-product-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-product-srv-mcp-server:v1
+  - name: sap-s4-production-order-2-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-production-order-2-srv-mcp-server:v1
+  - name: sap-s4-bill-of-material-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-bill-of-material-srv-mcp-server:v1
+  - name: sap-s4-production-routing-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-production-routing-mcp-server:v1
+  - name: sap-s4-plnd-indep-rqmt-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-plnd-indep-rqmt-srv-mcp-server:v1
+  - name: sap-s4-prod-order-confirmation-2-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-prod-order-confirmation-2-srv-mcp-server:v1

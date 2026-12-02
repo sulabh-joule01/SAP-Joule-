@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-credit-memo-request-srv-mcp-server
+  description: MCP server exposing SAP S/4HANA Credit Memo Request (API_CREDIT_MEMO_REQUEST_SRV) operations as tools for creating and reading credit memo requests for dispute resolution.
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_CREDIT_MEMO_REQUEST_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_CREDIT_MEMO_REQUEST_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-credit-memo-request-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-credit-memo-request-srv-mcp-server:v1

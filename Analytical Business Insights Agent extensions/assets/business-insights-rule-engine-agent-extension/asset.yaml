@@ -1,0 +1,26 @@
+apiVersion: asset.sap/v1
+kind: Asset
+
+metadata:
+  name: business-insights-rule-engine-agent-extension
+  description: >
+    Extends the Analytical Business Insights Agent with a Business Rule Engine, KPI threshold
+    monitoring, financial variance analysis, anomaly detection, root cause analysis, and
+    automated alerting across all SAP S/4HANA domains (finance, procurement, sales, inventory,
+    and production). All data access is read-only; no SAP data modifications without human approval.
+  version: 1.0.0
+
+type: agent-extension
+
+sourceRoot: "."
+
+provides:
+  extensions:
+    - descriptorFile: extension.yaml
+      name: business-insights-rule-engine-agent-extension
+
+requires:
+  - name: analytical-business-insights-agent
+    kind: agent
+    ordId: sap.agtanbia:agent:analytical-business-insights-agent:v1
+    version: "1.0.0"

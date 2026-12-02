@@ -1,0 +1,2353 @@
+[
+  {
+    "name": "get_metadata_cds_api_qualityinforecord_srv",
+    "title": "get_metadata_cds_api_qualityinforecord_srv",
+    "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+    "odataType": {
+      "metadataRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "batch_for_cds_api_qualityinforecord_srv",
+    "title": "batch_for_cds_api_qualityinforecord_srv",
+    "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+    "odataType": {
+      "batchRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_qualityfirstarticleinspection",
+    "title": "list_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Retrieve a list of entities from the QualityFirstArticleInspection collection in the cds_api_qualityinforecord_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_qualityfirstarticleinspection",
+    "title": "create_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Create a new instance of the QualityFirstArticleInspection EntitySet in the cds_api_qualityinforecord_srv service. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "QltyInProcmt1stArticleInsp",
+            "newParameterName": "qltyinprocmt1starticleinsp"
+          },
+          {
+            "name": "PurchaseOrder",
+            "newParameterName": "purchaseorder"
+          },
+          {
+            "name": "PurchaseOrderItem",
+            "newParameterName": "purchaseorderitem"
+          },
+          {
+            "name": "InspLotUsageDecisionValuation",
+            "newParameterName": "insplotusagedecisionvaluation"
+          },
+          {
+            "name": "to_QltyInProcurement",
+            "newParameterName": "to_qltyinprocurement"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_qualityfirstarticleinspection",
+    "title": "update_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Update an entity in QualityFirstArticleInspection EntitySet in the cds_api_qualityinforecord_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "QltyInProcmt1stArticleInsp",
+            "newParameterName": "qltyinprocmt1starticleinsp"
+          },
+          {
+            "name": "PurchaseOrder",
+            "newParameterName": "purchaseorder"
+          },
+          {
+            "name": "PurchaseOrderItem",
+            "newParameterName": "purchaseorderitem"
+          },
+          {
+            "name": "InspLotUsageDecisionValuation",
+            "newParameterName": "insplotusagedecisionvaluation"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_qualityfirstarticleinspection",
+    "title": "delete_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Delete an entity from QualityFirstArticleInspection EntitySet in the cds_api_qualityinforecord_srv service.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "QltyInProcmt1stArticleInsp",
+            "newParameterName": "qltyinprocmt1starticleinsp"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_qualityfirstarticleinspection",
+    "title": "get_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Retrieve a single entity by its key from the QualityFirstArticleInspection collection in the cds_api_qualityinforecord_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "QltyInProcmt1stArticleInsp",
+            "newParameterName": "qltyinprocmt1starticleinsp"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_qualityfirstarticleinspection",
+    "title": "count_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Get the total count of entities in the QualityFirstArticleInspection collection in the cds_api_qualityinforecord_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_qualityinprocurement_for_cds_api_qualityinforecord_srv",
+    "title": "list_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Retrieve a list of entities from the QualityInProcurement collection in the cds_api_qualityinforecord_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_qualityinprocurement_for_cds_api_qualityinforecord_srv",
+    "title": "create_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Create a new instance of the QualityInProcurement EntitySet in the cds_api_qualityinforecord_srv service. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "Supplier",
+            "newParameterName": "supplier"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MaterialRevisionLevel",
+            "newParameterName": "materialrevisionlevel"
+          },
+          {
+            "name": "QltyInProcmtReleaseValidTo",
+            "newParameterName": "qltyinprocmtreleasevalidto"
+          },
+          {
+            "name": "BaseUnit",
+            "newParameterName": "baseunit"
+          },
+          {
+            "name": "ReleasedQuantity",
+            "newParameterName": "releasedquantity"
+          },
+          {
+            "name": "BlockReason",
+            "newParameterName": "blockreason"
+          },
+          {
+            "name": "ProcurementBlock",
+            "newParameterName": "procurementblock"
+          },
+          {
+            "name": "QltyInProcmtRelQtyIsActive",
+            "newParameterName": "qltyinprocmtrelqtyisactive"
+          },
+          {
+            "name": "QltyInProcmtInspControl",
+            "newParameterName": "qltyinprocmtinspcontrol"
+          },
+          {
+            "name": "ProdnPieceApprovalIsRequired",
+            "newParameterName": "prodnpieceapprovalisrequired"
+          },
+          {
+            "name": "ProductionPieceApproval",
+            "newParameterName": "productionpieceapproval"
+          },
+          {
+            "name": "ProductionPieceApprovalLevel",
+            "newParameterName": "productionpieceapprovallevel"
+          },
+          {
+            "name": "ProductionPieceApprovalStatus",
+            "newParameterName": "productionpieceapprovalstatus"
+          },
+          {
+            "name": "IsDeleted",
+            "newParameterName": "isdeleted"
+          },
+          {
+            "name": "QualityManagementSystem",
+            "newParameterName": "qualitymanagementsystem"
+          },
+          {
+            "name": "QltyInProcmtCertfnValidTo",
+            "newParameterName": "qltyinprocmtcertfnvalidto"
+          },
+          {
+            "name": "InspectionLotType",
+            "newParameterName": "inspectionlottype"
+          },
+          {
+            "name": "QltyInProcmtLotCrtnLeadTime",
+            "newParameterName": "qltyinprocmtlotcrtnleadtime"
+          },
+          {
+            "name": "QltyInProcmtCertificateCtrl",
+            "newParameterName": "qltyinprocmtcertificatectrl"
+          },
+          {
+            "name": "QltyInProcmtLongText",
+            "newParameterName": "qltyinprocmtlongtext"
+          },
+          {
+            "name": "to_QltyFirstArticleInsp",
+            "newParameterName": "to_qltyfirstarticleinsp"
+          },
+          {
+            "name": "to_QualityInProcurementStatus",
+            "newParameterName": "to_qualityinprocurementstatus"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_qualityinprocurement_for_cds_api_qualityinforecord_srv",
+    "title": "update_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Update an entity in QualityInProcurement EntitySet in the cds_api_qualityinforecord_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "Supplier",
+            "newParameterName": "supplier"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MaterialRevisionLevel",
+            "newParameterName": "materialrevisionlevel"
+          },
+          {
+            "name": "QltyInProcmtReleaseValidTo",
+            "newParameterName": "qltyinprocmtreleasevalidto"
+          },
+          {
+            "name": "BaseUnit",
+            "newParameterName": "baseunit"
+          },
+          {
+            "name": "ReleasedQuantity",
+            "newParameterName": "releasedquantity"
+          },
+          {
+            "name": "BlockReason",
+            "newParameterName": "blockreason"
+          },
+          {
+            "name": "ProcurementBlock",
+            "newParameterName": "procurementblock"
+          },
+          {
+            "name": "QltyInProcmtRelQtyIsActive",
+            "newParameterName": "qltyinprocmtrelqtyisactive"
+          },
+          {
+            "name": "QltyInProcmtInspControl",
+            "newParameterName": "qltyinprocmtinspcontrol"
+          },
+          {
+            "name": "ProdnPieceApprovalIsRequired",
+            "newParameterName": "prodnpieceapprovalisrequired"
+          },
+          {
+            "name": "ProductionPieceApproval",
+            "newParameterName": "productionpieceapproval"
+          },
+          {
+            "name": "ProductionPieceApprovalLevel",
+            "newParameterName": "productionpieceapprovallevel"
+          },
+          {
+            "name": "ProductionPieceApprovalStatus",
+            "newParameterName": "productionpieceapprovalstatus"
+          },
+          {
+            "name": "IsDeleted",
+            "newParameterName": "isdeleted"
+          },
+          {
+            "name": "QualityManagementSystem",
+            "newParameterName": "qualitymanagementsystem"
+          },
+          {
+            "name": "QltyInProcmtCertfnValidTo",
+            "newParameterName": "qltyinprocmtcertfnvalidto"
+          },
+          {
+            "name": "InspectionLotType",
+            "newParameterName": "inspectionlottype"
+          },
+          {
+            "name": "QltyInProcmtLotCrtnLeadTime",
+            "newParameterName": "qltyinprocmtlotcrtnleadtime"
+          },
+          {
+            "name": "QltyInProcmtCertificateCtrl",
+            "newParameterName": "qltyinprocmtcertificatectrl"
+          },
+          {
+            "name": "QltyInProcmtLongText",
+            "newParameterName": "qltyinprocmtlongtext"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_qualityinprocurement_for_cds_api_qualityinforecord_srv",
+    "title": "delete_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Delete an entity from QualityInProcurement EntitySet in the cds_api_qualityinforecord_srv service.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_qualityinprocurement_for_cds_api_qualityinforecord_srv",
+    "title": "get_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Retrieve a single entity by its key from the QualityInProcurement collection in the cds_api_qualityinforecord_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_qualityinprocurement_for_cds_api_qualityinforecord_srv",
+    "title": "count_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Get the total count of entities in the QualityInProcurement collection in the cds_api_qualityinforecord_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_qualityinprocurementstatus",
+    "title": "list_QualityInProcurementStatus_for_cds_api_qualityinforecord_srv",
+    "description": "Retrieve a list of entities from the QualityInProcurementStatus collection in the cds_api_qualityinforecord_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurementStatus",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_qualityinprocurementstatus_for_cds_api_qualityinforecord_srv",
+    "title": "get_QualityInProcurementStatus_for_cds_api_qualityinforecord_srv",
+    "description": "Retrieve a single entity by its key from the QualityInProcurementStatus collection in the cds_api_qualityinforecord_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurementStatus",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "StatusCode",
+            "newParameterName": "statuscode"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_qualityinprocurementstatus",
+    "title": "count_QualityInProcurementStatus_for_cds_api_qualityinforecord_srv",
+    "description": "Get the total count of entities in the QualityInProcurementStatus collection in the cds_api_qualityinforecord_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurementStatus",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_qltyinprocurement_in_qualityfirstarticleinspection",
+    "title": "get_to_QltyInProcurement_in_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Navigate from QualityFirstArticleInspection to the related QualityInProcurementType entity via the 'to_QltyInProcurement' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "navigationProperty": {
+          "name": "to_QltyInProcurement",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "QltyInProcmt1stArticleInsp",
+            "newParameterName": "qltyinprocmt1starticleinsp"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_qltyinprocurement_in_qualityfirstarticleinspection",
+    "title": "update_to_QltyInProcurement_in_QualityFirstArticleInspection_for_cds_api_qualityinforecord_srv",
+    "description": "Update the QualityInProcurementType entity navigated from QualityFirstArticleInspection via the 'to_QltyInProcurement' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_qualityinforecord_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityFirstArticleInspection",
+        "navigationProperty": {
+          "name": "to_QltyInProcurement",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "Supplier",
+              "newParameterName": "supplier"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "MaterialRevisionLevel",
+              "newParameterName": "materialrevisionlevel"
+            },
+            {
+              "name": "QltyInProcmtReleaseValidTo",
+              "newParameterName": "qltyinprocmtreleasevalidto"
+            },
+            {
+              "name": "BaseUnit",
+              "newParameterName": "baseunit"
+            },
+            {
+              "name": "ReleasedQuantity",
+              "newParameterName": "releasedquantity"
+            },
+            {
+              "name": "BlockReason",
+              "newParameterName": "blockreason"
+            },
+            {
+              "name": "ProcurementBlock",
+              "newParameterName": "procurementblock"
+            },
+            {
+              "name": "QltyInProcmtRelQtyIsActive",
+              "newParameterName": "qltyinprocmtrelqtyisactive"
+            },
+            {
+              "name": "QltyInProcmtInspControl",
+              "newParameterName": "qltyinprocmtinspcontrol"
+            },
+            {
+              "name": "ProdnPieceApprovalIsRequired",
+              "newParameterName": "prodnpieceapprovalisrequired"
+            },
+            {
+              "name": "ProductionPieceApproval",
+              "newParameterName": "productionpieceapproval"
+            },
+            {
+              "name": "ProductionPieceApprovalLevel",
+              "newParameterName": "productionpieceapprovallevel"
+            },
+            {
+              "name": "ProductionPieceApprovalStatus",
+              "newParameterName": "productionpieceapprovalstatus"
+            },
+            {
+              "name": "IsDeleted",
+              "newParameterName": "isdeleted"
+            },
+            {
+              "name": "QualityManagementSystem",
+              "newParameterName": "qualitymanagementsystem"
+            },
+            {
+              "name": "QltyInProcmtCertfnValidTo",
+              "newParameterName": "qltyinprocmtcertfnvalidto"
+            },
+            {
+              "name": "InspectionLotType",
+              "newParameterName": "inspectionlottype"
+            },
+            {
+              "name": "QltyInProcmtLotCrtnLeadTime",
+              "newParameterName": "qltyinprocmtlotcrtnleadtime"
+            },
+            {
+              "name": "QltyInProcmtCertificateCtrl",
+              "newParameterName": "qltyinprocmtcertificatectrl"
+            },
+            {
+              "name": "QltyInProcmtLongText",
+              "newParameterName": "qltyinprocmtlongtext"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "QltyInProcmt1stArticleInsp",
+            "newParameterName": "qltyinprocmt1starticleinsp"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_to_qltyfirstarticleinsp_in_qualityinprocurement",
+    "title": "list_to_QltyFirstArticleInsp_in_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Navigate from QualityInProcurement to related QualityFirstArticleInspectionType entities via the 'to_QltyFirstArticleInsp' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "navigationProperty": {
+          "name": "to_QltyFirstArticleInsp",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_qltyfirstarticleinsp_in_qualityinprocurement",
+    "title": "create_to_QltyFirstArticleInsp_in_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Create a new QualityFirstArticleInspectionType entity via the 'to_QltyFirstArticleInsp' navigation property of QualityInProcurement. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_qualityinforecord_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "navigationProperty": {
+          "name": "to_QltyFirstArticleInsp",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "Material",
+              "newParameterName": "material_2"
+            },
+            {
+              "name": "QltyInProcmtIntID",
+              "newParameterName": "qltyinprocmtintid_2"
+            },
+            {
+              "name": "QltyInProcmt1stArticleInsp",
+              "newParameterName": "qltyinprocmt1starticleinsp"
+            },
+            {
+              "name": "PurchaseOrder",
+              "newParameterName": "purchaseorder"
+            },
+            {
+              "name": "PurchaseOrderItem",
+              "newParameterName": "purchaseorderitem"
+            },
+            {
+              "name": "InspLotUsageDecisionValuation",
+              "newParameterName": "insplotusagedecisionvaluation"
+            },
+            {
+              "name": "to_QltyInProcurement",
+              "newParameterName": "to_qltyinprocurement"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_qltyfirstarticleinsp_in_qualityinprocurement",
+    "title": "count_to_QltyFirstArticleInsp_in_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Count QualityFirstArticleInspectionType entities accessible via the 'to_QltyFirstArticleInsp' navigation property of QualityInProcurement in the cds_api_qualityinforecord_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "navigationProperty": {
+          "name": "to_QltyFirstArticleInsp",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_qualityinprocurementstatus_in_qualityinprocurement",
+    "title": "list_to_QualityInProcurementStatus_in_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Navigate from QualityInProcurement to related QualityInProcurementStatus_Type entities via the 'to_QualityInProcurementStatus' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "navigationProperty": {
+          "name": "to_QualityInProcurementStatus",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_qualityinprocurementstatus_in_qualityinprocurement",
+    "title": "create_to_QualityInProcurementStatus_in_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Create a new QualityInProcurementStatus_Type entity via the 'to_QualityInProcurementStatus' navigation property of QualityInProcurement. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_cds_api_qualityinforecord_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "navigationProperty": {
+          "name": "to_QualityInProcurementStatus",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "StatusProfile",
+              "newParameterName": "statusprofile"
+            },
+            {
+              "name": "StatusObject",
+              "newParameterName": "statusobject"
+            },
+            {
+              "name": "UserStatusName",
+              "newParameterName": "userstatusname"
+            },
+            {
+              "name": "to_QltyInProcurement",
+              "newParameterName": "to_qltyinprocurement"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_qualityinprocurementstatus_in_qualityinprocurement",
+    "title": "count_to_QualityInProcurementStatus_in_QualityInProcurement_for_cds_api_qualityinforecord_srv",
+    "description": "Count QualityInProcurementStatus_Type entities accessible via the 'to_QualityInProcurementStatus' navigation property of QualityInProcurement in the cds_api_qualityinforecord_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurement",
+        "navigationProperty": {
+          "name": "to_QualityInProcurementStatus",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_qltyinprocurement_in_qualityinprocurementstatus",
+    "title": "get_to_QltyInProcurement_in_QualityInProcurementStatus_for_cds_api_qualityinforecord_srv",
+    "description": "Navigate from QualityInProcurementStatus to the related QualityInProcurementType entity via the 'to_QltyInProcurement' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_cds_api_qualityinforecord_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurementStatus",
+        "navigationProperty": {
+          "name": "to_QltyInProcurement",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "StatusCode",
+            "newParameterName": "statuscode"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_qltyinprocurement_in_qualityinprocurementstatus",
+    "title": "update_to_QltyInProcurement_in_QualityInProcurementStatus_for_cds_api_qualityinforecord_srv",
+    "description": "Update the QualityInProcurementType entity navigated from QualityInProcurementStatus via the 'to_QltyInProcurement' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_cds_api_qualityinforecord_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "QualityInProcurementStatus",
+        "navigationProperty": {
+          "name": "to_QltyInProcurement",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "Supplier",
+              "newParameterName": "supplier"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "MaterialRevisionLevel",
+              "newParameterName": "materialrevisionlevel"
+            },
+            {
+              "name": "QltyInProcmtReleaseValidTo",
+              "newParameterName": "qltyinprocmtreleasevalidto"
+            },
+            {
+              "name": "BaseUnit",
+              "newParameterName": "baseunit"
+            },
+            {
+              "name": "ReleasedQuantity",
+              "newParameterName": "releasedquantity"
+            },
+            {
+              "name": "BlockReason",
+              "newParameterName": "blockreason"
+            },
+            {
+              "name": "ProcurementBlock",
+              "newParameterName": "procurementblock"
+            },
+            {
+              "name": "QltyInProcmtRelQtyIsActive",
+              "newParameterName": "qltyinprocmtrelqtyisactive"
+            },
+            {
+              "name": "QltyInProcmtInspControl",
+              "newParameterName": "qltyinprocmtinspcontrol"
+            },
+            {
+              "name": "ProdnPieceApprovalIsRequired",
+              "newParameterName": "prodnpieceapprovalisrequired"
+            },
+            {
+              "name": "ProductionPieceApproval",
+              "newParameterName": "productionpieceapproval"
+            },
+            {
+              "name": "ProductionPieceApprovalLevel",
+              "newParameterName": "productionpieceapprovallevel"
+            },
+            {
+              "name": "ProductionPieceApprovalStatus",
+              "newParameterName": "productionpieceapprovalstatus"
+            },
+            {
+              "name": "IsDeleted",
+              "newParameterName": "isdeleted"
+            },
+            {
+              "name": "QualityManagementSystem",
+              "newParameterName": "qualitymanagementsystem"
+            },
+            {
+              "name": "QltyInProcmtCertfnValidTo",
+              "newParameterName": "qltyinprocmtcertfnvalidto"
+            },
+            {
+              "name": "InspectionLotType",
+              "newParameterName": "inspectionlottype"
+            },
+            {
+              "name": "QltyInProcmtLotCrtnLeadTime",
+              "newParameterName": "qltyinprocmtlotcrtnleadtime"
+            },
+            {
+              "name": "QltyInProcmtCertificateCtrl",
+              "newParameterName": "qltyinprocmtcertificatectrl"
+            },
+            {
+              "name": "QltyInProcmtLongText",
+              "newParameterName": "qltyinprocmtlongtext"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "QltyInProcmtIntID",
+            "newParameterName": "qltyinprocmtintid"
+          },
+          {
+            "name": "StatusCode",
+            "newParameterName": "statuscode"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  }
+]

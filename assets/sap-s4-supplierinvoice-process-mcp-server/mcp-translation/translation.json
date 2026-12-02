@@ -1,0 +1,816 @@
+{
+  "mcpTranslationVersion": "0.8",
+  "target": {
+    "ordId": "sap.s4:apiResource:API_SUPPLIERINVOICE_PROCESS_SRV:v1",
+    "type": "edmx"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/api_supplierinvoice_process_srv",
+    "title": "api_supplierinvoice_process_srv",
+    "version": "1.0.0",
+    "description": "MCP server for the api_supplierinvoice_process_srv service."
+  },
+  "tools": [
+    {
+      "name": "get_metadata_api_supplierinvoice_process_srv",
+      "title": "get_metadata_api_supplierinvoice_process_srv",
+      "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+      "odataType": {
+        "metadataRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "batch_for_api_supplierinvoice_process_srv",
+      "title": "batch_for_api_supplierinvoice_process_srv",
+      "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+      "odataType": {
+        "batchRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_a_supplierinvoice_for_api_supplierinvoice_process_srv",
+      "title": "list_A_SupplierInvoice_for_api_supplierinvoice_process_srv",
+      "description": "Retrieve a list of entities from the A_SupplierInvoice collection in the api_supplierinvoice_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_supplierinvoice_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_SupplierInvoice",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_a_supplierinvoice_for_api_supplierinvoice_process_srv",
+      "title": "create_A_SupplierInvoice_for_api_supplierinvoice_process_srv",
+      "description": "Create a new instance of the A_SupplierInvoice EntitySet in the api_supplierinvoice_process_srv service. If the structure of the entity is not known, call get_metadata_api_supplierinvoice_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_SupplierInvoice",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "CompanyCode",
+              "newParameterName": "companycode"
+            },
+            {
+              "name": "DocumentDate",
+              "newParameterName": "documentdate"
+            },
+            {
+              "name": "PostingDate",
+              "newParameterName": "postingdate"
+            },
+            {
+              "name": "SupplierInvoiceIDByInvcgParty",
+              "newParameterName": "supplierinvoiceidbyinvcgparty"
+            },
+            {
+              "name": "InvoicingParty",
+              "newParameterName": "invoicingparty"
+            },
+            {
+              "name": "DocumentCurrency",
+              "newParameterName": "documentcurrency"
+            },
+            {
+              "name": "InvoiceGrossAmount",
+              "newParameterName": "invoicegrossamount"
+            },
+            {
+              "name": "UnplannedDeliveryCost",
+              "newParameterName": "unplanneddeliverycost"
+            },
+            {
+              "name": "DocumentHeaderText",
+              "newParameterName": "documentheadertext"
+            },
+            {
+              "name": "ManualCashDiscount",
+              "newParameterName": "manualcashdiscount"
+            },
+            {
+              "name": "PaymentTerms",
+              "newParameterName": "paymentterms"
+            },
+            {
+              "name": "DueCalculationBaseDate",
+              "newParameterName": "duecalculationbasedate"
+            },
+            {
+              "name": "CashDiscount1Percent",
+              "newParameterName": "cashdiscount1percent"
+            },
+            {
+              "name": "CashDiscount1Days",
+              "newParameterName": "cashdiscount1days"
+            },
+            {
+              "name": "CashDiscount2Percent",
+              "newParameterName": "cashdiscount2percent"
+            },
+            {
+              "name": "CashDiscount2Days",
+              "newParameterName": "cashdiscount2days"
+            },
+            {
+              "name": "NetPaymentDays",
+              "newParameterName": "netpaymentdays"
+            },
+            {
+              "name": "PaymentBlockingReason",
+              "newParameterName": "paymentblockingreason"
+            },
+            {
+              "name": "AccountingDocumentType",
+              "newParameterName": "accountingdocumenttype"
+            },
+            {
+              "name": "BPBankAccountInternalID",
+              "newParameterName": "bpbankaccountinternalid"
+            },
+            {
+              "name": "SupplierInvoiceStatus",
+              "newParameterName": "supplierinvoicestatus"
+            },
+            {
+              "name": "IndirectQuotedExchangeRate",
+              "newParameterName": "indirectquotedexchangerate"
+            },
+            {
+              "name": "DirectQuotedExchangeRate",
+              "newParameterName": "directquotedexchangerate"
+            },
+            {
+              "name": "StateCentralBankPaymentReason",
+              "newParameterName": "statecentralbankpaymentreason"
+            },
+            {
+              "name": "SupplyingCountry",
+              "newParameterName": "supplyingcountry"
+            },
+            {
+              "name": "PaymentMethod",
+              "newParameterName": "paymentmethod"
+            },
+            {
+              "name": "PaymentMethodSupplement",
+              "newParameterName": "paymentmethodsupplement"
+            },
+            {
+              "name": "PaymentReference",
+              "newParameterName": "paymentreference"
+            },
+            {
+              "name": "InvoiceReference",
+              "newParameterName": "invoicereference"
+            },
+            {
+              "name": "InvoiceReferenceFiscalYear",
+              "newParameterName": "invoicereferencefiscalyear"
+            },
+            {
+              "name": "FixedCashDiscount",
+              "newParameterName": "fixedcashdiscount"
+            },
+            {
+              "name": "UnplannedDeliveryCostTaxCode",
+              "newParameterName": "unplanneddeliverycosttaxcode"
+            },
+            {
+              "name": "UnplndDelivCostTaxJurisdiction",
+              "newParameterName": "unplnddelivcosttaxjurisdiction"
+            },
+            {
+              "name": "UnplndDeliveryCostTaxCountry",
+              "newParameterName": "unplnddeliverycosttaxcountry"
+            },
+            {
+              "name": "AssignmentReference",
+              "newParameterName": "assignmentreference"
+            },
+            {
+              "name": "SupplierPostingLineItemText",
+              "newParameterName": "supplierpostinglineitemtext"
+            },
+            {
+              "name": "TaxIsCalculatedAutomatically",
+              "newParameterName": "taxiscalculatedautomatically"
+            },
+            {
+              "name": "BusinessPlace",
+              "newParameterName": "businessplace"
+            },
+            {
+              "name": "BusinessSectionCode",
+              "newParameterName": "businesssectioncode"
+            },
+            {
+              "name": "BusinessArea",
+              "newParameterName": "businessarea"
+            },
+            {
+              "name": "SuplrInvcIsCapitalGoodsRelated",
+              "newParameterName": "suplrinvciscapitalgoodsrelated"
+            },
+            {
+              "name": "SupplierInvoiceIsCreditMemo",
+              "newParameterName": "supplierinvoiceiscreditmemo"
+            },
+            {
+              "name": "PaytSlipWthRefSubscriber",
+              "newParameterName": "paytslipwthrefsubscriber"
+            },
+            {
+              "name": "PaytSlipWthRefCheckDigit",
+              "newParameterName": "paytslipwthrefcheckdigit"
+            },
+            {
+              "name": "PaytSlipWthRefReference",
+              "newParameterName": "paytslipwthrefreference"
+            },
+            {
+              "name": "TaxDeterminationDate",
+              "newParameterName": "taxdeterminationdate"
+            },
+            {
+              "name": "TaxReportingDate",
+              "newParameterName": "taxreportingdate"
+            },
+            {
+              "name": "TaxFulfillmentDate",
+              "newParameterName": "taxfulfillmentdate"
+            },
+            {
+              "name": "InvoiceReceiptDate",
+              "newParameterName": "invoicereceiptdate"
+            },
+            {
+              "name": "DeliveryOfGoodsReportingCntry",
+              "newParameterName": "deliveryofgoodsreportingcntry"
+            },
+            {
+              "name": "SupplierVATRegistration",
+              "newParameterName": "suppliervatregistration"
+            },
+            {
+              "name": "IsEUTriangularDeal",
+              "newParameterName": "iseutriangulardeal"
+            },
+            {
+              "name": "SuplrInvcDebitCrdtCodeDelivery",
+              "newParameterName": "suplrinvcdebitcrdtcodedelivery"
+            },
+            {
+              "name": "SuplrInvcDebitCrdtCodeReturns",
+              "newParameterName": "suplrinvcdebitcrdtcodereturns"
+            },
+            {
+              "name": "RetentionDueDate",
+              "newParameterName": "retentionduedate"
+            },
+            {
+              "name": "PaymentReason",
+              "newParameterName": "paymentreason"
+            },
+            {
+              "name": "HouseBank",
+              "newParameterName": "housebank"
+            },
+            {
+              "name": "HouseBankAccount",
+              "newParameterName": "housebankaccount"
+            },
+            {
+              "name": "IN_GSTPartner",
+              "newParameterName": "in_gstpartner"
+            },
+            {
+              "name": "IN_GSTPlaceOfSupply",
+              "newParameterName": "in_gstplaceofsupply"
+            },
+            {
+              "name": "IN_InvoiceReferenceNumber",
+              "newParameterName": "in_invoicereferencenumber"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificRef1",
+              "newParameterName": "jrnlentrycntryspecificref1"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificDate1",
+              "newParameterName": "jrnlentrycntryspecificdate1"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificRef2",
+              "newParameterName": "jrnlentrycntryspecificref2"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificDate2",
+              "newParameterName": "jrnlentrycntryspecificdate2"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificRef3",
+              "newParameterName": "jrnlentrycntryspecificref3"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificDate3",
+              "newParameterName": "jrnlentrycntryspecificdate3"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificRef4",
+              "newParameterName": "jrnlentrycntryspecificref4"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificDate4",
+              "newParameterName": "jrnlentrycntryspecificdate4"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificRef5",
+              "newParameterName": "jrnlentrycntryspecificref5"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificDate5",
+              "newParameterName": "jrnlentrycntryspecificdate5"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificBP1",
+              "newParameterName": "jrnlentrycntryspecificbp1"
+            },
+            {
+              "name": "JrnlEntryCntrySpecificBP2",
+              "newParameterName": "jrnlentrycntryspecificbp2"
+            },
+            {
+              "name": "to_SelectedDeliveryNotes",
+              "newParameterName": "to_selecteddeliverynotes"
+            },
+            {
+              "name": "to_SelectedPurchaseOrders",
+              "newParameterName": "to_selectedpurchaseorders"
+            },
+            {
+              "name": "to_SelectedServiceEntrySheets",
+              "newParameterName": "to_selectedserviceentrysheets"
+            },
+            {
+              "name": "to_SuplrInvcItemAsset",
+              "newParameterName": "to_suplrinvcitemasset"
+            },
+            {
+              "name": "to_SuplrInvcItemMaterial",
+              "newParameterName": "to_suplrinvcitemmaterial"
+            },
+            {
+              "name": "to_SuplrInvcItemPurOrdRef",
+              "newParameterName": "to_suplrinvcitempurordref"
+            },
+            {
+              "name": "to_SuplrInvoiceAdditionalData",
+              "newParameterName": "to_suplrinvoiceadditionaldata"
+            },
+            {
+              "name": "to_SupplierInvoiceItemGLAcct",
+              "newParameterName": "to_supplierinvoiceitemglacct"
+            },
+            {
+              "name": "to_SupplierInvoiceTax",
+              "newParameterName": "to_supplierinvoicetax"
+            },
+            {
+              "name": "to_SupplierInvoiceWhldgTax",
+              "newParameterName": "to_supplierinvoicewhldgtax"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_a_supplierinvoice_for_api_supplierinvoice_process_srv",
+      "title": "get_A_SupplierInvoice_for_api_supplierinvoice_process_srv",
+      "description": "Retrieve a single entity by its key from the A_SupplierInvoice collection in the api_supplierinvoice_process_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_supplierinvoice_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_SupplierInvoice",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SupplierInvoice",
+              "newParameterName": "supplierinvoice"
+            },
+            {
+              "name": "FiscalYear",
+              "newParameterName": "fiscalyear"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_supplierinvoiceitemmaterial",
+      "title": "list_A_SupplierInvoiceItemMaterial_for_api_supplierinvoice_process_srv",
+      "description": "Retrieve a list of entities from the A_SupplierInvoiceItemMaterial collection in the api_supplierinvoice_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_supplierinvoice_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_SupplierInvoiceItemMaterial",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_supplierinvoicetax_for_api_supplierinvoice_process_srv",
+      "title": "list_A_SupplierInvoiceTax_for_api_supplierinvoice_process_srv",
+      "description": "Retrieve a list of entities from the A_SupplierInvoiceTax collection in the api_supplierinvoice_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_supplierinvoice_process_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_SupplierInvoiceTax",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    }
+  ]
+}

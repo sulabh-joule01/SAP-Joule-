@@ -1,0 +1,5121 @@
+[
+  {
+    "name": "get_metadata_api_purchasereq_process_srv",
+    "title": "get_metadata_api_purchasereq_process_srv",
+    "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+    "odataType": {
+      "metadataRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "batch_for_api_purchasereq_process_srv",
+    "title": "batch_for_api_purchasereq_process_srv",
+    "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+    "odataType": {
+      "batchRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_a_purchasereqnitemtext_for_api_purchasereq_process_srv",
+    "title": "list_A_PurchaseReqnItemText_for_api_purchasereq_process_srv",
+    "description": "Retrieve a list of entities from the A_PurchaseReqnItemText collection in the api_purchasereq_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseReqnItemText",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_a_purchasereqnitemtext_for_api_purchasereq_process_srv",
+    "title": "create_A_PurchaseReqnItemText_for_api_purchasereq_process_srv",
+    "description": "Create a new instance of the A_PurchaseReqnItemText EntitySet in the api_purchasereq_process_srv service. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseReqnItemText",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "DocumentText",
+            "newParameterName": "documenttext"
+          },
+          {
+            "name": "TechnicalObjectType",
+            "newParameterName": "technicalobjecttype"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          },
+          {
+            "name": "NoteDescription",
+            "newParameterName": "notedescription"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_a_purchasereqnitemtext_for_api_purchasereq_process_srv",
+    "title": "update_A_PurchaseReqnItemText_for_api_purchasereq_process_srv",
+    "description": "Update an entity in A_PurchaseReqnItemText EntitySet in the api_purchasereq_process_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseReqnItemText",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "DocumentText",
+            "newParameterName": "documenttext"
+          },
+          {
+            "name": "TechnicalObjectType",
+            "newParameterName": "technicalobjecttype"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          },
+          {
+            "name": "NoteDescription",
+            "newParameterName": "notedescription"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "delete_a_purchasereqnitemtext_for_api_purchasereq_process_srv",
+    "title": "delete_A_PurchaseReqnItemText_for_api_purchasereq_process_srv",
+    "description": "Delete an entity from A_PurchaseReqnItemText EntitySet in the api_purchasereq_process_srv service.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseReqnItemText",
+        "crudOperation": "delete",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "DocumentText",
+            "newParameterName": "documenttext"
+          },
+          {
+            "name": "TechnicalObjectType",
+            "newParameterName": "technicalobjecttype"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_a_purchasereqnitemtext_for_api_purchasereq_process_srv",
+    "title": "get_A_PurchaseReqnItemText_for_api_purchasereq_process_srv",
+    "description": "Retrieve a single entity by its key from the A_PurchaseReqnItemText collection in the api_purchasereq_process_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseReqnItemText",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "DocumentText",
+            "newParameterName": "documenttext"
+          },
+          {
+            "name": "TechnicalObjectType",
+            "newParameterName": "technicalobjecttype"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_a_purchasereqnitemtext_for_api_purchasereq_process_srv",
+    "title": "count_A_PurchaseReqnItemText_for_api_purchasereq_process_srv",
+    "description": "Get the total count of entities in the A_PurchaseReqnItemText collection in the api_purchasereq_process_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseReqnItemText",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_a_purchaserequisitionheader_for_api_purchasereq_process_srv",
+    "title": "list_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Retrieve a list of entities from the A_PurchaseRequisitionHeader collection in the api_purchasereq_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_a_purchaserequisitionheader",
+    "title": "create_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Create a new instance of the A_PurchaseRequisitionHeader EntitySet in the api_purchasereq_process_srv service. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionType",
+            "newParameterName": "purchaserequisitiontype"
+          },
+          {
+            "name": "PurReqnDescription",
+            "newParameterName": "purreqndescription"
+          },
+          {
+            "name": "SourceDetermination",
+            "newParameterName": "sourcedetermination"
+          },
+          {
+            "name": "PurReqnDoOnlyValidation",
+            "newParameterName": "purreqndoonlyvalidation"
+          },
+          {
+            "name": "to_PurchaseReqnItem",
+            "newParameterName": "to_purchasereqnitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_a_purchaserequisitionheader",
+    "title": "update_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Update an entity in A_PurchaseRequisitionHeader EntitySet in the api_purchasereq_process_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionType",
+            "newParameterName": "purchaserequisitiontype"
+          },
+          {
+            "name": "PurReqnDescription",
+            "newParameterName": "purreqndescription"
+          },
+          {
+            "name": "SourceDetermination",
+            "newParameterName": "sourcedetermination"
+          },
+          {
+            "name": "PurReqnDoOnlyValidation",
+            "newParameterName": "purreqndoonlyvalidation"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_a_purchaserequisitionheader_for_api_purchasereq_process_srv",
+    "title": "get_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Retrieve a single entity by its key from the A_PurchaseRequisitionHeader collection in the api_purchasereq_process_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_a_purchaserequisitionheader",
+    "title": "count_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Get the total count of entities in the A_PurchaseRequisitionHeader collection in the api_purchasereq_process_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_a_purchaserequisitionitem_for_api_purchasereq_process_srv",
+    "title": "list_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Retrieve a list of entities from the A_PurchaseRequisitionItem collection in the api_purchasereq_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_a_purchaserequisitionitem_for_api_purchasereq_process_srv",
+    "title": "create_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Create a new instance of the A_PurchaseRequisitionItem EntitySet in the api_purchasereq_process_srv service. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "PurchasingDocument",
+            "newParameterName": "purchasingdocument"
+          },
+          {
+            "name": "PurchasingDocumentItem",
+            "newParameterName": "purchasingdocumentitem"
+          },
+          {
+            "name": "PurReqnReleaseStatus",
+            "newParameterName": "purreqnreleasestatus"
+          },
+          {
+            "name": "PurchaseRequisitionType",
+            "newParameterName": "purchaserequisitiontype"
+          },
+          {
+            "name": "PurchasingDocumentItemCategory",
+            "newParameterName": "purchasingdocumentitemcategory"
+          },
+          {
+            "name": "PurchaseRequisitionItemText",
+            "newParameterName": "purchaserequisitionitemtext"
+          },
+          {
+            "name": "AccountAssignmentCategory",
+            "newParameterName": "accountassignmentcategory"
+          },
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "MaterialGroup",
+            "newParameterName": "materialgroup"
+          },
+          {
+            "name": "RequestedQuantity",
+            "newParameterName": "requestedquantity"
+          },
+          {
+            "name": "BaseUnit",
+            "newParameterName": "baseunit"
+          },
+          {
+            "name": "PurchaseRequisitionPrice",
+            "newParameterName": "purchaserequisitionprice"
+          },
+          {
+            "name": "PurReqnPriceQuantity",
+            "newParameterName": "purreqnpricequantity"
+          },
+          {
+            "name": "MaterialGoodsReceiptDuration",
+            "newParameterName": "materialgoodsreceiptduration"
+          },
+          {
+            "name": "ReleaseCode",
+            "newParameterName": "releasecode"
+          },
+          {
+            "name": "PurchaseRequisitionReleaseDate",
+            "newParameterName": "purchaserequisitionreleasedate"
+          },
+          {
+            "name": "PurchasingOrganization",
+            "newParameterName": "purchasingorganization"
+          },
+          {
+            "name": "PurchasingGroup",
+            "newParameterName": "purchasinggroup"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "CompanyCode",
+            "newParameterName": "companycode"
+          },
+          {
+            "name": "SupplyingPlant",
+            "newParameterName": "supplyingplant"
+          },
+          {
+            "name": "OrderedQuantity",
+            "newParameterName": "orderedquantity"
+          },
+          {
+            "name": "DeliveryDate",
+            "newParameterName": "deliverydate"
+          },
+          {
+            "name": "ProcessingStatus",
+            "newParameterName": "processingstatus"
+          },
+          {
+            "name": "ExternalApprovalStatus",
+            "newParameterName": "externalapprovalstatus"
+          },
+          {
+            "name": "PurchasingInfoRecord",
+            "newParameterName": "purchasinginforecord"
+          },
+          {
+            "name": "Supplier",
+            "newParameterName": "supplier"
+          },
+          {
+            "name": "IsDeleted",
+            "newParameterName": "isdeleted"
+          },
+          {
+            "name": "FixedSupplier",
+            "newParameterName": "fixedsupplier"
+          },
+          {
+            "name": "RequisitionerName",
+            "newParameterName": "requisitionername"
+          },
+          {
+            "name": "PurReqnItemCurrency",
+            "newParameterName": "purreqnitemcurrency"
+          },
+          {
+            "name": "MaterialPlannedDeliveryDurn",
+            "newParameterName": "materialplanneddeliverydurn"
+          },
+          {
+            "name": "DelivDateCategory",
+            "newParameterName": "delivdatecategory"
+          },
+          {
+            "name": "MultipleAcctAssgmtDistribution",
+            "newParameterName": "multipleacctassgmtdistribution"
+          },
+          {
+            "name": "StorageLocation",
+            "newParameterName": "storagelocation"
+          },
+          {
+            "name": "PurReqnSSPRequestor",
+            "newParameterName": "purreqnssprequestor"
+          },
+          {
+            "name": "PurReqnSSPAuthor",
+            "newParameterName": "purreqnsspauthor"
+          },
+          {
+            "name": "PurchaseContract",
+            "newParameterName": "purchasecontract"
+          },
+          {
+            "name": "PurchaseContractItem",
+            "newParameterName": "purchasecontractitem"
+          },
+          {
+            "name": "ConsumptionPosting",
+            "newParameterName": "consumptionposting"
+          },
+          {
+            "name": "PurReqnOrigin",
+            "newParameterName": "purreqnorigin"
+          },
+          {
+            "name": "PurReqnSSPCatalog",
+            "newParameterName": "purreqnsspcatalog"
+          },
+          {
+            "name": "PurReqnSSPCatalogItem",
+            "newParameterName": "purreqnsspcatalogitem"
+          },
+          {
+            "name": "PurReqnSSPCrossCatalogItem",
+            "newParameterName": "purreqnsspcrosscatalogitem"
+          },
+          {
+            "name": "IsPurReqnBlocked",
+            "newParameterName": "ispurreqnblocked"
+          },
+          {
+            "name": "ItemDeliveryAddressID",
+            "newParameterName": "itemdeliveryaddressid"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          },
+          {
+            "name": "IsClosed",
+            "newParameterName": "isclosed"
+          },
+          {
+            "name": "ReleaseIsNotCompleted",
+            "newParameterName": "releaseisnotcompleted"
+          },
+          {
+            "name": "ServicePerformer",
+            "newParameterName": "serviceperformer"
+          },
+          {
+            "name": "ProductType",
+            "newParameterName": "producttype"
+          },
+          {
+            "name": "PurchaseRequisitionStatus",
+            "newParameterName": "purchaserequisitionstatus"
+          },
+          {
+            "name": "ReleaseStrategy",
+            "newParameterName": "releasestrategy"
+          },
+          {
+            "name": "PerformancePeriodStartDate",
+            "newParameterName": "performanceperiodstartdate"
+          },
+          {
+            "name": "PerformancePeriodEndDate",
+            "newParameterName": "performanceperiodenddate"
+          },
+          {
+            "name": "PurchaseOrderPriceType",
+            "newParameterName": "purchaseorderpricetype"
+          },
+          {
+            "name": "SupplierMaterialNumber",
+            "newParameterName": "suppliermaterialnumber"
+          },
+          {
+            "name": "Batch",
+            "newParameterName": "batch"
+          },
+          {
+            "name": "MaterialRevisionLevel",
+            "newParameterName": "materialrevisionlevel"
+          },
+          {
+            "name": "MinRemainingShelfLife",
+            "newParameterName": "minremainingshelflife"
+          },
+          {
+            "name": "ItemNetAmount",
+            "newParameterName": "itemnetamount"
+          },
+          {
+            "name": "GoodsReceiptIsExpected",
+            "newParameterName": "goodsreceiptisexpected"
+          },
+          {
+            "name": "InvoiceIsExpected",
+            "newParameterName": "invoiceisexpected"
+          },
+          {
+            "name": "GoodsReceiptIsNonValuated",
+            "newParameterName": "goodsreceiptisnonvaluated"
+          },
+          {
+            "name": "RequirementTracking",
+            "newParameterName": "requirementtracking"
+          },
+          {
+            "name": "MRPController",
+            "newParameterName": "mrpcontroller"
+          },
+          {
+            "name": "TaxCode",
+            "newParameterName": "taxcode"
+          },
+          {
+            "name": "PurchaseRequisitionIsFixed",
+            "newParameterName": "purchaserequisitionisfixed"
+          },
+          {
+            "name": "ExpectedOverallLimitAmount",
+            "newParameterName": "expectedoveralllimitamount"
+          },
+          {
+            "name": "OverallLimitAmount",
+            "newParameterName": "overalllimitamount"
+          },
+          {
+            "name": "PurContractForOverallLimit",
+            "newParameterName": "purcontractforoveralllimit"
+          },
+          {
+            "name": "PurContractItemForOverallLimit",
+            "newParameterName": "purcontractitemforoveralllimit"
+          },
+          {
+            "name": "PurReqnExternalReference",
+            "newParameterName": "purreqnexternalreference"
+          },
+          {
+            "name": "PurReqnItemExternalReference",
+            "newParameterName": "purreqnitemexternalreference"
+          },
+          {
+            "name": "PurReqnExternalSystemId",
+            "newParameterName": "purreqnexternalsystemid"
+          },
+          {
+            "name": "PurReqnExternalSystemType",
+            "newParameterName": "purreqnexternalsystemtype"
+          },
+          {
+            "name": "PurReqnTypeExternalReference",
+            "newParameterName": "purreqntypeexternalreference"
+          },
+          {
+            "name": "PurReqnProcessingType",
+            "newParameterName": "purreqnprocessingtype"
+          },
+          {
+            "name": "PurReqnProcessingDateTime",
+            "newParameterName": "purreqnprocessingdatetime"
+          },
+          {
+            "name": "ProcmtHubBackendBusSyst",
+            "newParameterName": "procmthubbackendbussyst"
+          },
+          {
+            "name": "SSPAuthorExternalBPIdnNumber",
+            "newParameterName": "sspauthorexternalbpidnnumber"
+          },
+          {
+            "name": "SSPReqrUserId",
+            "newParameterName": "sspreqruserid"
+          },
+          {
+            "name": "to_PurchaseReqn",
+            "newParameterName": "to_purchasereqn"
+          },
+          {
+            "name": "to_PurchaseReqnAcctAssgmt",
+            "newParameterName": "to_purchasereqnacctassgmt"
+          },
+          {
+            "name": "to_PurchaseReqnDeliveryAddress",
+            "newParameterName": "to_purchasereqndeliveryaddress"
+          },
+          {
+            "name": "to_PurchaseReqnItemText",
+            "newParameterName": "to_purchasereqnitemtext"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_a_purchaserequisitionitem_for_api_purchasereq_process_srv",
+    "title": "update_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Update an entity in A_PurchaseRequisitionItem EntitySet in the api_purchasereq_process_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "PurchasingDocument",
+            "newParameterName": "purchasingdocument"
+          },
+          {
+            "name": "PurchasingDocumentItem",
+            "newParameterName": "purchasingdocumentitem"
+          },
+          {
+            "name": "PurReqnReleaseStatus",
+            "newParameterName": "purreqnreleasestatus"
+          },
+          {
+            "name": "PurchaseRequisitionType",
+            "newParameterName": "purchaserequisitiontype"
+          },
+          {
+            "name": "PurchasingDocumentItemCategory",
+            "newParameterName": "purchasingdocumentitemcategory"
+          },
+          {
+            "name": "PurchaseRequisitionItemText",
+            "newParameterName": "purchaserequisitionitemtext"
+          },
+          {
+            "name": "AccountAssignmentCategory",
+            "newParameterName": "accountassignmentcategory"
+          },
+          {
+            "name": "Material",
+            "newParameterName": "material"
+          },
+          {
+            "name": "MaterialGroup",
+            "newParameterName": "materialgroup"
+          },
+          {
+            "name": "RequestedQuantity",
+            "newParameterName": "requestedquantity"
+          },
+          {
+            "name": "BaseUnit",
+            "newParameterName": "baseunit"
+          },
+          {
+            "name": "PurchaseRequisitionPrice",
+            "newParameterName": "purchaserequisitionprice"
+          },
+          {
+            "name": "PurReqnPriceQuantity",
+            "newParameterName": "purreqnpricequantity"
+          },
+          {
+            "name": "MaterialGoodsReceiptDuration",
+            "newParameterName": "materialgoodsreceiptduration"
+          },
+          {
+            "name": "ReleaseCode",
+            "newParameterName": "releasecode"
+          },
+          {
+            "name": "PurchaseRequisitionReleaseDate",
+            "newParameterName": "purchaserequisitionreleasedate"
+          },
+          {
+            "name": "PurchasingOrganization",
+            "newParameterName": "purchasingorganization"
+          },
+          {
+            "name": "PurchasingGroup",
+            "newParameterName": "purchasinggroup"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "CompanyCode",
+            "newParameterName": "companycode"
+          },
+          {
+            "name": "SupplyingPlant",
+            "newParameterName": "supplyingplant"
+          },
+          {
+            "name": "OrderedQuantity",
+            "newParameterName": "orderedquantity"
+          },
+          {
+            "name": "DeliveryDate",
+            "newParameterName": "deliverydate"
+          },
+          {
+            "name": "ProcessingStatus",
+            "newParameterName": "processingstatus"
+          },
+          {
+            "name": "ExternalApprovalStatus",
+            "newParameterName": "externalapprovalstatus"
+          },
+          {
+            "name": "PurchasingInfoRecord",
+            "newParameterName": "purchasinginforecord"
+          },
+          {
+            "name": "Supplier",
+            "newParameterName": "supplier"
+          },
+          {
+            "name": "IsDeleted",
+            "newParameterName": "isdeleted"
+          },
+          {
+            "name": "FixedSupplier",
+            "newParameterName": "fixedsupplier"
+          },
+          {
+            "name": "RequisitionerName",
+            "newParameterName": "requisitionername"
+          },
+          {
+            "name": "PurReqnItemCurrency",
+            "newParameterName": "purreqnitemcurrency"
+          },
+          {
+            "name": "MaterialPlannedDeliveryDurn",
+            "newParameterName": "materialplanneddeliverydurn"
+          },
+          {
+            "name": "DelivDateCategory",
+            "newParameterName": "delivdatecategory"
+          },
+          {
+            "name": "MultipleAcctAssgmtDistribution",
+            "newParameterName": "multipleacctassgmtdistribution"
+          },
+          {
+            "name": "StorageLocation",
+            "newParameterName": "storagelocation"
+          },
+          {
+            "name": "PurReqnSSPRequestor",
+            "newParameterName": "purreqnssprequestor"
+          },
+          {
+            "name": "PurReqnSSPAuthor",
+            "newParameterName": "purreqnsspauthor"
+          },
+          {
+            "name": "PurchaseContract",
+            "newParameterName": "purchasecontract"
+          },
+          {
+            "name": "PurchaseContractItem",
+            "newParameterName": "purchasecontractitem"
+          },
+          {
+            "name": "ConsumptionPosting",
+            "newParameterName": "consumptionposting"
+          },
+          {
+            "name": "PurReqnOrigin",
+            "newParameterName": "purreqnorigin"
+          },
+          {
+            "name": "PurReqnSSPCatalog",
+            "newParameterName": "purreqnsspcatalog"
+          },
+          {
+            "name": "PurReqnSSPCatalogItem",
+            "newParameterName": "purreqnsspcatalogitem"
+          },
+          {
+            "name": "PurReqnSSPCrossCatalogItem",
+            "newParameterName": "purreqnsspcrosscatalogitem"
+          },
+          {
+            "name": "IsPurReqnBlocked",
+            "newParameterName": "ispurreqnblocked"
+          },
+          {
+            "name": "ItemDeliveryAddressID",
+            "newParameterName": "itemdeliveryaddressid"
+          },
+          {
+            "name": "Language",
+            "newParameterName": "language"
+          },
+          {
+            "name": "IsClosed",
+            "newParameterName": "isclosed"
+          },
+          {
+            "name": "ReleaseIsNotCompleted",
+            "newParameterName": "releaseisnotcompleted"
+          },
+          {
+            "name": "ServicePerformer",
+            "newParameterName": "serviceperformer"
+          },
+          {
+            "name": "ProductType",
+            "newParameterName": "producttype"
+          },
+          {
+            "name": "PurchaseRequisitionStatus",
+            "newParameterName": "purchaserequisitionstatus"
+          },
+          {
+            "name": "ReleaseStrategy",
+            "newParameterName": "releasestrategy"
+          },
+          {
+            "name": "PerformancePeriodStartDate",
+            "newParameterName": "performanceperiodstartdate"
+          },
+          {
+            "name": "PerformancePeriodEndDate",
+            "newParameterName": "performanceperiodenddate"
+          },
+          {
+            "name": "PurchaseOrderPriceType",
+            "newParameterName": "purchaseorderpricetype"
+          },
+          {
+            "name": "SupplierMaterialNumber",
+            "newParameterName": "suppliermaterialnumber"
+          },
+          {
+            "name": "Batch",
+            "newParameterName": "batch"
+          },
+          {
+            "name": "MaterialRevisionLevel",
+            "newParameterName": "materialrevisionlevel"
+          },
+          {
+            "name": "MinRemainingShelfLife",
+            "newParameterName": "minremainingshelflife"
+          },
+          {
+            "name": "ItemNetAmount",
+            "newParameterName": "itemnetamount"
+          },
+          {
+            "name": "GoodsReceiptIsExpected",
+            "newParameterName": "goodsreceiptisexpected"
+          },
+          {
+            "name": "InvoiceIsExpected",
+            "newParameterName": "invoiceisexpected"
+          },
+          {
+            "name": "GoodsReceiptIsNonValuated",
+            "newParameterName": "goodsreceiptisnonvaluated"
+          },
+          {
+            "name": "RequirementTracking",
+            "newParameterName": "requirementtracking"
+          },
+          {
+            "name": "MRPController",
+            "newParameterName": "mrpcontroller"
+          },
+          {
+            "name": "TaxCode",
+            "newParameterName": "taxcode"
+          },
+          {
+            "name": "PurchaseRequisitionIsFixed",
+            "newParameterName": "purchaserequisitionisfixed"
+          },
+          {
+            "name": "ExpectedOverallLimitAmount",
+            "newParameterName": "expectedoveralllimitamount"
+          },
+          {
+            "name": "OverallLimitAmount",
+            "newParameterName": "overalllimitamount"
+          },
+          {
+            "name": "PurContractForOverallLimit",
+            "newParameterName": "purcontractforoveralllimit"
+          },
+          {
+            "name": "PurContractItemForOverallLimit",
+            "newParameterName": "purcontractitemforoveralllimit"
+          },
+          {
+            "name": "PurReqnExternalReference",
+            "newParameterName": "purreqnexternalreference"
+          },
+          {
+            "name": "PurReqnItemExternalReference",
+            "newParameterName": "purreqnitemexternalreference"
+          },
+          {
+            "name": "PurReqnExternalSystemId",
+            "newParameterName": "purreqnexternalsystemid"
+          },
+          {
+            "name": "PurReqnExternalSystemType",
+            "newParameterName": "purreqnexternalsystemtype"
+          },
+          {
+            "name": "PurReqnTypeExternalReference",
+            "newParameterName": "purreqntypeexternalreference"
+          },
+          {
+            "name": "PurReqnProcessingType",
+            "newParameterName": "purreqnprocessingtype"
+          },
+          {
+            "name": "PurReqnProcessingDateTime",
+            "newParameterName": "purreqnprocessingdatetime"
+          },
+          {
+            "name": "ProcmtHubBackendBusSyst",
+            "newParameterName": "procmthubbackendbussyst"
+          },
+          {
+            "name": "SSPAuthorExternalBPIdnNumber",
+            "newParameterName": "sspauthorexternalbpidnnumber"
+          },
+          {
+            "name": "SSPReqrUserId",
+            "newParameterName": "sspreqruserid"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_a_purchaserequisitionitem_for_api_purchasereq_process_srv",
+    "title": "get_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Retrieve a single entity by its key from the A_PurchaseRequisitionItem collection in the api_purchasereq_process_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_a_purchaserequisitionitem_for_api_purchasereq_process_srv",
+    "title": "count_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Get the total count of entities in the A_PurchaseRequisitionItem collection in the api_purchasereq_process_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_a_purreqadddelivery_for_api_purchasereq_process_srv",
+    "title": "list_A_PurReqAddDelivery_for_api_purchasereq_process_srv",
+    "description": "Retrieve a list of entities from the A_PurReqAddDelivery collection in the api_purchasereq_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqAddDelivery",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_a_purreqadddelivery_for_api_purchasereq_process_srv",
+    "title": "update_A_PurReqAddDelivery_for_api_purchasereq_process_srv",
+    "description": "Update an entity in A_PurReqAddDelivery EntitySet in the api_purchasereq_process_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqAddDelivery",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "CareOfName",
+            "newParameterName": "careofname"
+          },
+          {
+            "name": "AdditionalStreetSuffixName",
+            "newParameterName": "additionalstreetsuffixname"
+          },
+          {
+            "name": "CorrespondenceLanguage",
+            "newParameterName": "correspondencelanguage"
+          },
+          {
+            "name": "PrfrdCommMediumType",
+            "newParameterName": "prfrdcommmediumtype"
+          },
+          {
+            "name": "POBox",
+            "newParameterName": "pobox"
+          },
+          {
+            "name": "POBoxIsWithoutNumber",
+            "newParameterName": "poboxiswithoutnumber"
+          },
+          {
+            "name": "POBoxPostalCode",
+            "newParameterName": "poboxpostalcode"
+          },
+          {
+            "name": "POBoxLobbyName",
+            "newParameterName": "poboxlobbyname"
+          },
+          {
+            "name": "POBoxDeviatingCityName",
+            "newParameterName": "poboxdeviatingcityname"
+          },
+          {
+            "name": "POBoxDeviatingRegion",
+            "newParameterName": "poboxdeviatingregion"
+          },
+          {
+            "name": "POBoxDeviatingCountry",
+            "newParameterName": "poboxdeviatingcountry"
+          },
+          {
+            "name": "DeliveryServiceTypeCode",
+            "newParameterName": "deliveryservicetypecode"
+          },
+          {
+            "name": "DeliveryServiceNumber",
+            "newParameterName": "deliveryservicenumber"
+          },
+          {
+            "name": "AddressTimeZone",
+            "newParameterName": "addresstimezone"
+          },
+          {
+            "name": "CityName",
+            "newParameterName": "cityname"
+          },
+          {
+            "name": "District",
+            "newParameterName": "district"
+          },
+          {
+            "name": "CityCode",
+            "newParameterName": "citycode"
+          },
+          {
+            "name": "HomeCityName",
+            "newParameterName": "homecityname"
+          },
+          {
+            "name": "PostalCode",
+            "newParameterName": "postalcode"
+          },
+          {
+            "name": "CompanyPostalCode",
+            "newParameterName": "companypostalcode"
+          },
+          {
+            "name": "StreetName",
+            "newParameterName": "streetname"
+          },
+          {
+            "name": "StreetPrefixName",
+            "newParameterName": "streetprefixname"
+          },
+          {
+            "name": "AdditionalStreetPrefixName",
+            "newParameterName": "additionalstreetprefixname"
+          },
+          {
+            "name": "StreetSuffixName",
+            "newParameterName": "streetsuffixname"
+          },
+          {
+            "name": "HouseNumber",
+            "newParameterName": "housenumber"
+          },
+          {
+            "name": "HouseNumberSupplementText",
+            "newParameterName": "housenumbersupplementtext"
+          },
+          {
+            "name": "Building",
+            "newParameterName": "building"
+          },
+          {
+            "name": "Floor",
+            "newParameterName": "floor"
+          },
+          {
+            "name": "RoomNumber",
+            "newParameterName": "roomnumber"
+          },
+          {
+            "name": "Country",
+            "newParameterName": "country"
+          },
+          {
+            "name": "Region",
+            "newParameterName": "region"
+          },
+          {
+            "name": "County",
+            "newParameterName": "county"
+          },
+          {
+            "name": "FormOfAddress",
+            "newParameterName": "formofaddress"
+          },
+          {
+            "name": "BusinessPartnerName1",
+            "newParameterName": "businesspartnername1"
+          },
+          {
+            "name": "BusinessPartnerName2",
+            "newParameterName": "businesspartnername2"
+          },
+          {
+            "name": "Nation",
+            "newParameterName": "nation"
+          },
+          {
+            "name": "PhoneNumber",
+            "newParameterName": "phonenumber"
+          },
+          {
+            "name": "FaxNumber",
+            "newParameterName": "faxnumber"
+          },
+          {
+            "name": "SearchTerm1",
+            "newParameterName": "searchterm1"
+          },
+          {
+            "name": "StreetSearch",
+            "newParameterName": "streetsearch"
+          },
+          {
+            "name": "CitySearch",
+            "newParameterName": "citysearch"
+          },
+          {
+            "name": "BusinessPartnerName3",
+            "newParameterName": "businesspartnername3"
+          },
+          {
+            "name": "BusinessPartnerName4",
+            "newParameterName": "businesspartnername4"
+          },
+          {
+            "name": "TaxJurisdiction",
+            "newParameterName": "taxjurisdiction"
+          },
+          {
+            "name": "TransportZone",
+            "newParameterName": "transportzone"
+          },
+          {
+            "name": "Person",
+            "newParameterName": "person"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_a_purreqadddelivery_for_api_purchasereq_process_srv",
+    "title": "get_A_PurReqAddDelivery_for_api_purchasereq_process_srv",
+    "description": "Retrieve a single entity by its key from the A_PurReqAddDelivery collection in the api_purchasereq_process_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqAddDelivery",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_a_purreqadddelivery_for_api_purchasereq_process_srv",
+    "title": "count_A_PurReqAddDelivery_for_api_purchasereq_process_srv",
+    "description": "Get the total count of entities in the A_PurReqAddDelivery collection in the api_purchasereq_process_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqAddDelivery",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_a_purreqnacctassgmt_for_api_purchasereq_process_srv",
+    "title": "list_A_PurReqnAcctAssgmt_for_api_purchasereq_process_srv",
+    "description": "Retrieve a list of entities from the A_PurReqnAcctAssgmt collection in the api_purchasereq_process_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqnAcctAssgmt",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_a_purreqnacctassgmt_for_api_purchasereq_process_srv",
+    "title": "create_A_PurReqnAcctAssgmt_for_api_purchasereq_process_srv",
+    "description": "Create a new instance of the A_PurReqnAcctAssgmt EntitySet in the api_purchasereq_process_srv service. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqnAcctAssgmt",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "PurchaseReqnAcctAssgmtNumber",
+            "newParameterName": "purchasereqnacctassgmtnumber"
+          },
+          {
+            "name": "CostCenter",
+            "newParameterName": "costcenter"
+          },
+          {
+            "name": "MasterFixedAsset",
+            "newParameterName": "masterfixedasset"
+          },
+          {
+            "name": "ProjectNetwork",
+            "newParameterName": "projectnetwork"
+          },
+          {
+            "name": "Quantity",
+            "newParameterName": "quantity"
+          },
+          {
+            "name": "MultipleAcctAssgmtDistrPercent",
+            "newParameterName": "multipleacctassgmtdistrpercent"
+          },
+          {
+            "name": "PurReqnNetAmount",
+            "newParameterName": "purreqnnetamount"
+          },
+          {
+            "name": "IsDeleted",
+            "newParameterName": "isdeleted"
+          },
+          {
+            "name": "CostElement",
+            "newParameterName": "costelement"
+          },
+          {
+            "name": "GLAccount",
+            "newParameterName": "glaccount"
+          },
+          {
+            "name": "BusinessArea",
+            "newParameterName": "businessarea"
+          },
+          {
+            "name": "SDDocument",
+            "newParameterName": "sddocument"
+          },
+          {
+            "name": "SalesOrder",
+            "newParameterName": "salesorder"
+          },
+          {
+            "name": "SalesDocumentItem",
+            "newParameterName": "salesdocumentitem"
+          },
+          {
+            "name": "SalesOrderItem",
+            "newParameterName": "salesorderitem"
+          },
+          {
+            "name": "ScheduleLine",
+            "newParameterName": "scheduleline"
+          },
+          {
+            "name": "SalesOrderScheduleLine",
+            "newParameterName": "salesorderscheduleline"
+          },
+          {
+            "name": "FixedAsset",
+            "newParameterName": "fixedasset"
+          },
+          {
+            "name": "ProcessOrder",
+            "newParameterName": "processorder"
+          },
+          {
+            "name": "OrderID",
+            "newParameterName": "orderid"
+          },
+          {
+            "name": "UnloadingPointName",
+            "newParameterName": "unloadingpointname"
+          },
+          {
+            "name": "ControllingArea",
+            "newParameterName": "controllingarea"
+          },
+          {
+            "name": "CostObject",
+            "newParameterName": "costobject"
+          },
+          {
+            "name": "ProfitabilitySegment",
+            "newParameterName": "profitabilitysegment"
+          },
+          {
+            "name": "ProfitCenter",
+            "newParameterName": "profitcenter"
+          },
+          {
+            "name": "ProjectNetworkInternalID",
+            "newParameterName": "projectnetworkinternalid"
+          },
+          {
+            "name": "CommitmentItem",
+            "newParameterName": "commitmentitem"
+          },
+          {
+            "name": "FundsCenter",
+            "newParameterName": "fundscenter"
+          },
+          {
+            "name": "Fund",
+            "newParameterName": "fund"
+          },
+          {
+            "name": "FunctionalArea",
+            "newParameterName": "functionalarea"
+          },
+          {
+            "name": "CreationDate",
+            "newParameterName": "creationdate"
+          },
+          {
+            "name": "GoodsRecipientName",
+            "newParameterName": "goodsrecipientname"
+          },
+          {
+            "name": "RealEstateObject",
+            "newParameterName": "realestateobject"
+          },
+          {
+            "name": "NetworkActivityInternalID",
+            "newParameterName": "networkactivityinternalid"
+          },
+          {
+            "name": "PartnerAccountNumber",
+            "newParameterName": "partneraccountnumber"
+          },
+          {
+            "name": "JointVentureRecoveryCode",
+            "newParameterName": "jointventurerecoverycode"
+          },
+          {
+            "name": "SettlementReferenceDate",
+            "newParameterName": "settlementreferencedate"
+          },
+          {
+            "name": "OrderInternalID",
+            "newParameterName": "orderinternalid"
+          },
+          {
+            "name": "OrderIntBillOfOperationsItem",
+            "newParameterName": "orderintbillofoperationsitem"
+          },
+          {
+            "name": "EarmarkedFundsDocument",
+            "newParameterName": "earmarkedfundsdocument"
+          },
+          {
+            "name": "CostCtrActivityType",
+            "newParameterName": "costctractivitytype"
+          },
+          {
+            "name": "BusinessProcess",
+            "newParameterName": "businessprocess"
+          },
+          {
+            "name": "GrantID",
+            "newParameterName": "grantid"
+          },
+          {
+            "name": "ValidityDate",
+            "newParameterName": "validitydate"
+          },
+          {
+            "name": "ChartOfAccounts",
+            "newParameterName": "chartofaccounts"
+          },
+          {
+            "name": "WBSElement",
+            "newParameterName": "wbselement"
+          },
+          {
+            "name": "NetworkActivity",
+            "newParameterName": "networkactivity"
+          },
+          {
+            "name": "PurchaseRequisitionType",
+            "newParameterName": "purchaserequisitiontype"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "PurchasingOrganization",
+            "newParameterName": "purchasingorganization"
+          },
+          {
+            "name": "PurchasingGroup",
+            "newParameterName": "purchasinggroup"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_a_purreqnacctassgmt_for_api_purchasereq_process_srv",
+    "title": "update_A_PurReqnAcctAssgmt_for_api_purchasereq_process_srv",
+    "description": "Update an entity in A_PurReqnAcctAssgmt EntitySet in the api_purchasereq_process_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqnAcctAssgmt",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "PurchaseReqnAcctAssgmtNumber",
+            "newParameterName": "purchasereqnacctassgmtnumber"
+          },
+          {
+            "name": "CostCenter",
+            "newParameterName": "costcenter"
+          },
+          {
+            "name": "MasterFixedAsset",
+            "newParameterName": "masterfixedasset"
+          },
+          {
+            "name": "ProjectNetwork",
+            "newParameterName": "projectnetwork"
+          },
+          {
+            "name": "Quantity",
+            "newParameterName": "quantity"
+          },
+          {
+            "name": "MultipleAcctAssgmtDistrPercent",
+            "newParameterName": "multipleacctassgmtdistrpercent"
+          },
+          {
+            "name": "PurReqnNetAmount",
+            "newParameterName": "purreqnnetamount"
+          },
+          {
+            "name": "IsDeleted",
+            "newParameterName": "isdeleted"
+          },
+          {
+            "name": "CostElement",
+            "newParameterName": "costelement"
+          },
+          {
+            "name": "GLAccount",
+            "newParameterName": "glaccount"
+          },
+          {
+            "name": "BusinessArea",
+            "newParameterName": "businessarea"
+          },
+          {
+            "name": "SDDocument",
+            "newParameterName": "sddocument"
+          },
+          {
+            "name": "SalesOrder",
+            "newParameterName": "salesorder"
+          },
+          {
+            "name": "SalesDocumentItem",
+            "newParameterName": "salesdocumentitem"
+          },
+          {
+            "name": "SalesOrderItem",
+            "newParameterName": "salesorderitem"
+          },
+          {
+            "name": "ScheduleLine",
+            "newParameterName": "scheduleline"
+          },
+          {
+            "name": "SalesOrderScheduleLine",
+            "newParameterName": "salesorderscheduleline"
+          },
+          {
+            "name": "FixedAsset",
+            "newParameterName": "fixedasset"
+          },
+          {
+            "name": "ProcessOrder",
+            "newParameterName": "processorder"
+          },
+          {
+            "name": "OrderID",
+            "newParameterName": "orderid"
+          },
+          {
+            "name": "UnloadingPointName",
+            "newParameterName": "unloadingpointname"
+          },
+          {
+            "name": "ControllingArea",
+            "newParameterName": "controllingarea"
+          },
+          {
+            "name": "CostObject",
+            "newParameterName": "costobject"
+          },
+          {
+            "name": "ProfitabilitySegment",
+            "newParameterName": "profitabilitysegment"
+          },
+          {
+            "name": "ProfitCenter",
+            "newParameterName": "profitcenter"
+          },
+          {
+            "name": "ProjectNetworkInternalID",
+            "newParameterName": "projectnetworkinternalid"
+          },
+          {
+            "name": "CommitmentItem",
+            "newParameterName": "commitmentitem"
+          },
+          {
+            "name": "FundsCenter",
+            "newParameterName": "fundscenter"
+          },
+          {
+            "name": "Fund",
+            "newParameterName": "fund"
+          },
+          {
+            "name": "FunctionalArea",
+            "newParameterName": "functionalarea"
+          },
+          {
+            "name": "CreationDate",
+            "newParameterName": "creationdate"
+          },
+          {
+            "name": "GoodsRecipientName",
+            "newParameterName": "goodsrecipientname"
+          },
+          {
+            "name": "RealEstateObject",
+            "newParameterName": "realestateobject"
+          },
+          {
+            "name": "NetworkActivityInternalID",
+            "newParameterName": "networkactivityinternalid"
+          },
+          {
+            "name": "PartnerAccountNumber",
+            "newParameterName": "partneraccountnumber"
+          },
+          {
+            "name": "JointVentureRecoveryCode",
+            "newParameterName": "jointventurerecoverycode"
+          },
+          {
+            "name": "SettlementReferenceDate",
+            "newParameterName": "settlementreferencedate"
+          },
+          {
+            "name": "OrderInternalID",
+            "newParameterName": "orderinternalid"
+          },
+          {
+            "name": "OrderIntBillOfOperationsItem",
+            "newParameterName": "orderintbillofoperationsitem"
+          },
+          {
+            "name": "EarmarkedFundsDocument",
+            "newParameterName": "earmarkedfundsdocument"
+          },
+          {
+            "name": "CostCtrActivityType",
+            "newParameterName": "costctractivitytype"
+          },
+          {
+            "name": "BusinessProcess",
+            "newParameterName": "businessprocess"
+          },
+          {
+            "name": "GrantID",
+            "newParameterName": "grantid"
+          },
+          {
+            "name": "ValidityDate",
+            "newParameterName": "validitydate"
+          },
+          {
+            "name": "ChartOfAccounts",
+            "newParameterName": "chartofaccounts"
+          },
+          {
+            "name": "WBSElement",
+            "newParameterName": "wbselement"
+          },
+          {
+            "name": "NetworkActivity",
+            "newParameterName": "networkactivity"
+          },
+          {
+            "name": "PurchaseRequisitionType",
+            "newParameterName": "purchaserequisitiontype"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "PurchasingOrganization",
+            "newParameterName": "purchasingorganization"
+          },
+          {
+            "name": "PurchasingGroup",
+            "newParameterName": "purchasinggroup"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_a_purreqnacctassgmt_for_api_purchasereq_process_srv",
+    "title": "get_A_PurReqnAcctAssgmt_for_api_purchasereq_process_srv",
+    "description": "Retrieve a single entity by its key from the A_PurReqnAcctAssgmt collection in the api_purchasereq_process_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqnAcctAssgmt",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          },
+          {
+            "name": "PurchaseReqnAcctAssgmtNumber",
+            "newParameterName": "purchasereqnacctassgmtnumber"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_a_purreqnacctassgmt_for_api_purchasereq_process_srv",
+    "title": "count_A_PurReqnAcctAssgmt_for_api_purchasereq_process_srv",
+    "description": "Get the total count of entities in the A_PurReqnAcctAssgmt collection in the api_purchasereq_process_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurReqnAcctAssgmt",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_purchasereqnitem_in_a_purchaserequisitionheader",
+    "title": "list_to_PurchaseReqnItem_in_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Navigate from A_PurchaseRequisitionHeader to related A_PurchaseRequisitionItemType entities via the 'to_PurchaseReqnItem' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnItem",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_purchasereqnitem_in_a_purchaserequisitionheader",
+    "title": "create_to_PurchaseReqnItem_in_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Create a new A_PurchaseRequisitionItemType entity via the 'to_PurchaseReqnItem' navigation property of A_PurchaseRequisitionHeader. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_purchasereq_process_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnItem",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "PurchaseRequisition",
+              "newParameterName": "purchaserequisition_2"
+            },
+            {
+              "name": "PurchaseRequisitionItem",
+              "newParameterName": "purchaserequisitionitem"
+            },
+            {
+              "name": "PurchasingDocument",
+              "newParameterName": "purchasingdocument"
+            },
+            {
+              "name": "PurchasingDocumentItem",
+              "newParameterName": "purchasingdocumentitem"
+            },
+            {
+              "name": "PurReqnReleaseStatus",
+              "newParameterName": "purreqnreleasestatus"
+            },
+            {
+              "name": "PurchaseRequisitionType",
+              "newParameterName": "purchaserequisitiontype"
+            },
+            {
+              "name": "PurchasingDocumentItemCategory",
+              "newParameterName": "purchasingdocumentitemcategory"
+            },
+            {
+              "name": "PurchaseRequisitionItemText",
+              "newParameterName": "purchaserequisitionitemtext"
+            },
+            {
+              "name": "AccountAssignmentCategory",
+              "newParameterName": "accountassignmentcategory"
+            },
+            {
+              "name": "Material",
+              "newParameterName": "material"
+            },
+            {
+              "name": "MaterialGroup",
+              "newParameterName": "materialgroup"
+            },
+            {
+              "name": "RequestedQuantity",
+              "newParameterName": "requestedquantity"
+            },
+            {
+              "name": "BaseUnit",
+              "newParameterName": "baseunit"
+            },
+            {
+              "name": "PurchaseRequisitionPrice",
+              "newParameterName": "purchaserequisitionprice"
+            },
+            {
+              "name": "PurReqnPriceQuantity",
+              "newParameterName": "purreqnpricequantity"
+            },
+            {
+              "name": "MaterialGoodsReceiptDuration",
+              "newParameterName": "materialgoodsreceiptduration"
+            },
+            {
+              "name": "ReleaseCode",
+              "newParameterName": "releasecode"
+            },
+            {
+              "name": "PurchaseRequisitionReleaseDate",
+              "newParameterName": "purchaserequisitionreleasedate"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "PurchasingGroup",
+              "newParameterName": "purchasinggroup"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "CompanyCode",
+              "newParameterName": "companycode"
+            },
+            {
+              "name": "SupplyingPlant",
+              "newParameterName": "supplyingplant"
+            },
+            {
+              "name": "OrderedQuantity",
+              "newParameterName": "orderedquantity"
+            },
+            {
+              "name": "DeliveryDate",
+              "newParameterName": "deliverydate"
+            },
+            {
+              "name": "ProcessingStatus",
+              "newParameterName": "processingstatus"
+            },
+            {
+              "name": "ExternalApprovalStatus",
+              "newParameterName": "externalapprovalstatus"
+            },
+            {
+              "name": "PurchasingInfoRecord",
+              "newParameterName": "purchasinginforecord"
+            },
+            {
+              "name": "Supplier",
+              "newParameterName": "supplier"
+            },
+            {
+              "name": "IsDeleted",
+              "newParameterName": "isdeleted"
+            },
+            {
+              "name": "FixedSupplier",
+              "newParameterName": "fixedsupplier"
+            },
+            {
+              "name": "RequisitionerName",
+              "newParameterName": "requisitionername"
+            },
+            {
+              "name": "PurReqnItemCurrency",
+              "newParameterName": "purreqnitemcurrency"
+            },
+            {
+              "name": "MaterialPlannedDeliveryDurn",
+              "newParameterName": "materialplanneddeliverydurn"
+            },
+            {
+              "name": "DelivDateCategory",
+              "newParameterName": "delivdatecategory"
+            },
+            {
+              "name": "MultipleAcctAssgmtDistribution",
+              "newParameterName": "multipleacctassgmtdistribution"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "PurReqnSSPRequestor",
+              "newParameterName": "purreqnssprequestor"
+            },
+            {
+              "name": "PurReqnSSPAuthor",
+              "newParameterName": "purreqnsspauthor"
+            },
+            {
+              "name": "PurchaseContract",
+              "newParameterName": "purchasecontract"
+            },
+            {
+              "name": "PurchaseContractItem",
+              "newParameterName": "purchasecontractitem"
+            },
+            {
+              "name": "ConsumptionPosting",
+              "newParameterName": "consumptionposting"
+            },
+            {
+              "name": "PurReqnOrigin",
+              "newParameterName": "purreqnorigin"
+            },
+            {
+              "name": "PurReqnSSPCatalog",
+              "newParameterName": "purreqnsspcatalog"
+            },
+            {
+              "name": "PurReqnSSPCatalogItem",
+              "newParameterName": "purreqnsspcatalogitem"
+            },
+            {
+              "name": "PurReqnSSPCrossCatalogItem",
+              "newParameterName": "purreqnsspcrosscatalogitem"
+            },
+            {
+              "name": "IsPurReqnBlocked",
+              "newParameterName": "ispurreqnblocked"
+            },
+            {
+              "name": "ItemDeliveryAddressID",
+              "newParameterName": "itemdeliveryaddressid"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "IsClosed",
+              "newParameterName": "isclosed"
+            },
+            {
+              "name": "ReleaseIsNotCompleted",
+              "newParameterName": "releaseisnotcompleted"
+            },
+            {
+              "name": "ServicePerformer",
+              "newParameterName": "serviceperformer"
+            },
+            {
+              "name": "ProductType",
+              "newParameterName": "producttype"
+            },
+            {
+              "name": "PurchaseRequisitionStatus",
+              "newParameterName": "purchaserequisitionstatus"
+            },
+            {
+              "name": "ReleaseStrategy",
+              "newParameterName": "releasestrategy"
+            },
+            {
+              "name": "PerformancePeriodStartDate",
+              "newParameterName": "performanceperiodstartdate"
+            },
+            {
+              "name": "PerformancePeriodEndDate",
+              "newParameterName": "performanceperiodenddate"
+            },
+            {
+              "name": "PurchaseOrderPriceType",
+              "newParameterName": "purchaseorderpricetype"
+            },
+            {
+              "name": "SupplierMaterialNumber",
+              "newParameterName": "suppliermaterialnumber"
+            },
+            {
+              "name": "Batch",
+              "newParameterName": "batch"
+            },
+            {
+              "name": "MaterialRevisionLevel",
+              "newParameterName": "materialrevisionlevel"
+            },
+            {
+              "name": "MinRemainingShelfLife",
+              "newParameterName": "minremainingshelflife"
+            },
+            {
+              "name": "ItemNetAmount",
+              "newParameterName": "itemnetamount"
+            },
+            {
+              "name": "GoodsReceiptIsExpected",
+              "newParameterName": "goodsreceiptisexpected"
+            },
+            {
+              "name": "InvoiceIsExpected",
+              "newParameterName": "invoiceisexpected"
+            },
+            {
+              "name": "GoodsReceiptIsNonValuated",
+              "newParameterName": "goodsreceiptisnonvaluated"
+            },
+            {
+              "name": "RequirementTracking",
+              "newParameterName": "requirementtracking"
+            },
+            {
+              "name": "MRPController",
+              "newParameterName": "mrpcontroller"
+            },
+            {
+              "name": "TaxCode",
+              "newParameterName": "taxcode"
+            },
+            {
+              "name": "PurchaseRequisitionIsFixed",
+              "newParameterName": "purchaserequisitionisfixed"
+            },
+            {
+              "name": "ExpectedOverallLimitAmount",
+              "newParameterName": "expectedoveralllimitamount"
+            },
+            {
+              "name": "OverallLimitAmount",
+              "newParameterName": "overalllimitamount"
+            },
+            {
+              "name": "PurContractForOverallLimit",
+              "newParameterName": "purcontractforoveralllimit"
+            },
+            {
+              "name": "PurContractItemForOverallLimit",
+              "newParameterName": "purcontractitemforoveralllimit"
+            },
+            {
+              "name": "PurReqnExternalReference",
+              "newParameterName": "purreqnexternalreference"
+            },
+            {
+              "name": "PurReqnItemExternalReference",
+              "newParameterName": "purreqnitemexternalreference"
+            },
+            {
+              "name": "PurReqnExternalSystemId",
+              "newParameterName": "purreqnexternalsystemid"
+            },
+            {
+              "name": "PurReqnExternalSystemType",
+              "newParameterName": "purreqnexternalsystemtype"
+            },
+            {
+              "name": "PurReqnTypeExternalReference",
+              "newParameterName": "purreqntypeexternalreference"
+            },
+            {
+              "name": "PurReqnProcessingType",
+              "newParameterName": "purreqnprocessingtype"
+            },
+            {
+              "name": "PurReqnProcessingDateTime",
+              "newParameterName": "purreqnprocessingdatetime"
+            },
+            {
+              "name": "ProcmtHubBackendBusSyst",
+              "newParameterName": "procmthubbackendbussyst"
+            },
+            {
+              "name": "SSPAuthorExternalBPIdnNumber",
+              "newParameterName": "sspauthorexternalbpidnnumber"
+            },
+            {
+              "name": "SSPReqrUserId",
+              "newParameterName": "sspreqruserid"
+            },
+            {
+              "name": "to_PurchaseReqn",
+              "newParameterName": "to_purchasereqn"
+            },
+            {
+              "name": "to_PurchaseReqnAcctAssgmt",
+              "newParameterName": "to_purchasereqnacctassgmt"
+            },
+            {
+              "name": "to_PurchaseReqnDeliveryAddress",
+              "newParameterName": "to_purchasereqndeliveryaddress"
+            },
+            {
+              "name": "to_PurchaseReqnItemText",
+              "newParameterName": "to_purchasereqnitemtext"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_purchasereqnitem_in_a_purchaserequisitionheader",
+    "title": "count_to_PurchaseReqnItem_in_A_PurchaseRequisitionHeader_for_api_purchasereq_process_srv",
+    "description": "Count A_PurchaseRequisitionItemType entities accessible via the 'to_PurchaseReqnItem' navigation property of A_PurchaseRequisitionHeader in the api_purchasereq_process_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionHeader",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnItem",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_purchasereqn_in_a_purchaserequisitionitem",
+    "title": "get_to_PurchaseReqn_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Navigate from A_PurchaseRequisitionItem to the related A_PurchaseRequisitionHeaderType entity via the 'to_PurchaseReqn' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqn",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_purchasereqn_in_a_purchaserequisitionitem",
+    "title": "update_to_PurchaseReqn_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Update the A_PurchaseRequisitionHeaderType entity navigated from A_PurchaseRequisitionItem via the 'to_PurchaseReqn' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_purchasereq_process_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqn",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "PurchaseRequisitionType",
+              "newParameterName": "purchaserequisitiontype"
+            },
+            {
+              "name": "PurReqnDescription",
+              "newParameterName": "purreqndescription"
+            },
+            {
+              "name": "SourceDetermination",
+              "newParameterName": "sourcedetermination"
+            },
+            {
+              "name": "PurReqnDoOnlyValidation",
+              "newParameterName": "purreqndoonlyvalidation"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_to_purchasereqnacctassgmt_in_a_purchaserequisitionitem",
+    "title": "list_to_PurchaseReqnAcctAssgmt_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Navigate from A_PurchaseRequisitionItem to related A_PurReqnAcctAssgmtType entities via the 'to_PurchaseReqnAcctAssgmt' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnAcctAssgmt",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_purchasereqnacctassgmt_in_a_purchaserequisitionitem",
+    "title": "create_to_PurchaseReqnAcctAssgmt_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Create a new A_PurReqnAcctAssgmtType entity via the 'to_PurchaseReqnAcctAssgmt' navigation property of A_PurchaseRequisitionItem. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_purchasereq_process_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnAcctAssgmt",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "PurchaseRequisition",
+              "newParameterName": "purchaserequisition_2"
+            },
+            {
+              "name": "PurchaseRequisitionItem",
+              "newParameterName": "purchaserequisitionitem_2"
+            },
+            {
+              "name": "PurchaseReqnAcctAssgmtNumber",
+              "newParameterName": "purchasereqnacctassgmtnumber"
+            },
+            {
+              "name": "CostCenter",
+              "newParameterName": "costcenter"
+            },
+            {
+              "name": "MasterFixedAsset",
+              "newParameterName": "masterfixedasset"
+            },
+            {
+              "name": "ProjectNetwork",
+              "newParameterName": "projectnetwork"
+            },
+            {
+              "name": "Quantity",
+              "newParameterName": "quantity"
+            },
+            {
+              "name": "MultipleAcctAssgmtDistrPercent",
+              "newParameterName": "multipleacctassgmtdistrpercent"
+            },
+            {
+              "name": "PurReqnNetAmount",
+              "newParameterName": "purreqnnetamount"
+            },
+            {
+              "name": "IsDeleted",
+              "newParameterName": "isdeleted"
+            },
+            {
+              "name": "CostElement",
+              "newParameterName": "costelement"
+            },
+            {
+              "name": "GLAccount",
+              "newParameterName": "glaccount"
+            },
+            {
+              "name": "BusinessArea",
+              "newParameterName": "businessarea"
+            },
+            {
+              "name": "SDDocument",
+              "newParameterName": "sddocument"
+            },
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesDocumentItem",
+              "newParameterName": "salesdocumentitem"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "ScheduleLine",
+              "newParameterName": "scheduleline"
+            },
+            {
+              "name": "SalesOrderScheduleLine",
+              "newParameterName": "salesorderscheduleline"
+            },
+            {
+              "name": "FixedAsset",
+              "newParameterName": "fixedasset"
+            },
+            {
+              "name": "ProcessOrder",
+              "newParameterName": "processorder"
+            },
+            {
+              "name": "OrderID",
+              "newParameterName": "orderid"
+            },
+            {
+              "name": "UnloadingPointName",
+              "newParameterName": "unloadingpointname"
+            },
+            {
+              "name": "ControllingArea",
+              "newParameterName": "controllingarea"
+            },
+            {
+              "name": "CostObject",
+              "newParameterName": "costobject"
+            },
+            {
+              "name": "ProfitabilitySegment",
+              "newParameterName": "profitabilitysegment"
+            },
+            {
+              "name": "ProfitCenter",
+              "newParameterName": "profitcenter"
+            },
+            {
+              "name": "ProjectNetworkInternalID",
+              "newParameterName": "projectnetworkinternalid"
+            },
+            {
+              "name": "CommitmentItem",
+              "newParameterName": "commitmentitem"
+            },
+            {
+              "name": "FundsCenter",
+              "newParameterName": "fundscenter"
+            },
+            {
+              "name": "Fund",
+              "newParameterName": "fund"
+            },
+            {
+              "name": "FunctionalArea",
+              "newParameterName": "functionalarea"
+            },
+            {
+              "name": "CreationDate",
+              "newParameterName": "creationdate"
+            },
+            {
+              "name": "GoodsRecipientName",
+              "newParameterName": "goodsrecipientname"
+            },
+            {
+              "name": "RealEstateObject",
+              "newParameterName": "realestateobject"
+            },
+            {
+              "name": "NetworkActivityInternalID",
+              "newParameterName": "networkactivityinternalid"
+            },
+            {
+              "name": "PartnerAccountNumber",
+              "newParameterName": "partneraccountnumber"
+            },
+            {
+              "name": "JointVentureRecoveryCode",
+              "newParameterName": "jointventurerecoverycode"
+            },
+            {
+              "name": "SettlementReferenceDate",
+              "newParameterName": "settlementreferencedate"
+            },
+            {
+              "name": "OrderInternalID",
+              "newParameterName": "orderinternalid"
+            },
+            {
+              "name": "OrderIntBillOfOperationsItem",
+              "newParameterName": "orderintbillofoperationsitem"
+            },
+            {
+              "name": "EarmarkedFundsDocument",
+              "newParameterName": "earmarkedfundsdocument"
+            },
+            {
+              "name": "CostCtrActivityType",
+              "newParameterName": "costctractivitytype"
+            },
+            {
+              "name": "BusinessProcess",
+              "newParameterName": "businessprocess"
+            },
+            {
+              "name": "GrantID",
+              "newParameterName": "grantid"
+            },
+            {
+              "name": "ValidityDate",
+              "newParameterName": "validitydate"
+            },
+            {
+              "name": "ChartOfAccounts",
+              "newParameterName": "chartofaccounts"
+            },
+            {
+              "name": "WBSElement",
+              "newParameterName": "wbselement"
+            },
+            {
+              "name": "NetworkActivity",
+              "newParameterName": "networkactivity"
+            },
+            {
+              "name": "PurchaseRequisitionType",
+              "newParameterName": "purchaserequisitiontype"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "PurchasingOrganization",
+              "newParameterName": "purchasingorganization"
+            },
+            {
+              "name": "PurchasingGroup",
+              "newParameterName": "purchasinggroup"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_purchasereqnacctassgmt_in_a_purchaserequisitionitem",
+    "title": "count_to_PurchaseReqnAcctAssgmt_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Count A_PurReqnAcctAssgmtType entities accessible via the 'to_PurchaseReqnAcctAssgmt' navigation property of A_PurchaseRequisitionItem in the api_purchasereq_process_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnAcctAssgmt",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_purchasereqndeliveryaddress_in_a_purchaserequisitionitem",
+    "title": "get_to_PurchaseReqnDeliveryAddress_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Navigate from A_PurchaseRequisitionItem to the related A_PurReqAddDeliveryType entity via the 'to_PurchaseReqnDeliveryAddress' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnDeliveryAddress",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_purchasereqndeliveryaddress_in_a_purchaserequisitionit",
+    "title": "update_to_PurchaseReqnDeliveryAddress_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Update the A_PurReqAddDeliveryType entity navigated from A_PurchaseRequisitionItem via the 'to_PurchaseReqnDeliveryAddress' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_purchasereq_process_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnDeliveryAddress",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "CareOfName",
+              "newParameterName": "careofname"
+            },
+            {
+              "name": "AdditionalStreetSuffixName",
+              "newParameterName": "additionalstreetsuffixname"
+            },
+            {
+              "name": "CorrespondenceLanguage",
+              "newParameterName": "correspondencelanguage"
+            },
+            {
+              "name": "PrfrdCommMediumType",
+              "newParameterName": "prfrdcommmediumtype"
+            },
+            {
+              "name": "POBox",
+              "newParameterName": "pobox"
+            },
+            {
+              "name": "POBoxIsWithoutNumber",
+              "newParameterName": "poboxiswithoutnumber"
+            },
+            {
+              "name": "POBoxPostalCode",
+              "newParameterName": "poboxpostalcode"
+            },
+            {
+              "name": "POBoxLobbyName",
+              "newParameterName": "poboxlobbyname"
+            },
+            {
+              "name": "POBoxDeviatingCityName",
+              "newParameterName": "poboxdeviatingcityname"
+            },
+            {
+              "name": "POBoxDeviatingRegion",
+              "newParameterName": "poboxdeviatingregion"
+            },
+            {
+              "name": "POBoxDeviatingCountry",
+              "newParameterName": "poboxdeviatingcountry"
+            },
+            {
+              "name": "DeliveryServiceTypeCode",
+              "newParameterName": "deliveryservicetypecode"
+            },
+            {
+              "name": "DeliveryServiceNumber",
+              "newParameterName": "deliveryservicenumber"
+            },
+            {
+              "name": "AddressTimeZone",
+              "newParameterName": "addresstimezone"
+            },
+            {
+              "name": "CityName",
+              "newParameterName": "cityname"
+            },
+            {
+              "name": "District",
+              "newParameterName": "district"
+            },
+            {
+              "name": "CityCode",
+              "newParameterName": "citycode"
+            },
+            {
+              "name": "HomeCityName",
+              "newParameterName": "homecityname"
+            },
+            {
+              "name": "PostalCode",
+              "newParameterName": "postalcode"
+            },
+            {
+              "name": "CompanyPostalCode",
+              "newParameterName": "companypostalcode"
+            },
+            {
+              "name": "StreetName",
+              "newParameterName": "streetname"
+            },
+            {
+              "name": "StreetPrefixName",
+              "newParameterName": "streetprefixname"
+            },
+            {
+              "name": "AdditionalStreetPrefixName",
+              "newParameterName": "additionalstreetprefixname"
+            },
+            {
+              "name": "StreetSuffixName",
+              "newParameterName": "streetsuffixname"
+            },
+            {
+              "name": "HouseNumber",
+              "newParameterName": "housenumber"
+            },
+            {
+              "name": "HouseNumberSupplementText",
+              "newParameterName": "housenumbersupplementtext"
+            },
+            {
+              "name": "Building",
+              "newParameterName": "building"
+            },
+            {
+              "name": "Floor",
+              "newParameterName": "floor"
+            },
+            {
+              "name": "RoomNumber",
+              "newParameterName": "roomnumber"
+            },
+            {
+              "name": "Country",
+              "newParameterName": "country"
+            },
+            {
+              "name": "Region",
+              "newParameterName": "region"
+            },
+            {
+              "name": "County",
+              "newParameterName": "county"
+            },
+            {
+              "name": "FormOfAddress",
+              "newParameterName": "formofaddress"
+            },
+            {
+              "name": "BusinessPartnerName1",
+              "newParameterName": "businesspartnername1"
+            },
+            {
+              "name": "BusinessPartnerName2",
+              "newParameterName": "businesspartnername2"
+            },
+            {
+              "name": "Nation",
+              "newParameterName": "nation"
+            },
+            {
+              "name": "PhoneNumber",
+              "newParameterName": "phonenumber"
+            },
+            {
+              "name": "FaxNumber",
+              "newParameterName": "faxnumber"
+            },
+            {
+              "name": "SearchTerm1",
+              "newParameterName": "searchterm1"
+            },
+            {
+              "name": "StreetSearch",
+              "newParameterName": "streetsearch"
+            },
+            {
+              "name": "CitySearch",
+              "newParameterName": "citysearch"
+            },
+            {
+              "name": "BusinessPartnerName3",
+              "newParameterName": "businesspartnername3"
+            },
+            {
+              "name": "BusinessPartnerName4",
+              "newParameterName": "businesspartnername4"
+            },
+            {
+              "name": "TaxJurisdiction",
+              "newParameterName": "taxjurisdiction"
+            },
+            {
+              "name": "TransportZone",
+              "newParameterName": "transportzone"
+            },
+            {
+              "name": "Person",
+              "newParameterName": "person"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_to_purchasereqnitemtext_in_a_purchaserequisitionitem",
+    "title": "list_to_PurchaseReqnItemText_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Navigate from A_PurchaseRequisitionItem to related A_PurchaseReqnItemTextType entities via the 'to_PurchaseReqnItemText' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_purchasereq_process_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnItemText",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_purchasereqnitemtext_in_a_purchaserequisitionitem",
+    "title": "create_to_PurchaseReqnItemText_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Create a new A_PurchaseReqnItemTextType entity via the 'to_PurchaseReqnItemText' navigation property of A_PurchaseRequisitionItem. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_purchasereq_process_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnItemText",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "PurchaseRequisition",
+              "newParameterName": "purchaserequisition_2"
+            },
+            {
+              "name": "PurchaseRequisitionItem",
+              "newParameterName": "purchaserequisitionitem_2"
+            },
+            {
+              "name": "DocumentText",
+              "newParameterName": "documenttext"
+            },
+            {
+              "name": "TechnicalObjectType",
+              "newParameterName": "technicalobjecttype"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "NoteDescription",
+              "newParameterName": "notedescription"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_purchasereqnitemtext_in_a_purchaserequisitionitem",
+    "title": "count_to_PurchaseReqnItemText_in_A_PurchaseRequisitionItem_for_api_purchasereq_process_srv",
+    "description": "Count A_PurchaseReqnItemTextType entities accessible via the 'to_PurchaseReqnItemText' navigation property of A_PurchaseRequisitionItem in the api_purchasereq_process_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "A_PurchaseRequisitionItem",
+        "navigationProperty": {
+          "name": "to_PurchaseReqnItemText",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "function_validate_for_api_purchasereq_process_srv",
+    "title": "function_Validate_for_api_purchasereq_process_srv",
+    "description": "OData function: Validate (Performs validation checks on a purchase requisition using the purchase requisition number provided, and returns errors, if any.) in the api_purchasereq_process_srv service. Returns: Collection(API_PURCHASEREQ_PROCESS_SRV.ValidationMessages)",
+    "odataType": {
+      "operation": {
+        "name": "Validate",
+        "type": "function",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "function_discardfrompurchasing_for_api_purchasereq_process_srv",
+    "title": "function_DiscardFromPurchasing_for_api_purchasereq_process_srv",
+    "description": "OData function: DiscardFromPurchasing (Transitions external processing status of purchase requisition items, and discards them from purchasing using the purchase requisition number and item number provided. If the item number is '00000', then the action is applied on all the items in the purchase requisition. This operation can only be applied on purchase requisition items with external processing status as In Process Externally.) in the api_purchasereq_process_srv service. Returns: Collection(API_PURCHASEREQ_PROCESS_SRV.Messages)",
+    "odataType": {
+      "operation": {
+        "name": "DiscardFromPurchasing",
+        "type": "function",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "function_enableforpurchasing_for_api_purchasereq_process_srv",
+    "title": "function_EnableForPurchasing_for_api_purchasereq_process_srv",
+    "description": "OData function: EnableForPurchasing (Transitions external processing status of purchase requisition items, and enables them for purchasing using the purchase requisition number and item number provided. If the item number is '00000', then the action is applied on all the items in the purchase requisition. This operation can only be applied on purchase requisition items with external processing status as In Process Externally.) in the api_purchasereq_process_srv service. Returns: Collection(API_PURCHASEREQ_PROCESS_SRV.Messages)",
+    "odataType": {
+      "operation": {
+        "name": "EnableForPurchasing",
+        "type": "function",
+        "parameters": [
+          {
+            "name": "PurchaseRequisition",
+            "newParameterName": "purchaserequisition"
+          },
+          {
+            "name": "PurchaseRequisitionItem",
+            "newParameterName": "purchaserequisitionitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  }
+]

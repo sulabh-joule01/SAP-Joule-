@@ -1,0 +1,17 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: stella-production-planning-da285
+  version: 1.0.0
+  description: Intelligent Production Planning and Manufacturing Agent for Stella Manufacturing managing end-to-end Plan-to-Produce on SAP S/4HANA
+
+assets:
+  - ref: ./assets/production-planning-agent/asset.yaml
+  - ref: ./assets/sap-s4-planned-orders-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-product-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-production-order-2-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-bill-of-material-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-production-routing-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-plnd-indep-rqmt-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-prod-order-confirmation-2-srv-mcp-server/asset.yaml

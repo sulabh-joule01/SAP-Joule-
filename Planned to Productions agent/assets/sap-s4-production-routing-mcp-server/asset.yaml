@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-production-routing-mcp-server
+  description: Exposes SAP S/4HANA Production Routing API as MCP tools for routing and work center validation
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_PRODUCTION_ROUTING
+    kind: api
+    ordId: sap.s4:apiResource:API_PRODUCTION_ROUTING:v1
+
+provides:
+  apis:
+    - name: sap-s4-production-routing-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-production-routing-mcp-server:v1

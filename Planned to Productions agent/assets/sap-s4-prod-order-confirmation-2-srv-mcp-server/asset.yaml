@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-prod-order-confirmation-2-srv-mcp-server
+  description: Exposes SAP S/4HANA Production Order Confirmation API as MCP tools for execution tracking and goods receipt
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_PROD_ORDER_CONFIRMATION_2_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_PROD_ORDER_CONFIRMATION_2_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-prod-order-confirmation-2-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-prod-order-confirmation-2-srv-mcp-server:v1

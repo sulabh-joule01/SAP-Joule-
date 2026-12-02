@@ -1,0 +1,1234 @@
+{
+  "mcpTranslationVersion": "0.8",
+  "target": {
+    "ordId": "sap.s4:apiResource:API_PRODUCTION_ORDER_2_SRV:v1",
+    "type": "edmx"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/api_production_order_2_srv",
+    "title": "api_production_order_2_srv",
+    "version": "1.0.0",
+    "description": "MCP server for the api_production_order_2_srv service."
+  },
+  "tools": [
+    {
+      "name": "get_metadata_api_production_order_2_srv",
+      "title": "get_metadata_api_production_order_2_srv",
+      "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+      "odataType": {
+        "metadataRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "batch_for_api_production_order_2_srv",
+      "title": "batch_for_api_production_order_2_srv",
+      "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+      "odataType": {
+        "batchRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_a_productionordercomponent_2_for_api_production_order_2_srv",
+      "title": "list_A_ProductionOrderComponent_2_for_api_production_order_2_srv",
+      "description": "Retrieve a list of entities from the A_ProductionOrderComponent_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrderComponent_2",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_productionorderoperation_2_for_api_production_order_2_srv",
+      "title": "list_A_ProductionOrderOperation_2_for_api_production_order_2_srv",
+      "description": "Retrieve a list of entities from the A_ProductionOrderOperation_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrderOperation_2",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_productionorderstatus_2_for_api_production_order_2_srv",
+      "title": "list_A_ProductionOrderStatus_2_for_api_production_order_2_srv",
+      "description": "Retrieve a list of entities from the A_ProductionOrderStatus_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrderStatus_2",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_a_productionorder_2_for_api_production_order_2_srv",
+      "title": "list_A_ProductionOrder_2_for_api_production_order_2_srv",
+      "description": "Retrieve a list of entities from the A_ProductionOrder_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrder_2",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_a_productionorder_2_for_api_production_order_2_srv",
+      "title": "create_A_ProductionOrder_2_for_api_production_order_2_srv",
+      "description": "Create a new instance of the A_ProductionOrder_2 EntitySet in the api_production_order_2_srv service. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrder_2",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "ManufacturingOrder",
+              "newParameterName": "manufacturingorder"
+            },
+            {
+              "name": "ManufacturingOrderCategory",
+              "newParameterName": "manufacturingordercategory"
+            },
+            {
+              "name": "ManufacturingOrderType",
+              "newParameterName": "manufacturingordertype"
+            },
+            {
+              "name": "OrderLongText",
+              "newParameterName": "orderlongtext"
+            },
+            {
+              "name": "ManufacturingOrderImportance",
+              "newParameterName": "manufacturingorderimportance"
+            },
+            {
+              "name": "OrderIsCreated",
+              "newParameterName": "orderiscreated"
+            },
+            {
+              "name": "OrderIsReleased",
+              "newParameterName": "orderisreleased"
+            },
+            {
+              "name": "OrderIsPrinted",
+              "newParameterName": "orderisprinted"
+            },
+            {
+              "name": "OrderIsConfirmed",
+              "newParameterName": "orderisconfirmed"
+            },
+            {
+              "name": "OrderIsPartiallyConfirmed",
+              "newParameterName": "orderispartiallyconfirmed"
+            },
+            {
+              "name": "OrderIsDelivered",
+              "newParameterName": "orderisdelivered"
+            },
+            {
+              "name": "OrderIsDeleted",
+              "newParameterName": "orderisdeleted"
+            },
+            {
+              "name": "OrderIsPreCosted",
+              "newParameterName": "orderisprecosted"
+            },
+            {
+              "name": "SettlementRuleIsCreated",
+              "newParameterName": "settlementruleiscreated"
+            },
+            {
+              "name": "OrderIsPartiallyReleased",
+              "newParameterName": "orderispartiallyreleased"
+            },
+            {
+              "name": "OrderIsLocked",
+              "newParameterName": "orderislocked"
+            },
+            {
+              "name": "OrderIsTechnicallyCompleted",
+              "newParameterName": "orderistechnicallycompleted"
+            },
+            {
+              "name": "OrderIsClosed",
+              "newParameterName": "orderisclosed"
+            },
+            {
+              "name": "OrderIsPartiallyDelivered",
+              "newParameterName": "orderispartiallydelivered"
+            },
+            {
+              "name": "OrderIsMarkedForDeletion",
+              "newParameterName": "orderismarkedfordeletion"
+            },
+            {
+              "name": "SettlementRuleIsCrtedManually",
+              "newParameterName": "settlementruleiscrtedmanually"
+            },
+            {
+              "name": "OrderIsScheduled",
+              "newParameterName": "orderisscheduled"
+            },
+            {
+              "name": "OrderHasGeneratedOperations",
+              "newParameterName": "orderhasgeneratedoperations"
+            },
+            {
+              "name": "OrderIsToBeHandledInBatches",
+              "newParameterName": "orderistobehandledinbatches"
+            },
+            {
+              "name": "MaterialAvailyIsNotChecked",
+              "newParameterName": "materialavailyisnotchecked"
+            },
+            {
+              "name": "MfgOrderCreationDate",
+              "newParameterName": "mfgordercreationdate"
+            },
+            {
+              "name": "MfgOrderCreationTime",
+              "newParameterName": "mfgordercreationtime"
+            },
+            {
+              "name": "LastChangeDateTime",
+              "newParameterName": "lastchangedatetime"
+            },
+            {
+              "name": "Material",
+              "newParameterName": "material"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "GoodsRecipientName",
+              "newParameterName": "goodsrecipientname"
+            },
+            {
+              "name": "UnloadingPointName",
+              "newParameterName": "unloadingpointname"
+            },
+            {
+              "name": "InventoryUsabilityCode",
+              "newParameterName": "inventoryusabilitycode"
+            },
+            {
+              "name": "MaterialGoodsReceiptDuration",
+              "newParameterName": "materialgoodsreceiptduration"
+            },
+            {
+              "name": "QuantityDistributionKey",
+              "newParameterName": "quantitydistributionkey"
+            },
+            {
+              "name": "StockSegment",
+              "newParameterName": "stocksegment"
+            },
+            {
+              "name": "OrderInternalBillOfOperations",
+              "newParameterName": "orderinternalbillofoperations"
+            },
+            {
+              "name": "ProductionPlant",
+              "newParameterName": "productionplant"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "MRPArea",
+              "newParameterName": "mrparea"
+            },
+            {
+              "name": "MRPController",
+              "newParameterName": "mrpcontroller"
+            },
+            {
+              "name": "ProductionSupervisor",
+              "newParameterName": "productionsupervisor"
+            },
+            {
+              "name": "ProductionVersion",
+              "newParameterName": "productionversion"
+            },
+            {
+              "name": "PlannedOrder",
+              "newParameterName": "plannedorder"
+            },
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "BasicSchedulingType",
+              "newParameterName": "basicschedulingtype"
+            },
+            {
+              "name": "ManufacturingObject",
+              "newParameterName": "manufacturingobject"
+            },
+            {
+              "name": "ProductConfiguration",
+              "newParameterName": "productconfiguration"
+            },
+            {
+              "name": "OrderSequenceNumber",
+              "newParameterName": "ordersequencenumber"
+            },
+            {
+              "name": "BusinessArea",
+              "newParameterName": "businessarea"
+            },
+            {
+              "name": "CompanyCode",
+              "newParameterName": "companycode"
+            },
+            {
+              "name": "ProfitCenter",
+              "newParameterName": "profitcenter"
+            },
+            {
+              "name": "ActualCostsCostingVariant",
+              "newParameterName": "actualcostscostingvariant"
+            },
+            {
+              "name": "PlannedCostsCostingVariant",
+              "newParameterName": "plannedcostscostingvariant"
+            },
+            {
+              "name": "FunctionalArea",
+              "newParameterName": "functionalarea"
+            },
+            {
+              "name": "MfgOrderPlannedStartDate",
+              "newParameterName": "mfgorderplannedstartdate"
+            },
+            {
+              "name": "MfgOrderPlannedStartTime",
+              "newParameterName": "mfgorderplannedstarttime"
+            },
+            {
+              "name": "MfgOrderPlannedEndDate",
+              "newParameterName": "mfgorderplannedenddate"
+            },
+            {
+              "name": "MfgOrderPlannedEndTime",
+              "newParameterName": "mfgorderplannedendtime"
+            },
+            {
+              "name": "MfgOrderScheduledStartDate",
+              "newParameterName": "mfgorderscheduledstartdate"
+            },
+            {
+              "name": "MfgOrderScheduledStartTime",
+              "newParameterName": "mfgorderscheduledstarttime"
+            },
+            {
+              "name": "MfgOrderScheduledEndDate",
+              "newParameterName": "mfgorderscheduledenddate"
+            },
+            {
+              "name": "MfgOrderScheduledEndTime",
+              "newParameterName": "mfgorderscheduledendtime"
+            },
+            {
+              "name": "MfgOrderActualReleaseDate",
+              "newParameterName": "mfgorderactualreleasedate"
+            },
+            {
+              "name": "ProductionUnit",
+              "newParameterName": "productionunit"
+            },
+            {
+              "name": "ProductionUnitISOCode",
+              "newParameterName": "productionunitisocode"
+            },
+            {
+              "name": "ProductionUnitSAPCode",
+              "newParameterName": "productionunitsapcode"
+            },
+            {
+              "name": "TotalQuantity",
+              "newParameterName": "totalquantity"
+            },
+            {
+              "name": "MfgOrderPlannedScrapQty",
+              "newParameterName": "mfgorderplannedscrapqty"
+            },
+            {
+              "name": "MfgOrderConfirmedYieldQty",
+              "newParameterName": "mfgorderconfirmedyieldqty"
+            },
+            {
+              "name": "CustomerName",
+              "newParameterName": "customername"
+            },
+            {
+              "name": "WBSElementExternalID",
+              "newParameterName": "wbselementexternalid"
+            },
+            {
+              "name": "to_ProdnOrdHeaderSerialNumber",
+              "newParameterName": "to_prodnordheaderserialnumber"
+            },
+            {
+              "name": "to_ProductionOrderComponent",
+              "newParameterName": "to_productionordercomponent"
+            },
+            {
+              "name": "to_ProductionOrderComponentExt",
+              "newParameterName": "to_productionordercomponentext"
+            },
+            {
+              "name": "to_ProductionOrderComponentExt4",
+              "newParameterName": "to_productionordercomponentext4"
+            },
+            {
+              "name": "to_ProductionOrderItem",
+              "newParameterName": "to_productionorderitem"
+            },
+            {
+              "name": "to_ProductionOrderOperation",
+              "newParameterName": "to_productionorderoperation"
+            },
+            {
+              "name": "to_ProductionOrderStatus",
+              "newParameterName": "to_productionorderstatus"
+            },
+            {
+              "name": "to_ProductionRsceTools",
+              "newParameterName": "to_productionrscetools"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "content-id"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "update_a_productionorder_2_for_api_production_order_2_srv",
+      "title": "update_A_ProductionOrder_2_for_api_production_order_2_srv",
+      "description": "Update an entity in A_ProductionOrder_2 EntitySet in the api_production_order_2_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrder_2",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "ManufacturingOrder",
+              "newParameterName": "manufacturingorder"
+            },
+            {
+              "name": "ManufacturingOrderCategory",
+              "newParameterName": "manufacturingordercategory"
+            },
+            {
+              "name": "ManufacturingOrderType",
+              "newParameterName": "manufacturingordertype"
+            },
+            {
+              "name": "OrderLongText",
+              "newParameterName": "orderlongtext"
+            },
+            {
+              "name": "ManufacturingOrderImportance",
+              "newParameterName": "manufacturingorderimportance"
+            },
+            {
+              "name": "OrderIsCreated",
+              "newParameterName": "orderiscreated"
+            },
+            {
+              "name": "OrderIsReleased",
+              "newParameterName": "orderisreleased"
+            },
+            {
+              "name": "OrderIsPrinted",
+              "newParameterName": "orderisprinted"
+            },
+            {
+              "name": "OrderIsConfirmed",
+              "newParameterName": "orderisconfirmed"
+            },
+            {
+              "name": "OrderIsPartiallyConfirmed",
+              "newParameterName": "orderispartiallyconfirmed"
+            },
+            {
+              "name": "OrderIsDelivered",
+              "newParameterName": "orderisdelivered"
+            },
+            {
+              "name": "OrderIsDeleted",
+              "newParameterName": "orderisdeleted"
+            },
+            {
+              "name": "OrderIsPreCosted",
+              "newParameterName": "orderisprecosted"
+            },
+            {
+              "name": "SettlementRuleIsCreated",
+              "newParameterName": "settlementruleiscreated"
+            },
+            {
+              "name": "OrderIsPartiallyReleased",
+              "newParameterName": "orderispartiallyreleased"
+            },
+            {
+              "name": "OrderIsLocked",
+              "newParameterName": "orderislocked"
+            },
+            {
+              "name": "OrderIsTechnicallyCompleted",
+              "newParameterName": "orderistechnicallycompleted"
+            },
+            {
+              "name": "OrderIsClosed",
+              "newParameterName": "orderisclosed"
+            },
+            {
+              "name": "OrderIsPartiallyDelivered",
+              "newParameterName": "orderispartiallydelivered"
+            },
+            {
+              "name": "OrderIsMarkedForDeletion",
+              "newParameterName": "orderismarkedfordeletion"
+            },
+            {
+              "name": "SettlementRuleIsCrtedManually",
+              "newParameterName": "settlementruleiscrtedmanually"
+            },
+            {
+              "name": "OrderIsScheduled",
+              "newParameterName": "orderisscheduled"
+            },
+            {
+              "name": "OrderHasGeneratedOperations",
+              "newParameterName": "orderhasgeneratedoperations"
+            },
+            {
+              "name": "OrderIsToBeHandledInBatches",
+              "newParameterName": "orderistobehandledinbatches"
+            },
+            {
+              "name": "MaterialAvailyIsNotChecked",
+              "newParameterName": "materialavailyisnotchecked"
+            },
+            {
+              "name": "MfgOrderCreationDate",
+              "newParameterName": "mfgordercreationdate"
+            },
+            {
+              "name": "MfgOrderCreationTime",
+              "newParameterName": "mfgordercreationtime"
+            },
+            {
+              "name": "LastChangeDateTime",
+              "newParameterName": "lastchangedatetime"
+            },
+            {
+              "name": "Material",
+              "newParameterName": "material"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "GoodsRecipientName",
+              "newParameterName": "goodsrecipientname"
+            },
+            {
+              "name": "UnloadingPointName",
+              "newParameterName": "unloadingpointname"
+            },
+            {
+              "name": "InventoryUsabilityCode",
+              "newParameterName": "inventoryusabilitycode"
+            },
+            {
+              "name": "MaterialGoodsReceiptDuration",
+              "newParameterName": "materialgoodsreceiptduration"
+            },
+            {
+              "name": "QuantityDistributionKey",
+              "newParameterName": "quantitydistributionkey"
+            },
+            {
+              "name": "StockSegment",
+              "newParameterName": "stocksegment"
+            },
+            {
+              "name": "OrderInternalBillOfOperations",
+              "newParameterName": "orderinternalbillofoperations"
+            },
+            {
+              "name": "ProductionPlant",
+              "newParameterName": "productionplant"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "MRPArea",
+              "newParameterName": "mrparea"
+            },
+            {
+              "name": "MRPController",
+              "newParameterName": "mrpcontroller"
+            },
+            {
+              "name": "ProductionSupervisor",
+              "newParameterName": "productionsupervisor"
+            },
+            {
+              "name": "ProductionVersion",
+              "newParameterName": "productionversion"
+            },
+            {
+              "name": "PlannedOrder",
+              "newParameterName": "plannedorder"
+            },
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "BasicSchedulingType",
+              "newParameterName": "basicschedulingtype"
+            },
+            {
+              "name": "ManufacturingObject",
+              "newParameterName": "manufacturingobject"
+            },
+            {
+              "name": "ProductConfiguration",
+              "newParameterName": "productconfiguration"
+            },
+            {
+              "name": "OrderSequenceNumber",
+              "newParameterName": "ordersequencenumber"
+            },
+            {
+              "name": "BusinessArea",
+              "newParameterName": "businessarea"
+            },
+            {
+              "name": "CompanyCode",
+              "newParameterName": "companycode"
+            },
+            {
+              "name": "ProfitCenter",
+              "newParameterName": "profitcenter"
+            },
+            {
+              "name": "ActualCostsCostingVariant",
+              "newParameterName": "actualcostscostingvariant"
+            },
+            {
+              "name": "PlannedCostsCostingVariant",
+              "newParameterName": "plannedcostscostingvariant"
+            },
+            {
+              "name": "FunctionalArea",
+              "newParameterName": "functionalarea"
+            },
+            {
+              "name": "MfgOrderPlannedStartDate",
+              "newParameterName": "mfgorderplannedstartdate"
+            },
+            {
+              "name": "MfgOrderPlannedStartTime",
+              "newParameterName": "mfgorderplannedstarttime"
+            },
+            {
+              "name": "MfgOrderPlannedEndDate",
+              "newParameterName": "mfgorderplannedenddate"
+            },
+            {
+              "name": "MfgOrderPlannedEndTime",
+              "newParameterName": "mfgorderplannedendtime"
+            },
+            {
+              "name": "MfgOrderScheduledStartDate",
+              "newParameterName": "mfgorderscheduledstartdate"
+            },
+            {
+              "name": "MfgOrderScheduledStartTime",
+              "newParameterName": "mfgorderscheduledstarttime"
+            },
+            {
+              "name": "MfgOrderScheduledEndDate",
+              "newParameterName": "mfgorderscheduledenddate"
+            },
+            {
+              "name": "MfgOrderScheduledEndTime",
+              "newParameterName": "mfgorderscheduledendtime"
+            },
+            {
+              "name": "MfgOrderActualReleaseDate",
+              "newParameterName": "mfgorderactualreleasedate"
+            },
+            {
+              "name": "ProductionUnit",
+              "newParameterName": "productionunit"
+            },
+            {
+              "name": "ProductionUnitISOCode",
+              "newParameterName": "productionunitisocode"
+            },
+            {
+              "name": "ProductionUnitSAPCode",
+              "newParameterName": "productionunitsapcode"
+            },
+            {
+              "name": "TotalQuantity",
+              "newParameterName": "totalquantity"
+            },
+            {
+              "name": "MfgOrderPlannedScrapQty",
+              "newParameterName": "mfgorderplannedscrapqty"
+            },
+            {
+              "name": "MfgOrderConfirmedYieldQty",
+              "newParameterName": "mfgorderconfirmedyieldqty"
+            },
+            {
+              "name": "CustomerName",
+              "newParameterName": "customername"
+            },
+            {
+              "name": "WBSElementExternalID",
+              "newParameterName": "wbselementexternalid"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_a_productionorder_2_for_api_production_order_2_srv",
+      "title": "get_A_ProductionOrder_2_for_api_production_order_2_srv",
+      "description": "Retrieve a single entity by its key from the A_ProductionOrder_2 collection in the api_production_order_2_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "A_ProductionOrder_2",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "ManufacturingOrder",
+              "newParameterName": "manufacturingorder"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "dataserviceversion"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "sap-message"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    }
+  ]
+}

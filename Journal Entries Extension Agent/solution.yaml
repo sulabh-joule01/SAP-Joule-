@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: journal-entry-validation-5f54f
+  version: 1.0.0
+  description: Agent extension for the Journal Entry Agent that validates journal entry proposals against historical S/4HANA posting patterns, enforces a €45 approval threshold, and generates a color-coded HTML summary report.
+
+assets:
+  - ref: ./assets/journal-entry-validation-agent-extension/asset.yaml

@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-sales-order-simulation-srv-mcp-server
+  description: MCP server exposing SAP S/4HANA Sales Order Simulation (API_SALES_ORDER_SIMULATION_SRV) as read-only tools for ATP checks, pricing simulation, and credit simulation.
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_SALES_ORDER_SIMULATION_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_SALES_ORDER_SIMULATION_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-sales-order-simulation-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:stella-order-mgmt-01d47.sap-s4-sales-order-simulation-srv-mcp-server:v1

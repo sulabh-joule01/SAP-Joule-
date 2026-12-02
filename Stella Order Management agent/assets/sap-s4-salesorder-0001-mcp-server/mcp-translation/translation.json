@@ -1,0 +1,2742 @@
+{
+  "mcpTranslationVersion": "0.8",
+  "target": {
+    "ordId": "sap.s4:apiResource:CE_SALESORDER_0001:v1",
+    "type": "edmx"
+  },
+  "serverInfo": {
+    "name": "sap.mcp/sap_self",
+    "title": "sap_self",
+    "version": "1.0.0",
+    "description": "MCP server for the sap_self service."
+  },
+  "tools": [
+    {
+      "name": "get_metadata_sap_self",
+      "title": "get_metadata_sap_self",
+      "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+      "odataType": {
+        "metadataRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "batch_for_sap_self",
+      "title": "batch_for_sap_self",
+      "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+      "odataType": {
+        "batchRequest": {},
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "list_salesorder_for_sap_self",
+      "title": "list_SalesOrder_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrder collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrder",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "create_salesorder_for_sap_self",
+      "title": "create_SalesOrder_for_sap_self",
+      "description": "Create a new instance of the SalesOrder EntitySet in the sap_self service. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrder",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderType",
+              "newParameterName": "salesordertype"
+            },
+            {
+              "name": "SoldToParty",
+              "newParameterName": "soldtoparty"
+            },
+            {
+              "name": "SalesOrganization",
+              "newParameterName": "salesorganization"
+            },
+            {
+              "name": "DistributionChannel",
+              "newParameterName": "distributionchannel"
+            },
+            {
+              "name": "OrganizationDivision",
+              "newParameterName": "organizationdivision"
+            },
+            {
+              "name": "SalesOffice",
+              "newParameterName": "salesoffice"
+            },
+            {
+              "name": "SalesGroup",
+              "newParameterName": "salesgroup"
+            },
+            {
+              "name": "SalesDistrict",
+              "newParameterName": "salesdistrict"
+            },
+            {
+              "name": "PurchaseOrderByCustomer",
+              "newParameterName": "purchaseorderbycustomer"
+            },
+            {
+              "name": "PurchaseOrderByShipToParty",
+              "newParameterName": "purchaseorderbyshiptoparty"
+            },
+            {
+              "name": "CustomerPurchaseOrderType",
+              "newParameterName": "customerpurchaseordertype"
+            },
+            {
+              "name": "CustomerPurchaseOrderDate",
+              "newParameterName": "customerpurchaseorderdate"
+            },
+            {
+              "name": "CorrespncExternalReference",
+              "newParameterName": "correspncexternalreference"
+            },
+            {
+              "name": "CorrespncExtRefByShipToParty",
+              "newParameterName": "correspncextrefbyshiptoparty"
+            },
+            {
+              "name": "ReferenceSDDocument",
+              "newParameterName": "referencesddocument"
+            },
+            {
+              "name": "SDDocumentReason",
+              "newParameterName": "sddocumentreason"
+            },
+            {
+              "name": "SalesOrderDate",
+              "newParameterName": "salesorderdate"
+            },
+            {
+              "name": "RequestedDeliveryDate",
+              "newParameterName": "requesteddeliverydate"
+            },
+            {
+              "name": "PricingDate",
+              "newParameterName": "pricingdate"
+            },
+            {
+              "name": "ServicesRenderedDate",
+              "newParameterName": "servicesrendereddate"
+            },
+            {
+              "name": "BillingDocumentDate",
+              "newParameterName": "billingdocumentdate"
+            },
+            {
+              "name": "TransactionCurrency",
+              "newParameterName": "transactioncurrency"
+            },
+            {
+              "name": "DeliveryDateTypeRule",
+              "newParameterName": "deliverydatetyperule"
+            },
+            {
+              "name": "ShippingCondition",
+              "newParameterName": "shippingcondition"
+            },
+            {
+              "name": "CompleteDeliveryIsDefined",
+              "newParameterName": "completedeliveryisdefined"
+            },
+            {
+              "name": "SlsDocIsRlvtForProofOfDeliv",
+              "newParameterName": "slsdocisrlvtforproofofdeliv"
+            },
+            {
+              "name": "ShippingType",
+              "newParameterName": "shippingtype"
+            },
+            {
+              "name": "ReceivingPoint",
+              "newParameterName": "receivingpoint"
+            },
+            {
+              "name": "IncotermsClassification",
+              "newParameterName": "incotermsclassification"
+            },
+            {
+              "name": "IncotermsVersion",
+              "newParameterName": "incotermsversion"
+            },
+            {
+              "name": "IncotermsLocation1",
+              "newParameterName": "incotermslocation1"
+            },
+            {
+              "name": "IncotermsLocation2",
+              "newParameterName": "incotermslocation2"
+            },
+            {
+              "name": "CustomerPriceGroup",
+              "newParameterName": "customerpricegroup"
+            },
+            {
+              "name": "PriceListType",
+              "newParameterName": "pricelisttype"
+            },
+            {
+              "name": "FixedValueDate",
+              "newParameterName": "fixedvaluedate"
+            },
+            {
+              "name": "TaxDepartureCountry",
+              "newParameterName": "taxdeparturecountry"
+            },
+            {
+              "name": "VATRegistrationCountry",
+              "newParameterName": "vatregistrationcountry"
+            },
+            {
+              "name": "IsEUTriangularDeal",
+              "newParameterName": "iseutriangulardeal"
+            },
+            {
+              "name": "CustomerPaymentTerms",
+              "newParameterName": "customerpaymentterms"
+            },
+            {
+              "name": "PaymentMethod",
+              "newParameterName": "paymentmethod"
+            },
+            {
+              "name": "CustomerAccountAssignmentGroup",
+              "newParameterName": "customeraccountassignmentgroup"
+            },
+            {
+              "name": "AssignmentReference",
+              "newParameterName": "assignmentreference"
+            },
+            {
+              "name": "AccountingDocExternalReference",
+              "newParameterName": "accountingdocexternalreference"
+            },
+            {
+              "name": "HeaderBillingBlockReason",
+              "newParameterName": "headerbillingblockreason"
+            },
+            {
+              "name": "DeliveryBlockReason",
+              "newParameterName": "deliveryblockreason"
+            },
+            {
+              "name": "SlsContrAutoAssgmtIDForSlsOrd",
+              "newParameterName": "slscontrautoassgmtidforslsord"
+            },
+            {
+              "name": "CustomerGroup",
+              "newParameterName": "customergroup"
+            },
+            {
+              "name": "AdditionalCustomerGroup1",
+              "newParameterName": "additionalcustomergroup1"
+            },
+            {
+              "name": "AdditionalCustomerGroup2",
+              "newParameterName": "additionalcustomergroup2"
+            },
+            {
+              "name": "AdditionalCustomerGroup3",
+              "newParameterName": "additionalcustomergroup3"
+            },
+            {
+              "name": "AdditionalCustomerGroup4",
+              "newParameterName": "additionalcustomergroup4"
+            },
+            {
+              "name": "AdditionalCustomerGroup5",
+              "newParameterName": "additionalcustomergroup5"
+            },
+            {
+              "name": "SAP__Messages",
+              "newParameterName": "sap_messages"
+            },
+            {
+              "name": "_Item",
+              "newParameterName": "item"
+            },
+            {
+              "name": "_Partner",
+              "newParameterName": "partner"
+            },
+            {
+              "name": "_PricingElement",
+              "newParameterName": "pricingelement"
+            },
+            {
+              "name": "_Text",
+              "newParameterName": "text"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "location"
+          },
+          {
+            "name": "odata-entityid"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "update_salesorder_for_sap_self",
+      "title": "update_SalesOrder_for_sap_self",
+      "description": "Update an entity in SalesOrder EntitySet in the sap_self service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrder",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SoldToParty",
+              "newParameterName": "soldtoparty"
+            },
+            {
+              "name": "SalesOrganization",
+              "newParameterName": "salesorganization"
+            },
+            {
+              "name": "DistributionChannel",
+              "newParameterName": "distributionchannel"
+            },
+            {
+              "name": "OrganizationDivision",
+              "newParameterName": "organizationdivision"
+            },
+            {
+              "name": "SalesOffice",
+              "newParameterName": "salesoffice"
+            },
+            {
+              "name": "SalesGroup",
+              "newParameterName": "salesgroup"
+            },
+            {
+              "name": "SalesDistrict",
+              "newParameterName": "salesdistrict"
+            },
+            {
+              "name": "PurchaseOrderByCustomer",
+              "newParameterName": "purchaseorderbycustomer"
+            },
+            {
+              "name": "PurchaseOrderByShipToParty",
+              "newParameterName": "purchaseorderbyshiptoparty"
+            },
+            {
+              "name": "CustomerPurchaseOrderType",
+              "newParameterName": "customerpurchaseordertype"
+            },
+            {
+              "name": "CustomerPurchaseOrderDate",
+              "newParameterName": "customerpurchaseorderdate"
+            },
+            {
+              "name": "CorrespncExternalReference",
+              "newParameterName": "correspncexternalreference"
+            },
+            {
+              "name": "CorrespncExtRefByShipToParty",
+              "newParameterName": "correspncextrefbyshiptoparty"
+            },
+            {
+              "name": "SDDocumentReason",
+              "newParameterName": "sddocumentreason"
+            },
+            {
+              "name": "SalesOrderDate",
+              "newParameterName": "salesorderdate"
+            },
+            {
+              "name": "RequestedDeliveryDate",
+              "newParameterName": "requesteddeliverydate"
+            },
+            {
+              "name": "PricingDate",
+              "newParameterName": "pricingdate"
+            },
+            {
+              "name": "ServicesRenderedDate",
+              "newParameterName": "servicesrendereddate"
+            },
+            {
+              "name": "BillingDocumentDate",
+              "newParameterName": "billingdocumentdate"
+            },
+            {
+              "name": "TransactionCurrency",
+              "newParameterName": "transactioncurrency"
+            },
+            {
+              "name": "DeliveryDateTypeRule",
+              "newParameterName": "deliverydatetyperule"
+            },
+            {
+              "name": "ShippingCondition",
+              "newParameterName": "shippingcondition"
+            },
+            {
+              "name": "CompleteDeliveryIsDefined",
+              "newParameterName": "completedeliveryisdefined"
+            },
+            {
+              "name": "SlsDocIsRlvtForProofOfDeliv",
+              "newParameterName": "slsdocisrlvtforproofofdeliv"
+            },
+            {
+              "name": "ShippingType",
+              "newParameterName": "shippingtype"
+            },
+            {
+              "name": "ReceivingPoint",
+              "newParameterName": "receivingpoint"
+            },
+            {
+              "name": "IncotermsClassification",
+              "newParameterName": "incotermsclassification"
+            },
+            {
+              "name": "IncotermsVersion",
+              "newParameterName": "incotermsversion"
+            },
+            {
+              "name": "IncotermsLocation1",
+              "newParameterName": "incotermslocation1"
+            },
+            {
+              "name": "IncotermsLocation2",
+              "newParameterName": "incotermslocation2"
+            },
+            {
+              "name": "CustomerPriceGroup",
+              "newParameterName": "customerpricegroup"
+            },
+            {
+              "name": "PriceListType",
+              "newParameterName": "pricelisttype"
+            },
+            {
+              "name": "FixedValueDate",
+              "newParameterName": "fixedvaluedate"
+            },
+            {
+              "name": "TaxDepartureCountry",
+              "newParameterName": "taxdeparturecountry"
+            },
+            {
+              "name": "VATRegistrationCountry",
+              "newParameterName": "vatregistrationcountry"
+            },
+            {
+              "name": "IsEUTriangularDeal",
+              "newParameterName": "iseutriangulardeal"
+            },
+            {
+              "name": "CustomerPaymentTerms",
+              "newParameterName": "customerpaymentterms"
+            },
+            {
+              "name": "PaymentMethod",
+              "newParameterName": "paymentmethod"
+            },
+            {
+              "name": "CustomerAccountAssignmentGroup",
+              "newParameterName": "customeraccountassignmentgroup"
+            },
+            {
+              "name": "AssignmentReference",
+              "newParameterName": "assignmentreference"
+            },
+            {
+              "name": "AccountingDocExternalReference",
+              "newParameterName": "accountingdocexternalreference"
+            },
+            {
+              "name": "HeaderBillingBlockReason",
+              "newParameterName": "headerbillingblockreason"
+            },
+            {
+              "name": "DeliveryBlockReason",
+              "newParameterName": "deliveryblockreason"
+            },
+            {
+              "name": "CustomerGroup",
+              "newParameterName": "customergroup"
+            },
+            {
+              "name": "AdditionalCustomerGroup1",
+              "newParameterName": "additionalcustomergroup1"
+            },
+            {
+              "name": "AdditionalCustomerGroup2",
+              "newParameterName": "additionalcustomergroup2"
+            },
+            {
+              "name": "AdditionalCustomerGroup3",
+              "newParameterName": "additionalcustomergroup3"
+            },
+            {
+              "name": "AdditionalCustomerGroup4",
+              "newParameterName": "additionalcustomergroup4"
+            },
+            {
+              "name": "AdditionalCustomerGroup5",
+              "newParameterName": "additionalcustomergroup5"
+            },
+            {
+              "name": "SAP__Messages",
+              "newParameterName": "sap_messages"
+            },
+            {
+              "name": "_Item",
+              "newParameterName": "item"
+            },
+            {
+              "name": "_Partner",
+              "newParameterName": "partner"
+            },
+            {
+              "name": "_PricingElement",
+              "newParameterName": "pricingelement"
+            },
+            {
+              "name": "_Text",
+              "newParameterName": "text"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_salesorder_for_sap_self",
+      "title": "get_SalesOrder_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrder collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrder",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "count_salesorder_for_sap_self",
+      "title": "count_SalesOrder_for_sap_self",
+      "description": "Get the total count of entities in the SalesOrder collection in the sap_self service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrder",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_salesorderitem_for_sap_self",
+      "title": "list_SalesOrderItem_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrderItem collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderItem",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_salesorderitem_for_sap_self",
+      "title": "update_SalesOrderItem_for_sap_self",
+      "description": "Update an entity in SalesOrderItem EntitySet in the sap_self service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderItem",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "HigherLevelItem",
+              "newParameterName": "higherlevelitem"
+            },
+            {
+              "name": "SalesOrderItemCategory",
+              "newParameterName": "salesorderitemcategory"
+            },
+            {
+              "name": "SalesOrderItemText",
+              "newParameterName": "salesorderitemtext"
+            },
+            {
+              "name": "Product",
+              "newParameterName": "product"
+            },
+            {
+              "name": "ProductGroup",
+              "newParameterName": "productgroup"
+            },
+            {
+              "name": "MaterialByCustomer",
+              "newParameterName": "materialbycustomer"
+            },
+            {
+              "name": "InternationalArticleNumber",
+              "newParameterName": "internationalarticlenumber"
+            },
+            {
+              "name": "PurchaseOrderByCustomer",
+              "newParameterName": "purchaseorderbycustomer"
+            },
+            {
+              "name": "UnderlyingPurchaseOrderItem",
+              "newParameterName": "underlyingpurchaseorderitem"
+            },
+            {
+              "name": "CorrespncExternalReference",
+              "newParameterName": "correspncexternalreference"
+            },
+            {
+              "name": "PurchaseOrderByShipToParty",
+              "newParameterName": "purchaseorderbyshiptoparty"
+            },
+            {
+              "name": "UndrlgPurOrdItmByShipToParty",
+              "newParameterName": "undrlgpurorditmbyshiptoparty"
+            },
+            {
+              "name": "CorrespncExtRefByShipToParty",
+              "newParameterName": "correspncextrefbyshiptoparty"
+            },
+            {
+              "name": "RequestedQuantity",
+              "newParameterName": "requestedquantity"
+            },
+            {
+              "name": "RequestedQuantitySAPUnit",
+              "newParameterName": "requestedquantitysapunit"
+            },
+            {
+              "name": "RequestedQuantityISOUnit",
+              "newParameterName": "requestedquantityisounit"
+            },
+            {
+              "name": "ItemGrossWeight",
+              "newParameterName": "itemgrossweight"
+            },
+            {
+              "name": "ItemNetWeight",
+              "newParameterName": "itemnetweight"
+            },
+            {
+              "name": "ItemWeightSAPUnit",
+              "newParameterName": "itemweightsapunit"
+            },
+            {
+              "name": "ItemWeightISOUnit",
+              "newParameterName": "itemweightisounit"
+            },
+            {
+              "name": "ItemVolume",
+              "newParameterName": "itemvolume"
+            },
+            {
+              "name": "ItemVolumeSAPUnit",
+              "newParameterName": "itemvolumesapunit"
+            },
+            {
+              "name": "ItemVolumeISOUnit",
+              "newParameterName": "itemvolumeisounit"
+            },
+            {
+              "name": "RequestedDeliveryDate",
+              "newParameterName": "requesteddeliverydate"
+            },
+            {
+              "name": "PricingDate",
+              "newParameterName": "pricingdate"
+            },
+            {
+              "name": "ServicesRenderedDate",
+              "newParameterName": "servicesrendereddate"
+            },
+            {
+              "name": "BillingDocumentDate",
+              "newParameterName": "billingdocumentdate"
+            },
+            {
+              "name": "CustomerGroup",
+              "newParameterName": "customergroup"
+            },
+            {
+              "name": "Batch",
+              "newParameterName": "batch"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant"
+            },
+            {
+              "name": "StorageLocation",
+              "newParameterName": "storagelocation"
+            },
+            {
+              "name": "ShippingPoint",
+              "newParameterName": "shippingpoint"
+            },
+            {
+              "name": "ShippingType",
+              "newParameterName": "shippingtype"
+            },
+            {
+              "name": "Route",
+              "newParameterName": "route"
+            },
+            {
+              "name": "DeliveryPriority",
+              "newParameterName": "deliverypriority"
+            },
+            {
+              "name": "PartialDeliveryIsAllowed",
+              "newParameterName": "partialdeliveryisallowed"
+            },
+            {
+              "name": "MaxNmbrOfPartialDelivery",
+              "newParameterName": "maxnmbrofpartialdelivery"
+            },
+            {
+              "name": "DeliveryDateTypeRule",
+              "newParameterName": "deliverydatetyperule"
+            },
+            {
+              "name": "ReceivingPoint",
+              "newParameterName": "receivingpoint"
+            },
+            {
+              "name": "DeliveryGroup",
+              "newParameterName": "deliverygroup"
+            },
+            {
+              "name": "IncotermsClassification",
+              "newParameterName": "incotermsclassification"
+            },
+            {
+              "name": "IncotermsLocation1",
+              "newParameterName": "incotermslocation1"
+            },
+            {
+              "name": "IncotermsLocation2",
+              "newParameterName": "incotermslocation2"
+            },
+            {
+              "name": "CustomerPaymentTerms",
+              "newParameterName": "customerpaymentterms"
+            },
+            {
+              "name": "FixedValueDate",
+              "newParameterName": "fixedvaluedate"
+            },
+            {
+              "name": "CustomerPriceGroup",
+              "newParameterName": "customerpricegroup"
+            },
+            {
+              "name": "MaterialPricingGroup",
+              "newParameterName": "materialpricinggroup"
+            },
+            {
+              "name": "ProfitCenter",
+              "newParameterName": "profitcenter"
+            },
+            {
+              "name": "MatlAccountAssignmentGroup",
+              "newParameterName": "matlaccountassignmentgroup"
+            },
+            {
+              "name": "WBSElementExternalID",
+              "newParameterName": "wbselementexternalid"
+            },
+            {
+              "name": "ItemBillingBlockReason",
+              "newParameterName": "itembillingblockreason"
+            },
+            {
+              "name": "SalesDocumentRjcnReason",
+              "newParameterName": "salesdocumentrjcnreason"
+            },
+            {
+              "name": "SAP__Messages",
+              "newParameterName": "sap_messages"
+            },
+            {
+              "name": "_ItemPartner",
+              "newParameterName": "itempartner"
+            },
+            {
+              "name": "_ItemPricingElement",
+              "newParameterName": "itempricingelement"
+            },
+            {
+              "name": "_ItemText",
+              "newParameterName": "itemtext"
+            },
+            {
+              "name": "_SalesOrder",
+              "newParameterName": "salesorder_2"
+            },
+            {
+              "name": "_ScheduleLine",
+              "newParameterName": "scheduleline"
+            },
+            {
+              "name": "_VariantConfiguration",
+              "newParameterName": "variantconfiguration"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_salesorderitem_for_sap_self",
+      "title": "get_SalesOrderItem_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrderItem collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderItem",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "count_salesorderitem_for_sap_self",
+      "title": "count_SalesOrderItem_for_sap_self",
+      "description": "Get the total count of entities in the SalesOrderItem collection in the sap_self service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderItem",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_salesorderitempricingelement_for_sap_self",
+      "title": "list_SalesOrderItemPricingElement_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrderItemPricingElement collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderItemPricingElement",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_salesorderitempricingelement_for_sap_self",
+      "title": "get_SalesOrderItemPricingElement_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrderItemPricingElement collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderItemPricingElement",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "PricingProcedureStep",
+              "newParameterName": "pricingprocedurestep"
+            },
+            {
+              "name": "PricingProcedureCounter",
+              "newParameterName": "pricingprocedurecounter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_salesorderpartner_for_sap_self",
+      "title": "list_SalesOrderPartner_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrderPartner collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderPartner",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "update_salesorderpartner_for_sap_self",
+      "title": "update_SalesOrderPartner_for_sap_self",
+      "description": "Update an entity in SalesOrderPartner EntitySet in the sap_self service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderPartner",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "PartnerFunction",
+              "newParameterName": "partnerfunction"
+            },
+            {
+              "name": "Customer",
+              "newParameterName": "customer"
+            },
+            {
+              "name": "Supplier",
+              "newParameterName": "supplier"
+            },
+            {
+              "name": "Personnel",
+              "newParameterName": "personnel"
+            },
+            {
+              "name": "ContactPerson",
+              "newParameterName": "contactperson"
+            },
+            {
+              "name": "BusinessPartnerName1",
+              "newParameterName": "businesspartnername1"
+            },
+            {
+              "name": "BusinessPartnerName2",
+              "newParameterName": "businesspartnername2"
+            },
+            {
+              "name": "BusinessPartnerName3",
+              "newParameterName": "businesspartnername3"
+            },
+            {
+              "name": "BusinessPartnerName4",
+              "newParameterName": "businesspartnername4"
+            },
+            {
+              "name": "StreetName",
+              "newParameterName": "streetname"
+            },
+            {
+              "name": "StreetPrefixName1",
+              "newParameterName": "streetprefixname1"
+            },
+            {
+              "name": "StreetPrefixName2",
+              "newParameterName": "streetprefixname2"
+            },
+            {
+              "name": "StreetSuffixName1",
+              "newParameterName": "streetsuffixname1"
+            },
+            {
+              "name": "StreetSuffixName2",
+              "newParameterName": "streetsuffixname2"
+            },
+            {
+              "name": "HouseNumber",
+              "newParameterName": "housenumber"
+            },
+            {
+              "name": "PostalCode",
+              "newParameterName": "postalcode"
+            },
+            {
+              "name": "CityName",
+              "newParameterName": "cityname"
+            },
+            {
+              "name": "DistrictName",
+              "newParameterName": "districtname"
+            },
+            {
+              "name": "Region",
+              "newParameterName": "region"
+            },
+            {
+              "name": "Country",
+              "newParameterName": "country"
+            },
+            {
+              "name": "PhoneNumberCountry",
+              "newParameterName": "phonenumbercountry"
+            },
+            {
+              "name": "PhoneNumber",
+              "newParameterName": "phonenumber"
+            },
+            {
+              "name": "PhoneNumberExtension",
+              "newParameterName": "phonenumberextension"
+            },
+            {
+              "name": "MobilePhoneCountry",
+              "newParameterName": "mobilephonecountry"
+            },
+            {
+              "name": "MobilePhoneNumber",
+              "newParameterName": "mobilephonenumber"
+            },
+            {
+              "name": "FaxNumberCountry",
+              "newParameterName": "faxnumbercountry"
+            },
+            {
+              "name": "FaxNumber",
+              "newParameterName": "faxnumber"
+            },
+            {
+              "name": "FaxNumberExtension",
+              "newParameterName": "faxnumberextension"
+            },
+            {
+              "name": "POBox",
+              "newParameterName": "pobox"
+            },
+            {
+              "name": "POBoxPostalCode",
+              "newParameterName": "poboxpostalcode"
+            },
+            {
+              "name": "FormOfAddress",
+              "newParameterName": "formofaddress"
+            },
+            {
+              "name": "CorrespondenceLanguage",
+              "newParameterName": "correspondencelanguage"
+            },
+            {
+              "name": "EmailAddress",
+              "newParameterName": "emailaddress"
+            },
+            {
+              "name": "TaxJurisdiction",
+              "newParameterName": "taxjurisdiction"
+            },
+            {
+              "name": "TransportZone",
+              "newParameterName": "transportzone"
+            },
+            {
+              "name": "UnloadingPointName",
+              "newParameterName": "unloadingpointname"
+            },
+            {
+              "name": "VATRegistration",
+              "newParameterName": "vatregistration"
+            },
+            {
+              "name": "SAP__Messages",
+              "newParameterName": "sap_messages"
+            },
+            {
+              "name": "_SalesOrder",
+              "newParameterName": "salesorder_2"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "get_salesorderpartner_for_sap_self",
+      "title": "get_SalesOrderPartner_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrderPartner collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderPartner",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "PartnerFunction",
+              "newParameterName": "partnerfunction"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "count_salesorderpartner_for_sap_self",
+      "title": "count_SalesOrderPartner_for_sap_self",
+      "description": "Get the total count of entities in the SalesOrderPartner collection in the sap_self service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderPartner",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_salesorderpricingelement_for_sap_self",
+      "title": "list_SalesOrderPricingElement_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrderPricingElement collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderPricingElement",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_salesorderpricingelement_for_sap_self",
+      "title": "get_SalesOrderPricingElement_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrderPricingElement collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderPricingElement",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "PricingProcedureStep",
+              "newParameterName": "pricingprocedurestep"
+            },
+            {
+              "name": "PricingProcedureCounter",
+              "newParameterName": "pricingprocedurecounter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_salesorderscheduleline_for_sap_self",
+      "title": "list_SalesOrderScheduleLine_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrderScheduleLine collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderScheduleLine",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_salesorderscheduleline_for_sap_self",
+      "title": "get_SalesOrderScheduleLine_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrderScheduleLine collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderScheduleLine",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "SalesOrderItem",
+              "newParameterName": "salesorderitem"
+            },
+            {
+              "name": "ScheduleLine",
+              "newParameterName": "scheduleline"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "count_salesorderscheduleline_for_sap_self",
+      "title": "count_SalesOrderScheduleLine_for_sap_self",
+      "description": "Get the total count of entities in the SalesOrderScheduleLine collection in the sap_self service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderScheduleLine",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_salesordertext_for_sap_self",
+      "title": "list_SalesOrderText_for_sap_self",
+      "description": "Retrieve a list of entities from the SalesOrderText collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderText",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "count"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "get_salesordertext_for_sap_self",
+      "title": "get_SalesOrderText_for_sap_self",
+      "description": "Retrieve a single entity by its key from the SalesOrderText collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+      "odataType": {
+        "entitySet": {
+          "name": "SalesOrderText",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "SalesOrder",
+              "newParameterName": "salesorder"
+            },
+            {
+              "name": "Language",
+              "newParameterName": "language"
+            },
+            {
+              "name": "LongTextID",
+              "newParameterName": "longtextid"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "responseHeaders": [
+          {
+            "name": "age"
+          },
+          {
+            "name": "cache-control"
+          },
+          {
+            "name": "expires"
+          },
+          {
+            "name": "last-modified"
+          },
+          {
+            "name": "x-request-id"
+          },
+          {
+            "name": "x-correlation-id"
+          },
+          {
+            "name": "content-type"
+          },
+          {
+            "name": "content-encoding"
+          },
+          {
+            "name": "content-language"
+          },
+          {
+            "name": "content-length"
+          },
+          {
+            "name": "odata-version"
+          },
+          {
+            "name": "etag"
+          },
+          {
+            "name": "preference-applied"
+          },
+          {
+            "name": "vary"
+          },
+          {
+            "name": "retry-after"
+          },
+          {
+            "name": "asyncresult"
+          },
+          {
+            "name": "odata-error"
+          },
+          {
+            "name": "sap-messages"
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-plnd-indep-rqmt-srv-mcp-server
+  description: Exposes SAP S/4HANA Planned Independent Requirements API as MCP tools for demand collection
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_PLND_INDEP_RQMT_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_PLND_INDEP_RQMT_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-plnd-indep-rqmt-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-plnd-indep-rqmt-srv-mcp-server:v1

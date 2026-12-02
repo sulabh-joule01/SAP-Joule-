@@ -1,0 +1,15 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: material-master-governance-fb984
+  version: "1.0.0"
+  description: "Intelligent SAP Material Master Data Governance Agent that analyses, validates and monitors product and material master data across multiple countries, business units, plants and organisational structures in SAP S/4HANA."
+
+assets:
+  - ref: ./assets/material-master-governance-agent/asset.yaml
+  - ref: ./assets/sap-s4-product-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-clfn-product-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-qualityinforecord-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-inforecord-process-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-material-stock-srv-mcp-server/asset.yaml

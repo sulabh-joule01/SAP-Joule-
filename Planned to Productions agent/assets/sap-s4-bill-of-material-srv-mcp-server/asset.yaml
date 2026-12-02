@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-bill-of-material-srv-mcp-server
+  description: Exposes SAP S/4HANA Bill of Materials API as MCP tools for BOM validation in production planning
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_BILL_OF_MATERIAL_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_BILL_OF_MATERIAL_SRV_0002:v2
+
+provides:
+  apis:
+    - name: sap-s4-bill-of-material-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:stella-production-planning-da285.sap-s4-bill-of-material-srv-mcp-server:v1

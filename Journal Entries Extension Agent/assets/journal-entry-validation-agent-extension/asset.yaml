@@ -1,0 +1,22 @@
+apiVersion: asset.sap/v1
+kind: Asset
+
+metadata:
+  name: journal-entry-validation-agent-extension
+  description: Extends the Journal Entry Agent with historical pattern validation, a €45 approval gate, line-item tagging, and a color-coded HTML summary report.
+  version: 1.0.0
+
+type: agent-extension
+
+sourceRoot: "."
+
+provides:
+  extensions:
+    - descriptorFile: extension.yaml
+      name: journal-entry-validation-agent-extension
+
+requires:
+  - name: journal-entry-agent
+    kind: agent
+    version: "1.0.1"
+    ordId: sap.agtjea:agent:journal-entry-agent:v1

@@ -1,0 +1,53 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: agent
+
+metadata:
+  name: material-master-governance-agent
+  description: "Intelligent SAP Material Master Data Governance Agent that analyses, validates and monitors product and material master data across countries, plants and organisational structures. Supports data quality scoring, exception reporting, cross-country analysis, and governed material creation and update workflows with human-in-the-loop approval."
+
+provides:
+  apis:
+    - name: material-master-governance-agent
+      kind: a2a
+      ordId: customer.build:apiResource:material-master-governance-fb984.material-master-governance-agent:v1
+
+requires:
+  - name: sap-s4-product-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:material-master-governance-fb984.sap-s4-product-srv-mcp-server:v1
+  - name: sap-s4-clfn-product-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:material-master-governance-fb984.sap-s4-clfn-product-srv-mcp-server:v1
+  - name: sap-s4-qualityinforecord-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:material-master-governance-fb984.sap-s4-qualityinforecord-srv-mcp-server:v1
+  - name: sap-s4-inforecord-process-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:material-master-governance-fb984.sap-s4-inforecord-process-srv-mcp-server:v1
+  - name: sap-s4-material-stock-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:material-master-governance-fb984.sap-s4-material-stock-srv-mcp-server:v1
+
+container:
+  buildPath: .
+  port: 5000
+
+probes:
+  startup:
+    path: /.well-known/agent.json
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 18
+  liveness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 15
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readiness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 5
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 3

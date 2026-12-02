@@ -1,0 +1,833 @@
+{
+  "servers": {
+    "planned-orders": {
+      "mcp_server_name": "sap.s4/API_PLANNED_ORDERS",
+      "description": "MCP server for the api_planned_orders service.",
+      "tools": {
+        "get_metadata_api_planned_orders": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_api_planned_orders": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_a_plannedorder_for_api_planned_orders": {
+          "description": "Retrieve a list of entities from the A_PlannedOrder collection in the api_planned_orders service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "PlannedOrder": "0000012345",
+                "Material": "FERT-001",
+                "ProductionPlant": "1000",
+                "TotalQuantity": "100.000",
+                "BaseUnit": "EA",
+                "PlndOrderPlannedStartDate": "/Date(1748908800000)/",
+                "PlndOrderPlannedEndDate": "/Date(1749254400000)/",
+                "MRPController": "001"
+              }
+            ]
+          }
+        },
+        "create_a_plannedorder_for_api_planned_orders": {
+          "description": "Create a new instance of the A_PlannedOrder EntitySet in the api_planned_orders service. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "PlannedOrder": "0000012345",
+            "Material": "FERT-001",
+            "ProductionPlant": "1000",
+            "TotalQuantity": "100.000",
+            "BaseUnit": "EA",
+            "PlndOrderPlannedStartDate": "/Date(1748908800000)/",
+            "PlndOrderPlannedEndDate": "/Date(1749254400000)/",
+            "MRPController": "001"
+          }
+        },
+        "update_a_plannedorder_for_api_planned_orders": {
+          "description": "Update an entity in A_PlannedOrder EntitySet in the api_planned_orders service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "PlannedOrder": "0000012345",
+            "Material": "FERT-001",
+            "ProductionPlant": "1000",
+            "TotalQuantity": "100.000",
+            "BaseUnit": "EA",
+            "PlndOrderPlannedStartDate": "/Date(1748908800000)/",
+            "PlndOrderPlannedEndDate": "/Date(1749254400000)/",
+            "MRPController": "001"
+          }
+        },
+        "get_a_plannedorder_for_api_planned_orders": {
+          "description": "Retrieve a single entity by its key from the A_PlannedOrder collection in the api_planned_orders service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "PlannedOrder": "0000012345",
+            "Material": "FERT-001",
+            "ProductionPlant": "1000",
+            "TotalQuantity": "100.000",
+            "BaseUnit": "EA",
+            "PlndOrderPlannedStartDate": "/Date(1748908800000)/",
+            "PlndOrderPlannedEndDate": "/Date(1749254400000)/",
+            "MRPController": "001"
+          }
+        },
+        "list_a_plannedordercapacity_for_api_planned_orders": {
+          "description": "Retrieve a list of entities from the A_PlannedOrderCapacity collection in the api_planned_orders service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "CapacityRequirement": "0000001001",
+                "WorkCenter": "PC001",
+                "PlannedOrder": "0000012345"
+              }
+            ]
+          }
+        },
+        "list_a_plannedordercomponent_for_api_planned_orders": {
+          "description": "Retrieve a list of entities from the A_PlannedOrderComponent collection in the api_planned_orders service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_planned_orders tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Reservation": "0000400001",
+                "PlannedOrder": "0000012345",
+                "Material": "ROH-500",
+                "Plant": "1000",
+                "RequiredQuantity": "50.000",
+                "BaseUnit": "EA"
+              }
+            ]
+          }
+        },
+        "function_plannedorderschedule_for_api_planned_orders": {
+          "description": "OData function: PlannedOrderSchedule (Based on a task list a detailed scheduling of a planned order will be performed.) in the api_planned_orders service. Returns: API_PLANNED_ORDERS.A_PlannedOrderType",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "message": "Operation executed successfully"
+          }
+        }
+      }
+    },
+    "product-srv": {
+      "mcp_server_name": "sap.s4/API_PRODUCT_SRV",
+      "description": "MCP server for the api_product_srv service.",
+      "tools": {
+        "get_metadata_api_product_srv": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_api_product_srv": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_a_product_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_Product collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "FERT-001",
+                "ProductType": "FERT",
+                "BaseUnit": "EA",
+                "MaterialGroup": "MG-001"
+              }
+            ]
+          }
+        },
+        "get_a_product_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_Product collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "Product": "FERT-001",
+            "ProductType": "FERT",
+            "BaseUnit": "EA",
+            "MaterialGroup": "MG-001"
+          }
+        },
+        "list_a_productdescription_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductDescription collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "FERT-001",
+                "Language": "EN",
+                "ProductDescription": "Industrial Equipment Finished Part"
+              }
+            ]
+          }
+        },
+        "list_a_productplant_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductPlant collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "FERT-001",
+                "Plant": "1000",
+                "ProcurementType": "E",
+                "MRPType": "PD",
+                "MRPController": "001"
+              }
+            ]
+          }
+        },
+        "get_a_productplant_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductPlant collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "Product": "FERT-001",
+            "Plant": "1000",
+            "ProcurementType": "E",
+            "MRPType": "PD",
+            "MRPController": "001"
+          }
+        },
+        "list_a_productplantmrparea_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductPlantMRPArea collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "FERT-001",
+                "Plant": "1000",
+                "MRPArea": "1000",
+                "MRPType": "PD"
+              }
+            ]
+          }
+        },
+        "list_a_productstoragelocation_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductStorageLocation collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "FERT-001",
+                "Plant": "1000",
+                "StorageLocation": "0001"
+              }
+            ]
+          }
+        },
+        "list_a_productvaluation_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductValuation collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "Product": "FERT-001",
+                "ValuationArea": "1000",
+                "ValuationClass": "7900",
+                "PriceControl": "S",
+                "StandardPrice": "250.00"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "production-order-2-srv": {
+      "mcp_server_name": "sap.s4/API_PRODUCTION_ORDER_2_SRV",
+      "description": "MCP server for the api_production_order_2_srv service.",
+      "tools": {
+        "get_metadata_api_production_order_2_srv": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_api_production_order_2_srv": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_a_productionordercomponent_2_for_api_production_order_2_srv": {
+          "description": "Retrieve a list of entities from the A_ProductionOrderComponent_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ManufacturingOrder": "0001012345",
+                "Material": "ROH-500",
+                "Plant": "1000",
+                "RequiredQuantity": "50"
+              }
+            ]
+          }
+        },
+        "list_a_productionorderoperation_2_for_api_production_order_2_srv": {
+          "description": "Retrieve a list of entities from the A_ProductionOrderOperation_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ManufacturingOrder": "0001012345",
+                "ManufacturingOrderOperation": "0010",
+                "WorkCenter": "PC001",
+                "Plant": "1000"
+              }
+            ]
+          }
+        },
+        "list_a_productionorderstatus_2_for_api_production_order_2_srv": {
+          "description": "Retrieve a list of entities from the A_ProductionOrderStatus_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ManufacturingOrder": "0001012345",
+                "StatusCode": "REL"
+              }
+            ]
+          }
+        },
+        "list_a_productionorder_2_for_api_production_order_2_srv": {
+          "description": "Retrieve a list of entities from the A_ProductionOrder_2 collection in the api_production_order_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ManufacturingOrder": "0001012345",
+                "Material": "FERT-001",
+                "ProductionPlant": "1000",
+                "TotalQuantity": "100",
+                "SystemStatusCode": "REL",
+                "ScheduledStartDate": "/Date(1748908800000)/",
+                "ScheduledFinishDate": "/Date(1749254400000)/"
+              }
+            ]
+          }
+        },
+        "create_a_productionorder_2_for_api_production_order_2_srv": {
+          "description": "Create a new instance of the A_ProductionOrder_2 EntitySet in the api_production_order_2_srv service. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "ManufacturingOrder": "0001012345",
+            "Material": "FERT-001",
+            "ProductionPlant": "1000",
+            "TotalQuantity": "100",
+            "SystemStatusCode": "REL",
+            "ScheduledStartDate": "/Date(1748908800000)/",
+            "ScheduledFinishDate": "/Date(1749254400000)/"
+          }
+        },
+        "update_a_productionorder_2_for_api_production_order_2_srv": {
+          "description": "Update an entity in A_ProductionOrder_2 EntitySet in the api_production_order_2_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "ManufacturingOrder": "0001012345",
+            "Material": "FERT-001",
+            "ProductionPlant": "1000",
+            "TotalQuantity": "100",
+            "SystemStatusCode": "REL",
+            "ScheduledStartDate": "/Date(1748908800000)/",
+            "ScheduledFinishDate": "/Date(1749254400000)/"
+          }
+        },
+        "get_a_productionorder_2_for_api_production_order_2_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductionOrder_2 collection in the api_production_order_2_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_production_order_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "ManufacturingOrder": "0001012345",
+            "Material": "FERT-001",
+            "ProductionPlant": "1000",
+            "TotalQuantity": "100",
+            "SystemStatusCode": "REL",
+            "ScheduledStartDate": "/Date(1748908800000)/",
+            "ScheduledFinishDate": "/Date(1749254400000)/"
+          }
+        }
+      }
+    },
+    "bill-of-material-srv": {
+      "mcp_server_name": "sap.s4/API_BILL_OF_MATERIAL_SRV_0002",
+      "description": "MCP server for the api_bill_of_material_srv service.",
+      "tools": {
+        "get_metadata_api_bill_of_material_srv": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_api_bill_of_material_srv": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_materialbomitem_for_api_bill_of_material_srv": {
+          "description": "Retrieve a list of entities from the MaterialBOMItem collection in the api_bill_of_material_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_bill_of_material_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "BillOfMaterial": "00000001",
+                "BillOfMaterialComponent": "ROH-500",
+                "Plant": "1000",
+                "ComponentQuantity": "2.000",
+                "ItemIsActive": true
+              }
+            ]
+          }
+        },
+        "get_materialbomitem_for_api_bill_of_material_srv": {
+          "description": "Retrieve a single entity by its key from the MaterialBOMItem collection in the api_bill_of_material_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_bill_of_material_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "BillOfMaterial": "00000001",
+            "BillOfMaterialComponent": "ROH-500",
+            "Plant": "1000",
+            "ComponentQuantity": "2.000",
+            "ItemIsActive": true
+          }
+        },
+        "list_materialbom_for_api_bill_of_material_srv": {
+          "description": "Retrieve a list of entities from the MaterialBOM collection in the api_bill_of_material_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_bill_of_material_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "BillOfMaterial": "00000001",
+                "Material": "FERT-001",
+                "Plant": "1000",
+                "HeaderBaseUnit": "EA",
+                "IsCurrentBOM": true
+              }
+            ]
+          }
+        },
+        "get_materialbom_for_api_bill_of_material_srv": {
+          "description": "Retrieve a single entity by its key from the MaterialBOM collection in the api_bill_of_material_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_bill_of_material_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "BillOfMaterial": "00000001",
+            "Material": "FERT-001",
+            "Plant": "1000",
+            "HeaderBaseUnit": "EA",
+            "IsCurrentBOM": true
+          }
+        }
+      }
+    },
+    "production-routing": {
+      "mcp_server_name": "sap.s4/API_PRODUCTION_ROUTING",
+      "description": "MCP server for the cds_api_productionrouting service.",
+      "tools": {
+        "get_metadata_cds_api_productionrouting": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_cds_api_productionrouting": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_productionroutingheader_for_cds_api_productionrouting": {
+          "description": "Retrieve a list of entities from the ProductionRoutingHeader collection in the cds_api_productionrouting service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_productionrouting tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "BillOfOperationsGroup": "50000001",
+                "Plant": "1000",
+                "Material": "FERT-001",
+                "IsActiveProductionRoutingVersion": true
+              }
+            ]
+          }
+        },
+        "get_productionroutingheader_for_cds_api_productionrouting": {
+          "description": "Retrieve a single entity by its key from the ProductionRoutingHeader collection in the cds_api_productionrouting service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_cds_api_productionrouting tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "BillOfOperationsGroup": "50000001",
+            "Plant": "1000",
+            "Material": "FERT-001",
+            "IsActiveProductionRoutingVersion": true
+          }
+        },
+        "list_productionroutingmatlassgmt_for_cds_api_productionrouting": {
+          "description": "Retrieve a list of entities from the ProductionRoutingMatlAssgmt collection in the cds_api_productionrouting service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_productionrouting tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "BillOfOperationsGroup": "50000001",
+                "Plant": "1000",
+                "Material": "FERT-001"
+              }
+            ]
+          }
+        },
+        "list_productionroutingoperation_for_cds_api_productionrouting": {
+          "description": "Retrieve a list of entities from the ProductionRoutingOperation collection in the cds_api_productionrouting service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_cds_api_productionrouting tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "BillOfOperationsGroup": "50000001",
+                "BillOfOperationsItem": "0010",
+                "WorkCenter": "PC001",
+                "Plant": "1000",
+                "StandardWorkQuantity1": "2.5"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "plnd-indep-rqmt-srv": {
+      "mcp_server_name": "sap.s4/API_PLND_INDEP_RQMT_SRV",
+      "description": "MCP server for the api_plnd_indep_rqmt_srv service.",
+      "tools": {
+        "get_metadata_api_plnd_indep_rqmt_srv": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_api_plnd_indep_rqmt_srv": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_plannedindeprqmt_for_api_plnd_indep_rqmt_srv": {
+          "description": "Retrieve a list of entities from the PlannedIndepRqmt collection in the api_plnd_indep_rqmt_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "PlannedIndepRqmt": "0000100001",
+                "Material": "FERT-001",
+                "Plant": "1000"
+              }
+            ]
+          }
+        },
+        "get_plannedindeprqmt_for_api_plnd_indep_rqmt_srv": {
+          "description": "Retrieve a single entity by its key from the PlannedIndepRqmt collection in the api_plnd_indep_rqmt_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "PlannedIndepRqmt": "0000100001",
+            "Material": "FERT-001",
+            "Plant": "1000"
+          }
+        },
+        "list_plannedindeprqmtitem_for_api_plnd_indep_rqmt_srv": {
+          "description": "Retrieve a list of entities from the PlannedIndepRqmtItem collection in the api_plnd_indep_rqmt_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "PlannedIndepRqmt": "0000100001",
+                "RequirementQuantity": "100.000",
+                "BaseUnit": "EA",
+                "RequirementDate": "/Date(1748908800000)/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "prod-order-conf-2-srv": {
+      "mcp_server_name": "sap.s4/API_PROD_ORDER_CONFIRMATION_2_SRV",
+      "description": "MCP server for the api_prod_order_confirmation_2_srv service.",
+      "tools": {
+        "get_metadata_api_prod_order_confirmation_2_srv": {
+          "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "edmx": "<metadata document>"
+          }
+        },
+        "batch_for_api_prod_order_confirmation_2_srv": {
+          "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {}
+        },
+        "list_prodnordconfmatldocitm": {
+          "description": "Retrieve a list of entities from the ProdnOrdConfMatlDocItm collection in the api_prod_order_confirmation_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ConfirmationGroup": "0000012345",
+                "Material": "FERT-001",
+                "GoodsMovementQuantity": "100.000"
+              }
+            ]
+          }
+        },
+        "list_prodnordconf2_for_api_prod_order_confirmation_2_srv": {
+          "description": "Retrieve a list of entities from the ProdnOrdConf2 collection in the api_prod_order_confirmation_2_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ConfirmationGroup": "0000012345",
+                "ManufacturingOrder": "0001012345",
+                "ConfirmedYieldQuantity": "100.000"
+              }
+            ]
+          }
+        },
+        "create_prodnordconf2_for_api_prod_order_confirmation_2_srv": {
+          "description": "Create a new instance of the ProdnOrdConf2 EntitySet in the api_prod_order_confirmation_2_srv service. If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "ConfirmationGroup": "0000012345",
+            "ManufacturingOrder": "0001012345",
+            "ConfirmedYieldQuantity": "100.000"
+          }
+        },
+        "get_prodnordconf2_for_api_prod_order_confirmation_2_srv": {
+          "description": "Retrieve a single entity by its key from the ProdnOrdConf2 collection in the api_prod_order_confirmation_2_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_prod_order_confirmation_2_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "ConfirmationGroup": "0000012345",
+            "ManufacturingOrder": "0001012345",
+            "ConfirmedYieldQuantity": "100.000"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created_for_agent": "production-planning-agent",
+    "mock_mode": true,
+    "deterministic": true,
+    "total_servers": 7,
+    "total_tools": 51,
+    "generated_from": [
+      "assets/sap-s4-planned-orders-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-product-srv-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-production-order-2-srv-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-bill-of-material-srv-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-production-routing-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-plnd-indep-rqmt-srv-mcp-server/mcp-translation/translation.json",
+      "assets/sap-s4-prod-order-confirmation-2-srv-mcp-server/mcp-translation/translation.json"
+    ],
+    "generation_date": "2026-12-02"
+  }
+}

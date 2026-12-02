@@ -1,0 +1,16 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: p2p-business-process-agent-3af3b
+  version: 1.0.0
+  description: Intelligent Procure-to-Pay AI agent managing end-to-end procurement workflows across SAP Ariba, SAP S/4HANA, Salesforce, and Coupa
+
+assets:
+  - ref: ./assets/p2p-business-process-agent/asset.yaml
+  - ref: ./assets/sap-s4-ce-purchaserequisition-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-ce-purchaseorder-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-purchasereq-process-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-purchaseorder-process-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-supplierinvoice-process-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-sspopenitmgoodsreceipt-mcp-server/asset.yaml

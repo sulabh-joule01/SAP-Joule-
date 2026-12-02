@@ -1,0 +1,1667 @@
+[
+  {
+    "name": "get_metadata_api_plnd_indep_rqmt_srv",
+    "title": "get_metadata_api_plnd_indep_rqmt_srv",
+    "description": "Get metadata of the OData service with optional filtering to reduce token consumption.\nReturns the metadata in XML format, which can be used to discover available entities and their properties.\nCall this endpoint every time before you call other tools to ensure understanding of the schema.\nBased on the metadata, you can dynamically create an OData request.\n\nUse filtering parameters to get specific metadata sections. Without parameters, this tool returns the complete XML metadata (which might be huge).\nOnly use the specified enum values for the filtering parameters.\n",
+    "odataType": {
+      "metadataRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "batch_for_api_plnd_indep_rqmt_srv",
+    "title": "batch_for_api_plnd_indep_rqmt_srv",
+    "description": "Execute multiple OData operations in a single batch request using the $batch endpoint. This allows you to combine multiple tool calls into one HTTP request, improving efficiency when performing multiple operations.",
+    "odataType": {
+      "batchRequest": {},
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "list_plannedindeprqmt_for_api_plnd_indep_rqmt_srv",
+    "title": "list_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Retrieve a list of entities from the PlannedIndepRqmt collection in the api_plnd_indep_rqmt_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_plannedindeprqmt_for_api_plnd_indep_rqmt_srv",
+    "title": "create_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Create a new instance of the PlannedIndepRqmt EntitySet in the api_plnd_indep_rqmt_srv service. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "RequirementPlanIsExternal",
+            "newParameterName": "requirementplanisexternal"
+          },
+          {
+            "name": "PlndIndepRqmtInternalID",
+            "newParameterName": "plndindeprqmtinternalid"
+          },
+          {
+            "name": "PlndIndepRqmtIsActive",
+            "newParameterName": "plndindeprqmtisactive"
+          },
+          {
+            "name": "WBSElement",
+            "newParameterName": "wbselement"
+          },
+          {
+            "name": "PlndIndepRqmtAcctAssgmtCat",
+            "newParameterName": "plndindeprqmtacctassgmtcat"
+          },
+          {
+            "name": "PlndIndepRqmtLastChgdDateTime",
+            "newParameterName": "plndindeprqmtlastchgddatetime"
+          },
+          {
+            "name": "to_PlndIndepRqmtItem",
+            "newParameterName": "to_plndindeprqmtitem"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_plannedindeprqmt_for_api_plnd_indep_rqmt_srv",
+    "title": "update_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Update an entity in PlannedIndepRqmt EntitySet in the api_plnd_indep_rqmt_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "RequirementPlanIsExternal",
+            "newParameterName": "requirementplanisexternal"
+          },
+          {
+            "name": "PlndIndepRqmtInternalID",
+            "newParameterName": "plndindeprqmtinternalid"
+          },
+          {
+            "name": "PlndIndepRqmtIsActive",
+            "newParameterName": "plndindeprqmtisactive"
+          },
+          {
+            "name": "WBSElement",
+            "newParameterName": "wbselement"
+          },
+          {
+            "name": "PlndIndepRqmtAcctAssgmtCat",
+            "newParameterName": "plndindeprqmtacctassgmtcat"
+          },
+          {
+            "name": "PlndIndepRqmtLastChgdDateTime",
+            "newParameterName": "plndindeprqmtlastchgddatetime"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_plannedindeprqmt_for_api_plnd_indep_rqmt_srv",
+    "title": "get_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Retrieve a single entity by its key from the PlannedIndepRqmt collection in the api_plnd_indep_rqmt_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_plannedindeprqmt_for_api_plnd_indep_rqmt_srv",
+    "title": "count_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Get the total count of entities in the PlannedIndepRqmt collection in the api_plnd_indep_rqmt_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_plannedindeprqmtitem_for_api_plnd_indep_rqmt_srv",
+    "title": "list_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Retrieve a list of entities from the PlannedIndepRqmtItem collection in the api_plnd_indep_rqmt_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "crudOperation": "read",
+        "parameters": [
+          {
+            "name": "filter"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "orderby"
+          },
+          {
+            "name": "top"
+          },
+          {
+            "name": "skip"
+          },
+          {
+            "name": "expand"
+          },
+          {
+            "name": "inlinecount"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_plannedindeprqmtitem_for_api_plnd_indep_rqmt_srv",
+    "title": "create_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Create a new instance of the PlannedIndepRqmtItem EntitySet in the api_plnd_indep_rqmt_srv service. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "crudOperation": "create",
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "PlndIndepRqmtPeriod",
+            "newParameterName": "plndindeprqmtperiod"
+          },
+          {
+            "name": "PeriodType",
+            "newParameterName": "periodtype"
+          },
+          {
+            "name": "PlndIndepRqmtPeriodStartDate",
+            "newParameterName": "plndindeprqmtperiodstartdate"
+          },
+          {
+            "name": "PlndIndepRqmtInternalID",
+            "newParameterName": "plndindeprqmtinternalid"
+          },
+          {
+            "name": "WorkingDayDate",
+            "newParameterName": "workingdaydate"
+          },
+          {
+            "name": "PlannedQuantity",
+            "newParameterName": "plannedquantity"
+          },
+          {
+            "name": "WithdrawalQuantity",
+            "newParameterName": "withdrawalquantity"
+          },
+          {
+            "name": "UnitOfMeasure",
+            "newParameterName": "unitofmeasure"
+          },
+          {
+            "name": "LastChangedByUser",
+            "newParameterName": "lastchangedbyuser"
+          },
+          {
+            "name": "LastChangeDate",
+            "newParameterName": "lastchangedate"
+          },
+          {
+            "name": "PlndIndepRqmtLastChgdDateTime",
+            "newParameterName": "plndindeprqmtlastchgddatetime"
+          },
+          {
+            "name": "to_PlndIndepRqmt",
+            "newParameterName": "to_plndindeprqmt"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "update_plannedindeprqmtitem_for_api_plnd_indep_rqmt_srv",
+    "title": "update_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Update an entity in PlannedIndepRqmtItem EntitySet in the api_plnd_indep_rqmt_srv service. Provide the key properties to identify the entity and the properties to update in the request body. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "crudOperation": "update",
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "PlndIndepRqmtPeriod",
+            "newParameterName": "plndindeprqmtperiod"
+          },
+          {
+            "name": "PeriodType",
+            "newParameterName": "periodtype"
+          },
+          {
+            "name": "PlndIndepRqmtPeriodStartDate",
+            "newParameterName": "plndindeprqmtperiodstartdate"
+          },
+          {
+            "name": "PlndIndepRqmtInternalID",
+            "newParameterName": "plndindeprqmtinternalid"
+          },
+          {
+            "name": "WorkingDayDate",
+            "newParameterName": "workingdaydate"
+          },
+          {
+            "name": "PlannedQuantity",
+            "newParameterName": "plannedquantity"
+          },
+          {
+            "name": "WithdrawalQuantity",
+            "newParameterName": "withdrawalquantity"
+          },
+          {
+            "name": "UnitOfMeasure",
+            "newParameterName": "unitofmeasure"
+          },
+          {
+            "name": "LastChangedByUser",
+            "newParameterName": "lastchangedbyuser"
+          },
+          {
+            "name": "LastChangeDate",
+            "newParameterName": "lastchangedate"
+          },
+          {
+            "name": "PlndIndepRqmtLastChgdDateTime",
+            "newParameterName": "plndindeprqmtlastchgddatetime"
+          },
+          {
+            "name": "if_match"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "get_plannedindeprqmtitem_for_api_plnd_indep_rqmt_srv",
+    "title": "get_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Retrieve a single entity by its key from the PlannedIndepRqmtItem collection in the api_plnd_indep_rqmt_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "crudOperation": "readByKey",
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "PlndIndepRqmtPeriod",
+            "newParameterName": "plndindeprqmtperiod"
+          },
+          {
+            "name": "PeriodType",
+            "newParameterName": "periodtype"
+          },
+          {
+            "name": "select"
+          },
+          {
+            "name": "expand"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "count_plannedindeprqmtitem_for_api_plnd_indep_rqmt_srv",
+    "title": "count_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Get the total count of entities in the PlannedIndepRqmtItem collection in the api_plnd_indep_rqmt_srv service. Supports OData $filter to count only entities matching specific criteria. Use this when you need to determine the total number of entities without retrieving the actual data. If you need to understand the available filter properties, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "crudOperation": "count",
+        "parameters": [
+          {
+            "name": "filter"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "list_to_plndindeprqmtitem_in_plannedindeprqmt",
+    "title": "list_to_PlndIndepRqmtItem_in_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Navigate from PlannedIndepRqmt to related PlannedIndepRqmtItemType entities via the 'to_PlndIndepRqmtItem' navigation property. Supports OData query options for filtering, sorting, paging, expanding, counting, and selecting specific properties. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "navigationProperty": {
+          "name": "to_PlndIndepRqmtItem",
+          "crudOperation": "read",
+          "parameters": [
+            {
+              "name": "filter"
+            },
+            {
+              "name": "select"
+            },
+            {
+              "name": "orderby"
+            },
+            {
+              "name": "top"
+            },
+            {
+              "name": "skip"
+            },
+            {
+              "name": "expand"
+            },
+            {
+              "name": "inlinecount"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "create_to_plndindeprqmtitem_in_plannedindeprqmt",
+    "title": "create_to_PlndIndepRqmtItem_in_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Create a new PlannedIndepRqmtItemType entity via the 'to_PlndIndepRqmtItem' navigation property of PlannedIndepRqmt. Provide the parent key and the properties of the new entity. If the structure is unknown, call get_metadata_api_plnd_indep_rqmt_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "navigationProperty": {
+          "name": "to_PlndIndepRqmtItem",
+          "crudOperation": "create",
+          "parameters": [
+            {
+              "name": "Product",
+              "newParameterName": "product_2"
+            },
+            {
+              "name": "Plant",
+              "newParameterName": "plant_2"
+            },
+            {
+              "name": "MRPArea",
+              "newParameterName": "mrparea_2"
+            },
+            {
+              "name": "PlndIndepRqmtType",
+              "newParameterName": "plndindeprqmttype_2"
+            },
+            {
+              "name": "PlndIndepRqmtVersion",
+              "newParameterName": "plndindeprqmtversion_2"
+            },
+            {
+              "name": "RequirementPlan",
+              "newParameterName": "requirementplan_2"
+            },
+            {
+              "name": "RequirementSegment",
+              "newParameterName": "requirementsegment_2"
+            },
+            {
+              "name": "PlndIndepRqmtPeriod",
+              "newParameterName": "plndindeprqmtperiod"
+            },
+            {
+              "name": "PeriodType",
+              "newParameterName": "periodtype"
+            },
+            {
+              "name": "PlndIndepRqmtPeriodStartDate",
+              "newParameterName": "plndindeprqmtperiodstartdate"
+            },
+            {
+              "name": "PlndIndepRqmtInternalID",
+              "newParameterName": "plndindeprqmtinternalid"
+            },
+            {
+              "name": "WorkingDayDate",
+              "newParameterName": "workingdaydate"
+            },
+            {
+              "name": "PlannedQuantity",
+              "newParameterName": "plannedquantity"
+            },
+            {
+              "name": "WithdrawalQuantity",
+              "newParameterName": "withdrawalquantity"
+            },
+            {
+              "name": "UnitOfMeasure",
+              "newParameterName": "unitofmeasure"
+            },
+            {
+              "name": "LastChangedByUser",
+              "newParameterName": "lastchangedbyuser"
+            },
+            {
+              "name": "LastChangeDate",
+              "newParameterName": "lastchangedate"
+            },
+            {
+              "name": "PlndIndepRqmtLastChgdDateTime",
+              "newParameterName": "plndindeprqmtlastchgddatetime"
+            },
+            {
+              "name": "to_PlndIndepRqmt",
+              "newParameterName": "to_plndindeprqmt"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "location"
+        },
+        {
+          "name": "content-id"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  },
+  {
+    "name": "count_to_plndindeprqmtitem_in_plannedindeprqmt",
+    "title": "count_to_PlndIndepRqmtItem_in_PlannedIndepRqmt_for_api_plnd_indep_rqmt_srv",
+    "description": "Count PlannedIndepRqmtItemType entities accessible via the 'to_PlndIndepRqmtItem' navigation property of PlannedIndepRqmt in the api_plnd_indep_rqmt_srv service. Returns the total number of matching entities.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmt",
+        "navigationProperty": {
+          "name": "to_PlndIndepRqmtItem",
+          "crudOperation": "count",
+          "parameters": [
+            {
+              "name": "filter"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "get_to_plndindeprqmt_in_plannedindeprqmtitem",
+    "title": "get_to_PlndIndepRqmt_in_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Navigate from PlannedIndepRqmtItem to the related PlannedIndepRqmtType entity via the 'to_PlndIndepRqmt' navigation property. Supports $select and $expand query options. If the structure of the entity is not known, call get_metadata_api_plnd_indep_rqmt_srv tool first to get the metadata.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "navigationProperty": {
+          "name": "to_PlndIndepRqmt",
+          "crudOperation": "readByKey",
+          "parameters": [
+            {
+              "name": "select"
+            },
+            {
+              "name": "expand"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "PlndIndepRqmtPeriod",
+            "newParameterName": "plndindeprqmtperiod"
+          },
+          {
+            "name": "PeriodType",
+            "newParameterName": "periodtype"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true
+    }
+  },
+  {
+    "name": "update_to_plndindeprqmt_in_plannedindeprqmtitem",
+    "title": "update_to_PlndIndepRqmt_in_PlannedIndepRqmtItem_for_api_plnd_indep_rqmt_srv",
+    "description": "Update the PlannedIndepRqmtType entity navigated from PlannedIndepRqmtItem via the 'to_PlndIndepRqmt' navigation property (HTTP PATCH). Provide the parent key and the properties to update. If the structure is unknown, call get_metadata_api_plnd_indep_rqmt_srv tool first.",
+    "odataType": {
+      "entitySet": {
+        "name": "PlannedIndepRqmtItem",
+        "navigationProperty": {
+          "name": "to_PlndIndepRqmt",
+          "crudOperation": "update",
+          "parameters": [
+            {
+              "name": "RequirementPlanIsExternal",
+              "newParameterName": "requirementplanisexternal"
+            },
+            {
+              "name": "PlndIndepRqmtInternalID",
+              "newParameterName": "plndindeprqmtinternalid"
+            },
+            {
+              "name": "PlndIndepRqmtIsActive",
+              "newParameterName": "plndindeprqmtisactive"
+            },
+            {
+              "name": "WBSElement",
+              "newParameterName": "wbselement"
+            },
+            {
+              "name": "PlndIndepRqmtAcctAssgmtCat",
+              "newParameterName": "plndindeprqmtacctassgmtcat"
+            },
+            {
+              "name": "PlndIndepRqmtLastChgdDateTime",
+              "newParameterName": "plndindeprqmtlastchgddatetime"
+            },
+            {
+              "name": "if_match"
+            }
+          ]
+        },
+        "parameters": [
+          {
+            "name": "Product",
+            "newParameterName": "product"
+          },
+          {
+            "name": "Plant",
+            "newParameterName": "plant"
+          },
+          {
+            "name": "MRPArea",
+            "newParameterName": "mrparea"
+          },
+          {
+            "name": "PlndIndepRqmtType",
+            "newParameterName": "plndindeprqmttype"
+          },
+          {
+            "name": "PlndIndepRqmtVersion",
+            "newParameterName": "plndindeprqmtversion"
+          },
+          {
+            "name": "RequirementPlan",
+            "newParameterName": "requirementplan"
+          },
+          {
+            "name": "RequirementSegment",
+            "newParameterName": "requirementsegment"
+          },
+          {
+            "name": "PlndIndepRqmtPeriod",
+            "newParameterName": "plndindeprqmtperiod"
+          },
+          {
+            "name": "PeriodType",
+            "newParameterName": "periodtype"
+          }
+        ]
+      },
+      "responseHeaders": [
+        {
+          "name": "age"
+        },
+        {
+          "name": "cache-control"
+        },
+        {
+          "name": "expires"
+        },
+        {
+          "name": "last-modified"
+        },
+        {
+          "name": "x-request-id"
+        },
+        {
+          "name": "x-correlation-id"
+        },
+        {
+          "name": "content-type"
+        },
+        {
+          "name": "content-encoding"
+        },
+        {
+          "name": "content-language"
+        },
+        {
+          "name": "content-length"
+        },
+        {
+          "name": "dataserviceversion"
+        },
+        {
+          "name": "etag"
+        },
+        {
+          "name": "sap-message"
+        }
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": false
+    }
+  }
+]

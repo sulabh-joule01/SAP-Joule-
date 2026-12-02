@@ -1,0 +1,16 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: stella-order-mgmt-01d47
+  version: "1.0.0"
+  description: Stella Manufacturing Intelligent SAP Order Management Agent — full order-to-cash lifecycle automation with AI, human approval controls, and SAP S/4HANA integration.
+
+assets:
+  - ref: ./assets/order-management-agent/asset.yaml
+  - ref: ./assets/sap-s4-salesorder-0001-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-sales-quotation-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-billingdocument-0001-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-sales-order-simulation-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-crdtmbusinesspartner-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-credit-memo-request-srv-mcp-server/asset.yaml
